@@ -235,27 +235,6 @@ tags:
 
 </section>
 
-## منابع این مسیر
-
-<figure>
-<img src="./images/slide-115.png" alt="منابع دوره، بخش نخست: چارچوب مدیریت ریسک NIST و نمایه هوش مولد، استانداردهای مدیریت و حکمرانی هوش مصنوعی، قانون هوش مصنوعی اتحادیه اروپا و اصول OECD" width="1100" height="619" loading="lazy" decoding="async" />
-<figcaption>منابع دوره برای چارچوب‌های ریسک، مدیریت و حکمرانی هوش مصنوعی.</figcaption>
-</figure>
-
-<figure>
-<img src="./images/slide-116.png" alt="منابع دوره، بخش دوم: کیفیت داده، عملیات یادگیری ماشین، بدهی فنی، بازیابی اطلاعات، معماری اعتماد صفر، تهدیدهای یادگیری ماشین و راهنمای تدارکات هوش مصنوعی" width="1600" height="901" loading="lazy" decoding="async" />
-<figcaption>ادامهٔ منابع دوره، از کیفیت داده و امنیت تا خرید، پذیرش و خروج از خدمت.</figcaption>
-</figure>
-
-دو اسلاید پایانی، فهرست منابع دوره را کامل می‌کنند. برای ادامهٔ مطالعهٔ مباحث مدیریتی این مجموعه، منابع مربوط به مدیریت ریسک، نظام مدیریت هوش مصنوعی، نقش هیئت‌مدیره و تدارکات هوش مصنوعی در همین فهرست معرفی شده‌اند. منابع فنی نیز در تصاویر کامل اسلایدها باقی مانده‌اند؛ شرح آن مباحث در دامنهٔ این سلسله‌درس قرار نگرفت.
-
-- [Rittel & Webber — Dilemmas in a General Theory of Planning](https://doi.org/10.1007/BF01405730)
-- [Weill & Ross — IT Governance on One Page](https://cisr.mit.edu/publication/MIT_CISRwp349_ITGovOnOnePage)
-- [NIST SP 800-207 — Zero Trust Architecture](https://www.nist.gov/publications/zero-trust-architecture)
-- [Stephen P. Anderson — Stop Doing What You’re Told](https://www.slideshare.net/slideshow/stop-doing-what-youre-told/18548940)
-
-> پرسشی که این مسیر به آن برمی‌گردد، اکنون باید پاسخ اجرایی داشته باشد: **سازمان چگونه دربارهٔ هوش مصنوعی تصمیم می‌گیرد، مسئولیت آن تصمیم را می‌پذیرد و اعتبارش را در طول زمان دوباره بررسی می‌کند؟**
-
 ---
 
 *این درس، شانزدهمین درس مجموعهٔ «حکمرانی هوش مصنوعی در سازمان» و تشریح اسلایدهای ۱۱۲ تا ۱۱۶ دوره است. [درس قبل: پذیرش دستیار هوش مصنوعی به چه شواهدی نیاز دارد؟](/articles/enterprise-ai-governance-evaluation-acceptance/)؛ [اسلایدهای کامل دوره](https://ziabary.ir/slides/enterprise-ai-governance-dba/)*
