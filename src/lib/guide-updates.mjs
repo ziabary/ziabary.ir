@@ -2,7 +2,7 @@ import guideUpdatesContent from '../../content/guides/updates.json' with { type:
 /** @typedef {'fa'|'en'|'es'} UpdateLocale */
 /** @typedef {'llm'|'gpu-selection'} UpdateGuide */
 /** @typedef {{title:string, summary:string}} UpdateCopy */
-/** @typedef {{id:string, guide:UpdateGuide, date:string, kind:'model'|'api'|'software'|'gpu'|'server', target:string, copy:Record<UpdateLocale,UpdateCopy>}} GuideUpdate */
+/** @typedef {{id:string, guide:UpdateGuide, date:string, kind:'model'|'api'|'software'|'gpu'|'server', target:string, panel?:string, copy:Record<UpdateLocale,UpdateCopy>}} GuideUpdate */
 
 // IDs identify editorial announcements, not builds or translations. Never reuse an ID.
 // Dates record additions/changes to our dataset, not the product's release date.
@@ -57,6 +57,7 @@ export function guideUpdateHref(item, locale) {
     params.set('view','model-catalog');
     params.set('s_model-catalog',JSON.stringify({ids:[item.target],onlySelected:true}));
     params.set('model',item.target);
+    if (item.panel === 'infrastructure') params.set('panel',item.panel);
     return `${path}?${params}#model-catalog`;
   }
   params.set('view','software-products');

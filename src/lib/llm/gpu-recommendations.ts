@@ -2,9 +2,11 @@ import { gpuRecords, type GpuRecord } from '../gpu-data';
 import { createLlmResearch, type MemoryArtifact, type MemoryPlan } from './research';
 import type { LlmI18n } from './i18n/runtime';
 import type { ArtifactListing, LlmGuideRepository, ModelProfile, ModelVersion } from './schema';
+import { type GpuScenario, referenceScenario } from './gpu-scenario';
 import type { ViewValue } from './views';
 
-export const catalogGpuWorkload = { context: 4096, active: 1 } as const;
+export const catalogGpuWorkload = referenceScenario;
+export const comfortableGpuMargin = (capacityBytes: number) => Math.max(2 * 2 ** 30, capacityBytes * .2);
 export type GpuAdviceBasis = 'memory-estimate' | 'weight-capacity' | 'publisher' | 'service' | 'dependent' | 'validation' | 'platform' | 'inventory' | 'format' | 'capacity';
 type CatalogArtifact = Pick<MemoryArtifact, 'id' | 'quantization' | 'repository' | 'repositoryRevision' | 'sourceIds' | 'weightFileBytes'>;
 export interface CatalogGpuPlan {
@@ -18,6 +20,8 @@ export interface CatalogGpuPlan {
   href: string;
   evidenceIds: string[];
   textOnly: boolean;
+  bytes: { weights: number; kv: number; recurrent: number; reserve: number; required: number; capacity: number; remaining: number };
+  status: 'comfortable' | 'tight' | 'insufficient';
 }
 
 // A CUDA route is not evidence for ROCm, MLX or an announced accelerator.
@@ -52,15 +56,26 @@ export function createCatalogGpuRecommendations(i18n: LlmI18n) {
   // KV heads can be replicated when TP exceeds their count. Never divide a
   // one-head cache by eight simply because eight devices have been selected.
   function fit(artifact: MemoryArtifact | CatalogArtifact, memory: MemoryPlan, kvHeads: number, count: number,
-    basis: CatalogGpuPlan['basis'], engine: string, href: string, evidenceIds: string[], textOnly: boolean, recurrentGiB = 0): CatalogGpuPlan[] {
-    const cachePerDevice = kvHeads > 0 ? memory.kvGiB * Math.ceil(kvHeads / count) / kvHeads : 0;
-    const perDeviceGiB = memory.weightGiB / count + cachePerDevice + recurrentGiB + 2;
-    const totalMemory = { ...memory, kvGiB: cachePerDevice * count, recurrentGiB: recurrentGiB * count,
-      reserveGiB: count * 2, budgetGiB: memory.weightGiB + (cachePerDevice + recurrentGiB + 2) * count };
-    return catalogGpus.filter(gpu => gpu.memoryGB >= perDeviceGiB
+    basis: CatalogGpuPlan['basis'], engine: string, href: string, evidenceIds: string[], textOnly: boolean, recurrentGiB = 0, scenario?: GpuScenario): CatalogGpuPlan[] {
+    const weights = artifact.weightFileBytes / count;
+    const kv = kvHeads > 0 ? memory.kvGiB * 2 ** 30 * Math.ceil(kvHeads / count) / kvHeads : 0;
+    const recurrent = recurrentGiB * 2 ** 30;
+    const reserve = 2 * 2 ** 30;
+    const required = weights + kv + recurrent + reserve;
+    const perDeviceGiB = required / 2 ** 30;
+    const totalMemory = { ...memory, kvGiB: kv * count / 2 ** 30, recurrentGiB: recurrent * count / 2 ** 30,
+      reserveGiB: count * 2, budgetGiB: required * count / 2 ** 30 };
+    return catalogGpus.filter(gpu => (!scenario?.gpu || gpu.id === scenario.gpu)
+      && (scenario?.gpu || gpu.memoryGB * 2 ** 30 >= required)
       && (!/NVFP4|MXFP4/i.test(artifact.quantization) || gpu.architecture.includes('Blackwell'))
       && (!/FP8/i.test(artifact.quantization) || /Ada|Hopper|Blackwell/.test(gpu.architecture)))
-      .map(gpu => ({ gpu, count, artifact, memory: totalMemory, perDeviceGiB, basis, engine, href, evidenceIds, textOnly }));
+      .map(gpu => {
+        // Catalog VRAM capacities follow the project's binary device-capacity convention.
+        const capacity = gpu.memoryGB * 2 ** 30, remaining = capacity - required;
+        return { gpu, count, artifact, memory: totalMemory, perDeviceGiB, basis, engine, href, evidenceIds, textOnly,
+          bytes: { weights, kv, recurrent, reserve, required, capacity, remaining },
+          status: remaining < 0 ? 'insufficient' : remaining < comfortableGpuMargin(capacity) ? 'tight' : 'comfortable' };
+      });
   }
 
   function nativeArtifact(listing: ArtifactListing): CatalogArtifact {
@@ -68,7 +83,11 @@ export function createCatalogGpuRecommendations(i18n: LlmI18n) {
       repositoryRevision: listing.repositoryRevision!, sourceIds: listing.evidenceIds, weightFileBytes: listing.totalBytes! };
   }
 
-  function plans(repository: LlmGuideRepository, model: ModelVersion): CatalogGpuPlan[] {
+  function plans(repository: LlmGuideRepository, model: ModelVersion, scenario: GpuScenario = referenceScenario, requestedCounts?: number[]): CatalogGpuPlan[] {
+    if (!Number.isSafeInteger(scenario.context) || scenario.context < 1 || scenario.context > 2 ** 21
+      || !Number.isSafeInteger(scenario.active) || scenario.active < 1 || scenario.active > 128
+      || !counts.includes(scenario.count)) return [];
+    const deviceCounts = requestedCounts ?? (scenario.gpu ? [scenario.count] : counts);
     if (constraint(repository, model)) return [];
     const p = profile(repository, model);
     if (p?.gpuConfigurations?.length) return [];
@@ -76,47 +95,55 @@ export function createCatalogGpuRecommendations(i18n: LlmI18n) {
     if (model.kind === 'generative' && model.inputModalities.every(m => m === 'text')) {
       for (const artifact of research.artifacts.filter(a => researchModel(repository, a.modelRepository)?.id === model.id
         && ['Q4_K_M', 'Q8_0'].includes(a.quantization))) {
-        for (const count of counts) {
-          const memory = calculateMemory(artifact, catalogGpuWorkload.context, catalogGpuWorkload.active, count);
+        for (const count of deviceCounts) {
+          const memory = calculateMemory(artifact, scenario.context, scenario.active, count);
+          if (count > 1 && (artifact.layers < count || artifact.kvHeads > 1 && artifact.kvHeads % count !== 0)) continue;
           if (memory) estimates.push(...fit(artifact, memory, artifact.kvHeads, count, 'memory-estimate', 'llama.cpp / CUDA',
-            `https://huggingface.co/${artifact.repository}/tree/${artifact.repositoryRevision}`, artifact.sourceIds.map(researchEvidenceId), false));
+            `https://huggingface.co/${artifact.repository}/tree/${artifact.repositoryRevision}`, artifact.sourceIds.map(researchEvidenceId), false, 0, scenario));
         }
       }
     }
     const listings = nativeFiles(repository, model);
     const route = p?.runGuides.find(g => !g.hardwareTarget && ['Transformers', 'vLLM', 'SGLang', 'Sentence Transformers', 'FlagEmbedding'].includes(g.engine));
     const geometry = p?.gpuMemory;
-    if (route && geometry && ['generative', 'vision-language'].includes(model.kind) && geometry.contextLimitTokens >= catalogGpuWorkload.context) {
+    if (route && geometry && ['generative', 'vision-language'].includes(model.kind) && geometry.contextLimitTokens >= scenario.context) {
       for (const listing of listings.filter(a => a.repositoryRevision === geometry.revision
         && (/^(bf16|bfloat16|fp16|float16|f16)$/i.test(a.precision ?? '') || a.precision === 'mixed' && geometry.nativeComputePrecision))) {
         const artifact = nativeArtifact(listing);
         if (listing.precision === 'mixed') artifact.quantization = `native / ${geometry.nativeComputePrecision} compute`;
-        const kvGiB = 2 * geometry.attentionLayers * geometry.kvHeads * geometry.headDim * catalogGpuWorkload.context * catalogGpuWorkload.active * 2 / 2 ** 30;
+        const kvGiB = 2 * geometry.attentionLayers * geometry.kvHeads * geometry.headDim * scenario.context * scenario.active * 2 / 2 ** 30;
         const memory = { weightGiB: listing.totalBytes! / 2 ** 30, kvGiB, reserveGiB: 2, budgetGiB: 0 };
-        for (const count of counts) estimates.push(...fit(artifact, memory, geometry.kvHeads, count, 'memory-estimate', route.engine,
+        for (const count of deviceCounts) {
+          // Multi-device estimates require an explicit serving route and partitionable cache geometry.
+          const parallelRoute = p?.runGuides.find(g => !g.hardwareTarget && ['vLLM', 'SGLang'].includes(g.engine));
+          if (count > 1 && (!parallelRoute || geometry.attentionLayers < count || geometry.kvHeads > 1 && geometry.kvHeads % count !== 0)) continue;
+          estimates.push(...fit(artifact, memory, geometry.kvHeads, count, 'memory-estimate', count > 1 ? parallelRoute!.engine : route.engine,
           listing.filesUrl, [...new Set([...listing.evidenceIds, ...geometry.evidenceIds, ...route.evidenceIds])],
-          model.inputModalities.some(m => m !== 'text'), geometry.recurrentStateBytes * catalogGpuWorkload.active / 2 ** 30));
+          model.inputModalities.some(m => m !== 'text'), geometry.recurrentStateBytes * scenario.active / 2 ** 30, scenario));
+        }
       }
     }
     if (estimates.length) return estimates;
+    // A known cache beyond its reviewed context must not silently become a weight-only execution result.
+    if (geometry && scenario.context > geometry.contextLimitTokens) return [];
     // This is only a weight-capacity screen, never a fabricated KV/activation
     // estimate for an encoder, a multimodal workload or an unreviewed cache.
     if (!route) return [];
-    return listings.flatMap(listing => counts.flatMap(count => fit(nativeArtifact(listing),
+    return listings.flatMap(listing => deviceCounts.filter(count => count === 1).flatMap(count => fit(nativeArtifact(listing),
       { weightGiB: listing.totalBytes! / 2 ** 30, kvGiB: 0, reserveGiB: 2, budgetGiB: 0 }, 0, count,
-      'weight-capacity', route.engine, listing.filesUrl, [...new Set([...listing.evidenceIds, ...route.evidenceIds])], false)));
+      'weight-capacity', route.engine, listing.filesUrl, [...new Set([...listing.evidenceIds, ...route.evidenceIds])], false, 0, scenario)));
   }
 
   const order = (a: CatalogGpuPlan, b: CatalogGpuPlan) => a.count - b.count
     || a.gpu.memoryGB - b.gpu.memoryGB || (a.gpu.powerW ?? Infinity) - (b.gpu.powerW ?? Infinity)
     || a.gpu.id.localeCompare(b.gpu.id) || a.artifact.id.localeCompare(b.artifact.id);
   const precisionOrder = (p: CatalogGpuPlan) => p.artifact.quantization === 'Q8_0' ? 0 : /bf16|fp16|fp32|float/i.test(p.artifact.quantization) ? 1 : 2;
-  function recommendations(repository: LlmGuideRepository, model: ModelVersion) {
-    const candidates = plans(repository, model);
+  function recommendations(repository: LlmGuideRepository, model: ModelVersion, scenario?: GpuScenario) {
+    const candidates = plans(repository, model, { ...(scenario ?? referenceScenario), gpu: '' }, scenario ? [scenario.count] : undefined).filter(p => p.status !== 'insufficient');
     const publisherFloor = profile(repository, model)?.gpuMemoryRecommendation?.perDeviceGB ?? 0;
     const minimum = [...candidates].sort(order)[0];
     const preferred = candidates.filter(p => p.gpu.status === 'current' && p.gpu.memoryGB >= publisherFloor
-      && p.gpu.memoryGB - p.perDeviceGiB >= Math.max(2, p.gpu.memoryGB * .2))
+      && p.status === 'comfortable')
       .sort((a, b) => a.count - b.count || precisionOrder(a) - precisionOrder(b) || order(a, b))[0];
     return { minimum, preferred };
   }
@@ -176,5 +203,13 @@ export function createCatalogGpuRecommendations(i18n: LlmI18n) {
       'gpu-assumptions': { state: 'known', display: t('gpuAdvice.policy'), note: t('gpuAdvice.reason.' + status) } as ViewValue
     };
   }
-  return { plans, recommendations, cells, basis };
+  function selectedGpu(repository: LlmGuideRepository, model: ModelVersion, scenario: GpuScenario) {
+    const configurations = scenario.gpu ? plans(repository, model, scenario) : [];
+    const executable = configurations.filter(p => p.basis === 'memory-estimate' && p.status !== 'insufficient');
+    const publisher = !constraint(repository, model) && catalogGpus.some(g => g.id === scenario.gpu)
+      ? profile(repository, model)?.gpuConfigurations?.find(c => c.gpuId === scenario.gpu
+      && c.count === scenario.count && c.contextTokens === scenario.context && c.activeSequences === scenario.active) : undefined;
+    return { configurations, executable, publisher, matches: executable.length > 0 || !!publisher };
+  }
+  return { plans, recommendations, cells, basis, selectedGpu };
 }

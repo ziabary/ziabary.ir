@@ -248,7 +248,7 @@
               <ServingCapacityPlanner {locale} />
             {/if}
           {:else}
-            <LlmDataView onOpenModel={openModel} {config} evidence={llmRepository.evidence} rows={llmViewRows[config.id]} presetId={activeView === config.id ? activePreset : ''}>{#snippet controlsContent()}<LlmScoreSelector results={llmRepository.publishedEvaluations} />{/snippet}</LlmDataView>
+            <LlmDataView repository={llmRepository} onOpenModel={openModel} {config} evidence={llmRepository.evidence} rows={llmViewRows[config.id]} presetId={activeView === config.id ? activePreset : ''}>{#snippet controlsContent()}<LlmScoreSelector results={llmRepository.publishedEvaluations} />{/snippet}</LlmDataView>
           {/if}
           {@render viewReading(config.id, config.title)}
         {:else}

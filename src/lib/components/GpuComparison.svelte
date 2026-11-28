@@ -1,4 +1,5 @@
 <script lang="ts">
+  import LlmHardwareReturn from './LlmHardwareReturn.svelte';
   import { onMount, tick } from 'svelte';
   import { imageAttributes } from '$lib/images';
   import { hardwareText, hardwareGpus, type HardwareLocale } from '$lib/i18n/gpu';
@@ -290,6 +291,8 @@
   ].filter((column) => !hiddenColumns.includes(column));
   $: totalColumns = 3 + activeColumns.length;
 </script>
+
+<LlmHardwareReturn {locale} />
 
 <section class="explorer" bind:this={explorer} dir={locale === 'fa' ? 'rtl' : 'ltr'} aria-labelledby="gpu-table-title">
   <header class="heading">

@@ -1,6 +1,7 @@
 [
   {
     "id": "gpufit1128",
+    "panel": "infrastructure",
     "guide": "llm",
     "date": "2026-11-28",
     "kind": "model",
@@ -85,6 +86,7 @@
   },
   {
     "id": "llmgpufit",
+    "panel": "infrastructure",
     "guide": "llm",
     "date": "2026-11-24",
     "kind": "model",

@@ -1,4 +1,7 @@
 <script lang="ts">
+  import { serverProfileForGpu } from '$lib/llm/gpu-scenario';
+  import LlmHardwareReturn from './LlmHardwareReturn.svelte';
+  import { page } from '$app/stores';
   import { onMount, tick } from 'svelte';
   import { imageAttributes } from '$lib/images';
   import { hardwareText, hardwareServers, hardwareGpuProfiles, type HardwareLocale } from '$lib/i18n/gpu';
@@ -93,6 +96,14 @@
       const anchor = event.target instanceof Element ? event.target.closest('a') : null;
       if (anchor?.href === location.href && !event.ctrlKey && !event.metaKey && !event.shiftKey && event.button === 0) fromHash();
     };
+    const gpuId = $page.url.searchParams.get('llm-gpu') ?? '';
+    const linkedProfile = serverGpuProfiles.find(p => p.id === serverProfileForGpu(gpuId));
+    if (linkedProfile) {
+      applyProfile(linkedProfile.id);
+      const count = Number($page.url.searchParams.get('llm-count'));
+      requiredGpuCount = [1,2,4,8].includes(count) ? count : 1;
+      preset = 'custom';
+    }
     fromHash(); window.addEventListener('hashchange',fromHash); document.addEventListener('click',repeatLink);
     return () => { window.removeEventListener('hashchange',fromHash); document.removeEventListener('click',repeatLink); };
   });
@@ -314,6 +325,8 @@
   $: validatedMatches = visible.filter((record) => compatibility(record) === 'validated').length;
   $: pcieMatches = visible.filter((record) => record.acceleratorForm === 'pcie-card').length;
 </script>
+
+<LlmHardwareReturn {locale} />
 
 <section class="explorer" dir={locale === 'fa' ? 'rtl' : 'ltr'} aria-labelledby="server-table-title">
   <header class="heading">

@@ -1,4 +1,9 @@
 <script lang="ts">
+  import LlmGpuScenarioControls from './LlmGpuScenarioControls.svelte';
+  import { catalogGpus, createCatalogGpuRecommendations } from '$lib/llm/gpu-recommendations';
+  import { readGpuScenario, gpuScenarioUrl, type GpuScenario } from '$lib/llm/gpu-scenario';
+  import { gpuScenarioCopy } from '$lib/llm/gpu-scenario-copy';
+  import type { LlmGuideRepository } from '$lib/llm/schema';
   import { apiModels } from '$lib/llm/api-models';
   import { localized } from '$lib/llm/wizard-core';
   import { page } from '$app/stores';
@@ -42,6 +47,20 @@
   export let evidence: Evidence[] = [];
   export let onOpenModel: ((id: string, panel?: string) => void) | undefined = undefined;
 
+  export let repository: LlmGuideRepository | undefined = undefined;
+  const gpuAdvice = createCatalogGpuRecommendations(i18n);
+  const gpuCopy = gpuScenarioCopy(locale);
+  let gpuPickerOpen = false;
+  let gpuPicker: HTMLDivElement;
+  $: gpuScenario = readGpuScenario(browser ? $page.url.searchParams : new URLSearchParams(), catalogGpus);
+  $: chosenGpu = catalogGpus.find(g => g.id === gpuScenario.gpu);
+  $: gpuMatches = new Map<string, ReturnType<typeof gpuAdvice.selectedGpu>>(repository && config.id === 'model-catalog' && chosenGpu
+    ? repository.models.map(model => [model.id, gpuAdvice.selectedGpu(repository!, model, gpuScenario)] as const) : []);
+  $: gpuCompareHref = `${locale === 'fa' ? '' : '/' + locale}/guides/gpu-selection/?llm-return=${encodeURIComponent(browser ? $page.url.pathname + $page.url.search : $page.url.pathname)}#gpu-comparison-table`;
+  async function changeGpu(changes: Partial<GpuScenario>) {
+    await goto(gpuScenarioUrl($page.url, changes), {noScroll:true,keepFocus:true});
+  }
+  async function revealGpuPicker() { gpuPickerOpen = true; await tick(); gpuPicker?.querySelector<HTMLSelectElement>('select')?.focus(); }
   const numbers = new Intl.NumberFormat(numberFormat);
   let query = '';
   let apiProvider = '';
@@ -74,8 +93,8 @@
   $: effectiveFilters = populateLlmFilterOptions(rows, config.filters, selections, query);
   $: mainFilters = effectiveFilters.filter((filter) => filter.level === 'main');
   $: advancedFilters = effectiveFilters.filter((filter) => filter.level === 'advanced');
-  $: activeCount = activeFilterCount(selections) + (query.trim() ? 1 : 0);
-  $: filteredRows = filterLlmRows(rows, effectiveFilters, selections, query).filter(row => !onlySelected || selectedIds.includes(row.id));
+  $: activeCount = activeFilterCount(selections) + (query.trim() ? 1 : 0) + (chosenGpu && config.id === 'model-catalog' ? 1 : 0);
+  $: filteredRows = filterLlmRows(rows, effectiveFilters, selections, query).filter(row => (!onlySelected || selectedIds.includes(row.id)) && (!chosenGpu || config.id !== 'model-catalog' || gpuMatches.get(row.modelId ?? row.id)?.matches));
   $: apiProviders = [...new Set(apiModels.map(model => model.provider))].sort();
   $: apiMatches = config.id==='model-catalog' ? apiModels.filter(m=>(!apiProvider || m.provider===apiProvider) && (!query.trim()||`${m.name} ${m.id} ${m.provider} ${m.snapshot}`.toLowerCase().includes(query.trim().toLowerCase()))):[];
   $: visibleRows = sortLlmRows(filteredRows, sortKey, sortDirection);
@@ -228,7 +247,14 @@
   </header>
   {@render controlsContent?.()}
   {#if config.id === 'model-catalog'}
-    <p class="gpu-advice-note">{t('gpuAdvice.policy')}</p>
+    <aside class="gpu-discovery" aria-label={gpuCopy('title')}>
+      <h3>{gpuCopy('title')}</h3><p>{gpuCopy('intro')}</p>
+      <div class="gpu-actions"><button type="button" aria-expanded={gpuPickerOpen} on:click={revealGpuPicker}>{chosenGpu ? gpuCopy('change') : gpuCopy('choose')}</button><a href={gpuCompareHref}>{gpuCopy('compare')}</a></div>
+      {#if gpuPickerOpen || chosenGpu}<div bind:this={gpuPicker}><LlmGpuScenarioControls scenario={gpuScenario} onChange={changeGpu} /></div>{/if}
+      {#if chosenGpu}<div class="active-gpu-filter" aria-live="polite"><strong><bdi>{numbers.format(gpuScenario.count)} × {chosenGpu.model}</bdi> · {gpuCopy('capacity')}: <bdi>{numbers.format(chosenGpu.memoryGB)} GiB</bdi></strong><p>{gpuCopy('scenario')}: <bdi>{numbers.format(gpuScenario.context)}</bdi> {gpuCopy('context')} · {numbers.format(gpuScenario.active)} {gpuCopy('active')} · {numbers.format(visibleRows.length)} {gpuCopy('matching')}</p><button type="button" on:click={() => changeGpu({gpu:''})}>{gpuCopy('clear')}</button></div>{/if}
+    </aside>
+    <p class="gpu-advice-note">{gpuCopy('reference')} {t('gpuAdvice.policy')}</p>
+    {#if chosenGpu && !visibleRows.length}<aside class="gpu-empty" role="status"><p>{gpuCopy('noMatches')}</p><div class="gpu-actions"><button type="button" on:click={() => changeGpu({context:Math.max(1,Math.floor(gpuScenario.context/2))})}>{gpuCopy('reduceContext')}</button><button type="button" disabled={gpuScenario.active===1} on:click={() => changeGpu({active:Math.max(1,Math.floor(gpuScenario.active/2))})}>{gpuCopy('reduceActive')}</button><button type="button" on:click={revealGpuPicker}>{gpuCopy('change')}</button><a href={gpuCompareHref}>{gpuCopy('compare')}</a></div></aside>{/if}
   {/if}
 
   {#if activePreset}
@@ -372,6 +398,7 @@
               {:else}<span>{column.label}</span>{/if}
               {#if config.compact && column.key !== config.defaultColumns[0].key}<button class="hide-column" type="button" aria-label={t('LlmDataView.0958', column.label)} title={t('LlmDataView.0959', column.label)} on:click={() => toggleColumn(column.key)}><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg></button>{/if}
               </div>
+              {#if ['minimum-gpu','preferred-gpu'].includes(column.key)}<small class="gpu-reference">{gpuCopy('reference')}</small>{/if}
             </th>
           {/each}
           {#each displayedMatrixColumns as column}
@@ -390,6 +417,13 @@
                   {#if llmBrand(row.brandId ?? row.modelId ?? row.label)}<img src={llmBrand(row.brandId ?? row.modelId ?? row.label)} alt="" width="34" height="34" loading="lazy" />{/if}
                   {#if row.modelId && onOpenModel}<button class="profile-link" type="button" aria-haspopup="dialog" on:click={() => onOpenModel?.(row.modelId!)}><bdi>{row.label}</bdi><small>{t('LlmDataView.0963')}</small></button>{:else}<LlmValue value={cell(row, column.key) ?? row.details[column.key]} compact={config.compact} />{/if}
                 </div>
+                {#if chosenGpu && config.id === 'model-catalog'}
+                  <div class="gpu-row-versions"><b>{gpuMatches.get(row.modelId ?? row.id)?.executable.length ? gpuCopy('estimate') : t('gpuAdvice.basis.publisher')}</b>
+                    {#each gpuMatches.get(row.modelId ?? row.id)?.configurations.filter(p => p.basis === 'memory-estimate') ?? [] as plan}<small><bdi>{plan.artifact.quantization}</bdi> · {plan.status === 'insufficient' ? gpuCopy('out') : gpuCopy(plan.status)} · <bdi>{new Intl.NumberFormat(numberFormat,{maximumFractionDigits:2}).format(plan.perDeviceGiB)} GiB</bdi> · <bdi>{plan.engine}</bdi></small>{/each}
+                    {#if gpuMatches.get(row.modelId ?? row.id)?.publisher}<small>{gpuCopy('publisher')}</small>{/if}
+                    <button type="button" on:click={() => onOpenModel?.(row.modelId ?? row.id, 'infrastructure')}>{gpuCopy('scenario')}</button>
+                  </div>
+                {/if}
                 {#if row.modelUrl}<a class="official-model" href={row.modelUrl} target="_blank" rel="noopener noreferrer">{t('LlmDataView.0964')}</a>{/if}
               {:else if column.key === 'published-quality' && row.modelId && onOpenModel && row.cells[column.key]?.state === 'known'}
                 <button type="button" class="profile-link" on:click={() => onOpenModel?.(row.modelId!, 'quality')}><LlmValue value={row.cells[column.key]} compact />←</button>
@@ -521,6 +555,8 @@
 {/snippet}
 
 <style>
+  .gpu-discovery,.gpu-empty{padding:18px;border:1px solid var(--line);border-inline-start:3px solid var(--teal);border-radius:9px;background:var(--soft);font-size:14px;line-height:1.9;margin:16px 0}.gpu-discovery h3{font-size:19px;margin:0}.gpu-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.gpu-discovery button,.gpu-empty button,.gpu-row-versions button{font:inherit;font-size:14px;padding:8px 12px;background:var(--paper);color:var(--link-ink);border:1px solid var(--line);border-radius:7px;cursor:pointer}.gpu-actions a{color:var(--link-ink)}.gpu-reference{display:block;max-width:210px;white-space:normal;font-size:12px;line-height:1.8;color:var(--muted)}.gpu-row-versions{display:grid;gap:7px;max-width:340px;white-space:normal;margin:12px 0;font-size:14px}.gpu-row-versions small{font-size:14px}.active-gpu-filter{padding-top:12px}.gpu-discovery button:focus-visible,.gpu-empty button:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+
   .catalog-more{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-block:14px;font-size:14px}.catalog-more p{margin:0}.catalog-more button{padding:8px 14px;border:1px solid var(--line);border-radius:6px;background:var(--soft);color:var(--ink);font:inherit;cursor:pointer}
   .gpu-advice-note{padding:14px 16px;border-inline-start:3px solid var(--teal);background:var(--soft);color:var(--muted);font-size:14px;line-height:1.9}
 .api-models{margin-block:16px;padding:16px;border:1px solid var(--line);border-radius:8px}.api-models article{padding-block:12px;border-top:1px solid var(--line)}.api-models p{font-size:14px;line-height:1.8}.api-models summary{cursor:pointer;font-weight:700}

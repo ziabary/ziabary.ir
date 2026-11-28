@@ -106,3 +106,15 @@ test('missing or invalid visit markers and unavailable storage do not enable not
   const existing = createReturningVisitCheck(() => ({getItem: () => '1', setItem: () => { throw new Error('full'); }}));
   assert.equal(existing(), true);
 });
+
+test('GPU feature announcements open the model memory panel in every edition', () => {
+  for (const id of ['gpufit1128', 'llmgpufit']) {
+    const item = guideUpdates.find(update => update.id === id);
+    assert.ok(item);
+    for (const locale of ['fa', 'en', 'es']) {
+      const url = new URL(guideUpdateHref(item, locale), 'https://ziabary.ir');
+      assert.equal(url.searchParams.get('model'), 'model:qwen-qwen3-8b');
+      assert.equal(url.searchParams.get('panel'), 'infrastructure');
+    }
+  }
+});

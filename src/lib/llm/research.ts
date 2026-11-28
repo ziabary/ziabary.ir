@@ -17,7 +17,7 @@ import rawSpecialized from '../../../data/llm/v0.2.0/data/specialized-models.jso
 import rawSoftware from '../../../data/llm/v0.2.0/data/software-guidance.json';
 import rawStartingPoints from '../../../data/llm/v0.2.0/data/task-starting-points.json';
 import { evaluationLanguage, samePublishedResult } from './evaluation';
-import { kvCacheGiB } from './memory-planning';
+import { kvCacheBytes } from './memory-planning';
 import type { LlmGuideRepository, Evidence, PublishedEvaluation, ArtifactListing } from './schema';
 export interface ReportedPerformance {
   id: string; publicationGroup: string; modelRepository?: string; modelLabel?: string;
@@ -153,11 +153,11 @@ function calculateMemory(artifact: MemoryArtifact, context: number, active: numb
   if (artifact.architecture === 'k2_horizon' && gpuCount !== 1) return undefined;
   if (!Number.isInteger(context) || context < 1 || context > artifact.artifactContextLimitTokens || !Number.isInteger(active) || active < 1 || !Number.isInteger(gpuCount) || gpuCount < 1) return undefined;
   if (![artifact.layers, artifact.kvHeads, artifact.headDim, artifact.weightFileBytes].every(value => Number.isFinite(value) && value > 0)) return undefined;
-  const weightGiB = artifact.weightFileBytes / 2 ** 30;
-  const kvGiB = kvCacheGiB(artifact.layers, artifact.kvHeads, artifact.headDim, context, active, memoryPolicy.kvBytesPerElement);
-  if (!Number.isFinite(kvGiB)) return undefined;
-  const reserveGiB = cpu ? memoryPolicy.cpuReserveGiB : memoryPolicy.gpuReserveGiBPerDevice * gpuCount;
-  return { weightGiB, kvGiB, reserveGiB, budgetGiB: weightGiB + kvGiB + reserveGiB };
+  const weightBytes = artifact.weightFileBytes;
+  const kvBytes = kvCacheBytes(artifact.layers, artifact.kvHeads, artifact.headDim, context, active, memoryPolicy.kvBytesPerElement);
+  if (!Number.isFinite(kvBytes)) return undefined;
+  const reserveBytes = (cpu ? memoryPolicy.cpuReserveGiB : memoryPolicy.gpuReserveGiBPerDevice * gpuCount) * 2 ** 30;
+  return { weightGiB: weightBytes / 2 ** 30, kvGiB: kvBytes / 2 ** 30, reserveGiB: reserveBytes / 2 ** 30, budgetGiB: (weightBytes + kvBytes + reserveBytes) / 2 ** 30 };
 }
 function memoryStatus(required: number, capacity: number, devices = 1) {
   if (required > capacity) return { id: 'over-budget', label: t('research.0657'), note: t('research.0658') };
