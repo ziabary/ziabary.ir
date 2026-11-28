@@ -1,5 +1,40 @@
 [
   {
+    "id": "nvidia-rubin-hpc",
+    "vendor": "NVIDIA",
+    "model": "Rubin HPC",
+    "status": "announced",
+    "gpuClass": "frontier",
+    "architecture": "Rubin HPC",
+    "year": 2028,
+    "memoryGB": 0,
+    "memoryType": "نوع و ظرفیت حافظه هنوز منتشر نشده",
+    "bandwidthTBs": 0,
+    "powerW": null,
+    "formFactor": "شتاب‌دهندهٔ HPC؛ فرم نهایی منتشر نشده",
+    "hostInterface": "رابط میزبان منتشر نشده",
+    "cooling": "خنک‌کاری منتشر نشده",
+    "compute": "بیش از ۵۰٬۰۰۰ هستهٔ CUDA؛ نرخ محاسباتی دقیق منتشر نشده است.",
+    "interconnect": "NVLink 7",
+    "partitioning": "جزئیات تقسیم‌بندی منتشر نشده",
+    "software": "CUDA / CUDA-X",
+    "workloads": [
+      "HPC"
+    ],
+    "bestFit": "رصد شبیه‌سازی علمی، مهندسی و تحلیل داده برای سامانه‌های آینده.",
+    "caution": "معرفی در ۱۶ نوامبر ۲۰۲۶؛ عرضه برای ۲۰۲۸ پیش‌بینی شده است. حافظه، توان و نرخ‌های محاسباتی اعلام نشده‌اند؛ برای پیشنهاد اجرای مدل استفاده نمی‌شود.",
+    "serverReady": false,
+    "sourceUrl": "https://blogs.nvidia.com/blog/rubin-hpc/",
+    "sourceLabel": "NVIDIA — Rubin HPC announcement, 2026-11-16",
+    "productKind": "ماژول",
+    "sourceTier": "سازنده",
+    "dataDisclosure": {
+      "memoryGB": "not-published",
+      "bandwidthTBs": "not-published",
+      "powerW": "not-published"
+    }
+  },
+  {
     "id": "nvidia-rtx-spark-n1x-laptop",
     "vendor": "NVIDIA",
     "model": "RTX Spark N1X (6144-core, laptop)",
@@ -1237,6 +1272,12 @@
         "group": "عرضه و منبع",
         "label": "وضعیت عرضه",
         "value": "عرضهٔ عمومی Vera Rubin NVL72 در OCI؛ ۲۷ اکتبر ۲۰۲۶",
+        "basis": "رسمی"
+      },
+      {
+        "group": "حافظه",
+        "label": "HGX NVL8 specification scope",
+        "value": "در صفحهٔ فعلی HGX، مشخصات کل NVL8 برابر ۲TB HBM4 و ۱۳۰TB/s است؛ جدول تک‌GPU همان صفحه ۲۸۸GB و ۲۲TB/s درج می‌کند. اعداد تک‌GPU را برای ظرفیت سامانه ضرب نکنید؛ پیکربندی OEM را جداگانه بررسی کنید.",
         "basis": "رسمی"
       }
     ]

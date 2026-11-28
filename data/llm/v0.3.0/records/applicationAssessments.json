@@ -2892,5 +2892,177 @@
     "evidenceIds": [
       "evidence:catchup1017-dory"
     ]
+  },
+  {
+    "id": "application-assessment:review1124-thinkingmachines-inkling-2-mini-coding-assistant",
+    "modelVersionId": "model:thinkingmachines-inkling-2-mini",
+    "modelRevision": "7a67ae2314b44ef05c87fd1d4d311c58aaeb18f6",
+    "applicationId": "coding-assistant",
+    "basis": "declared-capability",
+    "outcome": {
+      "state": "not-measured"
+    },
+    "summary": "کاربرد اعلامی ناشر؛ ارزیابی مستقل این کاربرد ثبت نشده است.",
+    "evidenceIds": [
+      "evidence:review1124-thinkingmachines-inkling-2-mini"
+    ]
+  },
+  {
+    "id": "application-assessment:review1124-thinkingmachines-inkling-2-mini-agents-tools",
+    "modelVersionId": "model:thinkingmachines-inkling-2-mini",
+    "modelRevision": "7a67ae2314b44ef05c87fd1d4d311c58aaeb18f6",
+    "applicationId": "agents-tools",
+    "basis": "declared-capability",
+    "outcome": {
+      "state": "not-measured"
+    },
+    "summary": "کاربرد اعلامی ناشر؛ ارزیابی مستقل این کاربرد ثبت نشده است.",
+    "evidenceIds": [
+      "evidence:review1124-thinkingmachines-inkling-2-mini"
+    ]
+  },
+  {
+    "id": "application-assessment:review1124-thinkingmachines-inkling-2-mini-document-vision",
+    "modelVersionId": "model:thinkingmachines-inkling-2-mini",
+    "modelRevision": "7a67ae2314b44ef05c87fd1d4d311c58aaeb18f6",
+    "applicationId": "document-vision",
+    "basis": "declared-capability",
+    "outcome": {
+      "state": "not-measured"
+    },
+    "summary": "کاربرد اعلامی ناشر؛ ارزیابی مستقل این کاربرد ثبت نشده است.",
+    "evidenceIds": [
+      "evidence:review1124-thinkingmachines-inkling-2-mini"
+    ]
+  },
+  {
+    "id": "application-assessment:review1124-thinkingmachines-inkling-2-mini-reasoning-analysis",
+    "modelVersionId": "model:thinkingmachines-inkling-2-mini",
+    "modelRevision": "7a67ae2314b44ef05c87fd1d4d311c58aaeb18f6",
+    "applicationId": "reasoning-analysis",
+    "basis": "declared-capability",
+    "outcome": {
+      "state": "not-measured"
+    },
+    "summary": "کاربرد اعلامی ناشر؛ ارزیابی مستقل این کاربرد ثبت نشده است.",
+    "evidenceIds": [
+      "evidence:review1124-thinkingmachines-inkling-2-mini"
+    ]
+  },
+  {
+    "id": "application-assessment:review1124-tencent-hy4-flash-coding-assistant",
+    "modelVersionId": "model:tencent-hy4-flash",
+    "modelRevision": "eccd3123eec73f2040f4c9ed0de1883593470510",
+    "applicationId": "coding-assistant",
+    "basis": "declared-capability",
+    "outcome": {
+      "state": "not-measured"
+    },
+    "summary": "کاربرد اعلامی ناشر؛ ارزیابی مستقل این کاربرد ثبت نشده است.",
+    "evidenceIds": [
+      "evidence:review1124-tencent-hy4-flash"
+    ]
+  },
+  {
+    "id": "application-assessment:review1124-tencent-hy4-flash-agents-tools",
+    "modelVersionId": "model:tencent-hy4-flash",
+    "modelRevision": "eccd3123eec73f2040f4c9ed0de1883593470510",
+    "applicationId": "agents-tools",
+    "basis": "declared-capability",
+    "outcome": {
+      "state": "not-measured"
+    },
+    "summary": "کاربرد اعلامی ناشر؛ ارزیابی مستقل این کاربرد ثبت نشده است.",
+    "evidenceIds": [
+      "evidence:review1124-tencent-hy4-flash"
+    ]
+  },
+  {
+    "id": "application-assessment:review1124-tencent-hy4-flash-document-vision",
+    "modelVersionId": "model:tencent-hy4-flash",
+    "modelRevision": "eccd3123eec73f2040f4c9ed0de1883593470510",
+    "applicationId": "document-vision",
+    "basis": "declared-capability",
+    "outcome": {
+      "state": "not-measured"
+    },
+    "summary": "کاربرد اعلامی ناشر؛ ارزیابی مستقل این کاربرد ثبت نشده است.",
+    "evidenceIds": [
+      "evidence:review1124-tencent-hy4-flash"
+    ]
+  },
+  {
+    "id": "application-assessment:review1124-tencent-hy4-flash-reasoning-analysis",
+    "modelVersionId": "model:tencent-hy4-flash",
+    "modelRevision": "eccd3123eec73f2040f4c9ed0de1883593470510",
+    "applicationId": "reasoning-analysis",
+    "basis": "declared-capability",
+    "outcome": {
+      "state": "not-measured"
+    },
+    "summary": "کاربرد اعلامی ناشر؛ ارزیابی مستقل این کاربرد ثبت نشده است.",
+    "evidenceIds": [
+      "evidence:review1124-tencent-hy4-flash"
+    ]
+  },
+  {
+    "id": "application-assessment:tencent-omnievie-4b-enterprise-rag",
+    "modelVersionId": "model:tencent-omnievie-4b",
+    "modelRevision": "bb026e67fd4600b737088903df736817a45d2e50",
+    "applicationId": "enterprise-rag",
+    "basis": "declared-capability",
+    "outcome": {
+      "state": "not-measured"
+    },
+    "limitations": [
+      "کیفیت فارسی و حافظهٔ اجرای کامل اندازه‌گیری نشده‌اند."
+    ],
+    "evidenceIds": [
+      "evidence:review1128-tencent-omnievie-4b-card",
+      "evidence:review1128-tencent-omnievie-4b-inventory"
+    ],
+    "summary": "embedding و بازیابی سند",
+    "primaryPurpose": true,
+    "rationale": "قابلیت embedding در کارت ناشر آمده است؛ کیفیت روی دادهٔ کاربر آزموده نشده است."
+  },
+  {
+    "id": "application-assessment:tencent-wepocketmodel-1-0-2b-enterprise-rag",
+    "modelVersionId": "model:tencent-wepocketmodel-1-0-2b",
+    "modelRevision": "68d8975772f76ea053ce9f696e47b185d51936b4",
+    "applicationId": "enterprise-rag",
+    "basis": "declared-capability",
+    "outcome": {
+      "state": "not-measured"
+    },
+    "limitations": [
+      "کیفیت فارسی و حافظهٔ اجرای کامل اندازه‌گیری نشده‌اند."
+    ],
+    "evidenceIds": [
+      "evidence:review1128-tencent-wepocketmodel-1-0-2b-card",
+      "evidence:review1128-tencent-wepocketmodel-1-0-2b-inventory"
+    ],
+    "summary": "embedding و بازیابی سند",
+    "primaryPurpose": false,
+    "rationale": "قابلیت embedding در کارت ناشر آمده است؛ کیفیت روی دادهٔ کاربر آزموده نشده است."
+  },
+  {
+    "id": "application-assessment:tencent-wepocketmodel-1-0-4b-enterprise-rag",
+    "modelVersionId": "model:tencent-wepocketmodel-1-0-4b",
+    "modelRevision": "d57517468ff546df8cb9c6da5c76319810d3523b",
+    "applicationId": "enterprise-rag",
+    "basis": "declared-capability",
+    "outcome": {
+      "state": "not-measured"
+    },
+    "limitations": [
+      "کیفیت فارسی و حافظهٔ اجرای کامل اندازه‌گیری نشده‌اند."
+    ],
+    "evidenceIds": [
+      "evidence:review1128-tencent-wepocketmodel-1-0-4b-card",
+      "evidence:review1128-tencent-wepocketmodel-1-0-4b-inventory"
+    ],
+    "summary": "embedding و بازیابی سند",
+    "primaryPurpose": false,
+    "rationale": "قابلیت embedding در کارت ناشر آمده است؛ کیفیت روی دادهٔ کاربر آزموده نشده است."
   }
 ]

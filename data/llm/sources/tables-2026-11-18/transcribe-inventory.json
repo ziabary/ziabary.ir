@@ -1,0 +1,193 @@
+{
+  "id": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+  "sha": "c17667641642c4265ff2b7037dd101b7d4567634",
+  "createdAt": "2026-10-07T22:50:21.000Z",
+  "lastModified": "2026-10-29T23:04:39.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 50260471,
+      "U8": 632302,
+      "BF16": 33646888256
+    },
+    "total": 33697781029
+  },
+  "siblings": [
+    {
+      "rfilename": ".eval_results/open_asr_leaderboard.yaml",
+      "blobId": "72ca5dc57d50377fb3fc8c76c2121d5f47a51ad3",
+      "size": 2170
+    },
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "02625d7c5634f24e734612c249c348b5858f48f0",
+      "size": 1615
+    },
+    {
+      "rfilename": "CONTRIBUTING.md",
+      "blobId": "6807091b28726060c9184bbf1e3db4b45cb5aeb5",
+      "size": 2179
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "6061ea30334268d5a2b1c7731392dcc4a3b321df",
+      "size": 2694
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "da407baa8fea24225511eb99047d79b93b5f6bf7",
+      "size": 130543
+    },
+    {
+      "rfilename": "THIRD_PARTY_NOTICES.md",
+      "blobId": "c148e445543b796eff56bda9004a005c34187f88",
+      "size": 2305
+    },
+    {
+      "rfilename": "alignment_tokenizer/tokenizer.json",
+      "blobId": "97b808bea9e7ea2b3396bc52ae94a5c0e03b1604",
+      "size": 2219772,
+      "lfs": {
+        "sha256": "acb39a7390bd09acf4c224e315427faf41c16a61a692ca8781a059b040c1eb34",
+        "size": 2219772,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "alignment_tokenizer/tokenizer_config.json",
+      "blobId": "019481b386f2e66b255a360299eb23564c9604c5",
+      "size": 307
+    },
+    {
+      "rfilename": "architecture.png",
+      "blobId": "c738890b043b57709619a3fe6f5246ffd1da934f",
+      "size": 57225
+    },
+    {
+      "rfilename": "chat_template.jinja",
+      "blobId": "e0ef8fed5adbe2d8bd5d7d3c391db397d237827d",
+      "size": 12482
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "b3e0b879564373bc346dd79215006db483e1f5f3",
+      "size": 439079
+    },
+    {
+      "rfilename": "finetune_gains.png",
+      "blobId": "2db155058055c47948b469d512fba5f143f2e0f9",
+      "size": 55125
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "23bf5c1fb0ae8cde04a9b6486da5261a1aa6f5f1",
+      "size": 56
+    },
+    {
+      "rfilename": "hero.png",
+      "blobId": "b15f07bfda8d82c36d7bdadcd4bd68cf19477f39",
+      "size": 174864,
+      "lfs": {
+        "sha256": "a7a120da10970753a539fc8426238bab866725ce75cf4e2b54d3a5dd75948efc",
+        "size": 174864,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "licenses/Qwen3-ASR-LICENSE.txt",
+      "blobId": "c347eb5ec781d2702623e8e2b5923fa1a766a64d",
+      "size": 11343
+    },
+    {
+      "rfilename": "licenses/vLLM-LICENSE.txt",
+      "blobId": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357
+    },
+    {
+      "rfilename": "llm_backbone/config.json",
+      "blobId": "f2faa27b7fae5ff95c950d820e6cf493a3d12d87",
+      "size": 2403
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "021a97ad84289c6fd11472b4bd129abbd1757260",
+      "size": 67496013734,
+      "lfs": {
+        "sha256": "03142dde5176c1d4df21ee829642745a1d670ea4d79e1a4684c64d53195acff2",
+        "size": 67496013734,
+        "pointerSize": 136
+      }
+    },
+    {
+      "rfilename": "processor_config.json",
+      "blobId": "9c67bd26453c8f6626ccc3488670de3cb96275f3",
+      "size": 685
+    },
+    {
+      "rfilename": "serving_performance.png",
+      "blobId": "1d1e1a87599d9ac2876db189d9d8bfe87186ba72",
+      "size": 50684
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "3635c6c518dd432a2ea6994e31a084a53ad6587e",
+      "size": 17078144,
+      "lfs": {
+        "sha256": "d071004cb4450d3aa31f87aab979cd09ffc99c4e709e6cf72c324346cd948d0d",
+        "size": 17078144,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "4769119ddddb089e5916ac95d48480360541b2b2",
+      "size": 11827
+    }
+  ],
+  "cardData": {
+    "license": "other",
+    "language": [
+      "cs",
+      "nl",
+      "en",
+      "fr",
+      "de",
+      "hi",
+      "it",
+      "ko",
+      "pl",
+      "pt",
+      "ru",
+      "sk",
+      "es",
+      "bg",
+      "hr",
+      "da",
+      "et",
+      "fi",
+      "hu",
+      "ja",
+      "lv",
+      "lt",
+      "ro",
+      "sl",
+      "sv",
+      "th",
+      "tr",
+      "uk",
+      "ar",
+      "bn",
+      "zh",
+      "el",
+      "he",
+      "id",
+      "mt",
+      "mr",
+      "tl",
+      "ta",
+      "te",
+      "vi"
+    ],
+    "license_name": "openmdw-1.1",
+    "license_link": "https://openmdw.ai/license/1-1/"
+  }
+}

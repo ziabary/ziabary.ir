@@ -56517,5 +56517,1180 @@
         "evidence:tables1108-parse-dflash2"
       ]
     }
+  },
+  {
+    "id": "model:meituan-longcat-2-5",
+    "familyId": "family:longcat",
+    "exactName": "LongCat-2.5",
+    "publisher": "Meituan",
+    "version": "60032d966e6369b822f0e61d2eff01368d38b111",
+    "aliases": [
+      "meituan-longcat/LongCat-2.5"
+    ],
+    "stage": "instruct",
+    "architecture": "moe",
+    "attentionArchitecture": "other",
+    "totalParametersB": {
+      "state": "known",
+      "value": 1600,
+      "evidenceIds": [
+        "evidence:atlas1118-meituan-longcat-2-5-card"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "known",
+      "value": 48,
+      "evidenceIds": [
+        "evidence:atlas1118-meituan-longcat-2-5-card"
+      ],
+      "unit": "billion-parameters"
+    },
+    "kind": "vision-language",
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "applications": [
+      "coding-assistant",
+      "agents-tools",
+      "document-vision",
+      "reasoning-analysis"
+    ],
+    "languages": [],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "unknown"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-11-18",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:atlas1118-meituan-longcat-2-5-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://huggingface.co/meituan-longcat/LongCat-2.5/blob/60032d966e6369b822f0e61d2eff01368d38b111/LICENSE",
+        "evidenceIds": [
+          "evidence:atlas1118-meituan-longcat-2-5-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:atlas1118-meituan-longcat-2-5-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:atlas1118-meituan-longcat-2-5-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:atlas1118-meituan-longcat-2-5-card",
+      "evidence:atlas1118-meituan-longcat-2-5-license",
+      "evidence:atlas1118-meituan-longcat-2-5-files",
+      "evidence:atlas1118-meituan-longcat-2-5-config"
+    ],
+    "thinkingMode": "switchable",
+    "configurationContext": {
+      "state": "known",
+      "value": 524288,
+      "evidenceIds": [
+        "evidence:atlas1118-meituan-longcat-2-5-config"
+      ],
+      "unit": "token"
+    },
+    "localExecutionStatus": "requires-validation"
+  },
+  {
+    "id": "model:nvidia-nemotron-3-5-transcribe-30b-a4b",
+    "familyId": "family:nemotron",
+    "exactName": "Nemotron-3.5-Transcribe-30B-A4B",
+    "publisher": "NVIDIA",
+    "version": "c17667641642c4265ff2b7037dd101b7d4567634",
+    "aliases": [
+      "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+    ],
+    "stage": "instruct",
+    "architecture": "moe",
+    "attentionArchitecture": "hybrid",
+    "totalParametersB": {
+      "state": "known",
+      "value": 34,
+      "evidenceIds": [
+        "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "known",
+      "value": 4.3,
+      "evidenceIds": [
+        "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+      ],
+      "unit": "billion-parameters"
+    },
+    "kind": "other",
+    "inputModalities": [
+      "audio",
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "applications": [
+      "text-work",
+      "structured-extraction"
+    ],
+    "languages": [
+      {
+        "language": "cs",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "nl",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "en",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "fr",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "de",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "hi",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "it",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "ko",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "pl",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "pt",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "ru",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "sk",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "es",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "bg",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "hr",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "da",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "et",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "fi",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "hu",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "ja",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "lv",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "lt",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "ro",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "sl",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "sv",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "th",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "tr",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "uk",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "ar",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "bn",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "zh",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "el",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "he",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "id",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "mt",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "mr",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "tl",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "ta",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "te",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      },
+      {
+        "language": "vi",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+          ]
+        }
+      }
+    ],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "known",
+      "value": 65536,
+      "evidenceIds": [
+        "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+      ],
+      "unit": "token"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-11-18",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "OpenMDW-1.1",
+        "evidenceIds": [
+          "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/blob/c17667641642c4265ff2b7037dd101b7d4567634/LICENSE",
+        "evidenceIds": [
+          "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card",
+      "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-license",
+      "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-files",
+      "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-config"
+    ],
+    "configurationContext": {
+      "state": "known",
+      "value": 262144,
+      "evidenceIds": [
+        "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-config"
+      ],
+      "unit": "token"
+    },
+    "releasedOn": "2026-10-28"
+  },
+  {
+    "id": "model:qvac-botpsy-0-8b",
+    "familyId": "family:qvac",
+    "exactName": "BotPsy-0.8B",
+    "publisher": "Tether AI Research / QVAC",
+    "version": "24561e9681643eaf807fc28b0875210cb17f89c1",
+    "aliases": [
+      "qvac/BotPsy-0.8B"
+    ],
+    "stage": "reasoning",
+    "architecture": "dense",
+    "attentionArchitecture": "hybrid",
+    "totalParametersB": {
+      "state": "known",
+      "value": 0.8,
+      "evidenceIds": [
+        "evidence:atlas1118-qvac-botpsy-0-8b-card"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "not-applicable"
+    },
+    "kind": "generative",
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "applications": [
+      "agents-tools"
+    ],
+    "languages": [
+      {
+        "language": "en",
+        "declared": {
+          "state": "known",
+          "value": true,
+          "evidenceIds": [
+            "evidence:atlas1118-qvac-botpsy-0-8b-card"
+          ]
+        }
+      }
+    ],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "unknown"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-11-18",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:atlas1118-qvac-botpsy-0-8b-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://huggingface.co/qvac/BotPsy-0.8B/blob/24561e9681643eaf807fc28b0875210cb17f89c1/LICENSE",
+        "evidenceIds": [
+          "evidence:atlas1118-qvac-botpsy-0-8b-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:atlas1118-qvac-botpsy-0-8b-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:atlas1118-qvac-botpsy-0-8b-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:atlas1118-qvac-botpsy-0-8b-card",
+      "evidence:atlas1118-qvac-botpsy-0-8b-license",
+      "evidence:atlas1118-qvac-botpsy-0-8b-files",
+      "evidence:atlas1118-qvac-botpsy-0-8b-config"
+    ],
+    "thinkingMode": "thinking-only",
+    "configurationContext": {
+      "state": "known",
+      "value": 262144,
+      "evidenceIds": [
+        "evidence:atlas1118-qvac-botpsy-0-8b-config"
+      ],
+      "unit": "token"
+    }
+  },
+  {
+    "id": "model:thinkingmachines-inkling-2-mini",
+    "familyId": "family:inkling",
+    "exactName": "Inkling 2 Mini",
+    "publisher": "Thinking Machines Lab",
+    "version": "7a67ae2314b44ef05c87fd1d4d311c58aaeb18f6",
+    "aliases": [
+      "thinkingmachines/Inkling-2-Mini"
+    ],
+    "stage": "reasoning",
+    "thinkingMode": "thinking-only",
+    "architecture": "moe",
+    "attentionArchitecture": "hybrid",
+    "totalParametersB": {
+      "state": "known",
+      "value": 26.4,
+      "evidenceIds": [
+        "evidence:review1124-thinkingmachines-inkling-2-mini"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "known",
+      "value": 3.4,
+      "evidenceIds": [
+        "evidence:review1124-thinkingmachines-inkling-2-mini"
+      ],
+      "unit": "billion-parameters"
+    },
+    "kind": "vision-language",
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "applications": [
+      "coding-assistant",
+      "agents-tools",
+      "document-vision",
+      "reasoning-analysis"
+    ],
+    "languages": [],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "known",
+      "value": 1048576,
+      "evidenceIds": [
+        "evidence:review1124-thinkingmachines-inkling-2-mini"
+      ],
+      "unit": "token"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-11-24",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1124-thinkingmachines-inkling-2-mini-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://www.apache.org/licenses/LICENSE-2.0",
+        "evidenceIds": [
+          "evidence:review1124-thinkingmachines-inkling-2-mini-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1124-thinkingmachines-inkling-2-mini-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1124-thinkingmachines-inkling-2-mini-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:review1124-thinkingmachines-inkling-2-mini",
+      "evidence:review1124-thinkingmachines-inkling-2-mini-inventory",
+      "evidence:review1124-thinkingmachines-inkling-2-mini-license"
+    ],
+    "releasedOn": "2026-11-20"
+  },
+  {
+    "id": "model:tencent-hy4-flash",
+    "familyId": "family:hunyuan",
+    "exactName": "Hy4-flash",
+    "publisher": "Tencent",
+    "version": "eccd3123eec73f2040f4c9ed0de1883593470510",
+    "aliases": [
+      "tencent/Hy4-flash"
+    ],
+    "stage": "reasoning",
+    "thinkingMode": "switchable",
+    "architecture": "moe",
+    "attentionArchitecture": "hybrid",
+    "totalParametersB": {
+      "state": "known",
+      "value": 220,
+      "evidenceIds": [
+        "evidence:review1124-tencent-hy4-flash"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "known",
+      "value": 12,
+      "evidenceIds": [
+        "evidence:review1124-tencent-hy4-flash"
+      ],
+      "unit": "billion-parameters"
+    },
+    "kind": "vision-language",
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "applications": [
+      "coding-assistant",
+      "agents-tools",
+      "document-vision",
+      "reasoning-analysis"
+    ],
+    "languages": [],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "known",
+      "value": 1048576,
+      "evidenceIds": [
+        "evidence:review1124-tencent-hy4-flash"
+      ],
+      "unit": "token"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-11-24",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Tencent Hy License 1.0",
+        "evidenceIds": [
+          "evidence:review1124-tencent-hy4-flash-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://huggingface.co/tencent/Hy4-flash/blob/eccd3123eec73f2040f4c9ed0de1883593470510/LICENSE",
+        "evidenceIds": [
+          "evidence:review1124-tencent-hy4-flash-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "restricted",
+        "evidenceIds": [
+          "evidence:review1124-tencent-hy4-flash-license"
+        ]
+      },
+      "restrictions": [
+        "مجوز اختصاصی Tencent Hy؛ بند ۱۰ برای برخی کسب‌وکارهای بزرگ MaaS مجوز جداگانه می‌خواهد. شرایط کامل و استثنای استفادهٔ داخلی را بخوانید."
+      ],
+      "evidenceIds": [
+        "evidence:review1124-tencent-hy4-flash-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:review1124-tencent-hy4-flash",
+      "evidence:review1124-tencent-hy4-flash-inventory",
+      "evidence:review1124-tencent-hy4-flash-license"
+    ]
+  },
+  {
+    "id": "model:tencent-omnievie-4b",
+    "familyId": "family:omnievie",
+    "exactName": "OmniEVIE-4B",
+    "publisher": "Tencent",
+    "version": "bb026e67fd4600b737088903df736817a45d2e50",
+    "aliases": [
+      "tencent/OmniEVIE-4B"
+    ],
+    "stage": "other",
+    "architecture": "dense",
+    "attentionArchitecture": "hybrid",
+    "totalParametersB": {
+      "state": "known",
+      "value": 4.544510464,
+      "evidenceIds": [
+        "evidence:review1128-tencent-omnievie-4b-inventory"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "not-applicable"
+    },
+    "kind": "embedding",
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "embedding"
+    ],
+    "applications": [
+      "enterprise-rag"
+    ],
+    "languages": [],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "unknown"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-11-28",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1128-tencent-omnievie-4b-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://huggingface.co/tencent/OmniEVIE-4B/blob/bb026e67fd4600b737088903df736817a45d2e50/LICENSE.txt",
+        "evidenceIds": [
+          "evidence:review1128-tencent-omnievie-4b-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1128-tencent-omnievie-4b-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1128-tencent-omnievie-4b-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:review1128-tencent-omnievie-4b-card",
+      "evidence:review1128-tencent-omnievie-4b-inventory",
+      "evidence:review1128-tencent-omnievie-4b-license"
+    ],
+    "specializedSpecs": {
+      "task": {
+        "state": "known",
+        "value": "بازیابی متن، تصویر، سند و ویدئو",
+        "evidenceIds": [
+          "evidence:review1128-tencent-omnievie-4b-card"
+        ]
+      },
+      "output": {
+        "state": "known",
+        "value": "دنبالهٔ بردارهای ۲۰۴۸بُعدی؛ Prefix-MRL از ۶۴ تا ۲۰۴۸",
+        "evidenceIds": [
+          "evidence:review1128-tencent-omnievie-4b-card"
+        ]
+      },
+      "embeddingDimensions": {
+        "state": "known",
+        "value": 2048,
+        "evidenceIds": [
+          "evidence:review1128-tencent-omnievie-4b-card"
+        ]
+      },
+      "embeddingRepresentation": "multi-vector",
+      "poolingOrScoring": {
+        "state": "known",
+        "value": "امتیازدهی late interaction؛ خروجی چندبرداری",
+        "evidenceIds": [
+          "evidence:review1128-tencent-omnievie-4b-card"
+        ]
+      },
+      "features": {
+        "state": "known",
+        "value": "متن، تصویر و ویدئو؛ بدون مسیر صوت ثبت‌شده",
+        "evidenceIds": [
+          "evidence:review1128-tencent-omnievie-4b-card"
+        ]
+      },
+      "languages": {
+        "state": "unknown"
+      }
+    }
+  },
+  {
+    "id": "model:tencent-wepocketmodel-1-0-2b",
+    "familyId": "family:wepocket",
+    "exactName": "WePocketModel 1.0 2B",
+    "publisher": "Tencent",
+    "version": "68d8975772f76ea053ce9f696e47b185d51936b4",
+    "aliases": [
+      "tencent/WePocketModel1.0-2B"
+    ],
+    "stage": "instruct",
+    "architecture": "dense",
+    "attentionArchitecture": "hybrid",
+    "totalParametersB": {
+      "state": "known",
+      "value": 2.213241664,
+      "evidenceIds": [
+        "evidence:review1128-tencent-wepocketmodel-1-0-2b-inventory"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "not-applicable"
+    },
+    "kind": "vision-language",
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text",
+      "embedding",
+      "structured-data"
+    ],
+    "applications": [
+      "text-work",
+      "document-vision",
+      "enterprise-rag"
+    ],
+    "languages": [],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "unknown"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-11-28",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1128-tencent-wepocketmodel-1-0-2b-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://huggingface.co/tencent/WePocketModel1.0-2B/blob/68d8975772f76ea053ce9f696e47b185d51936b4/LICENSE.txt",
+        "evidenceIds": [
+          "evidence:review1128-tencent-wepocketmodel-1-0-2b-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1128-tencent-wepocketmodel-1-0-2b-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1128-tencent-wepocketmodel-1-0-2b-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:review1128-tencent-wepocketmodel-1-0-2b-card",
+      "evidence:review1128-tencent-wepocketmodel-1-0-2b-inventory",
+      "evidence:review1128-tencent-wepocketmodel-1-0-2b-license"
+    ]
+  },
+  {
+    "id": "model:tencent-wepocketmodel-1-0-4b",
+    "familyId": "family:wepocket",
+    "exactName": "WePocketModel 1.0 4B",
+    "publisher": "Tencent",
+    "version": "d57517468ff546df8cb9c6da5c76319810d3523b",
+    "aliases": [
+      "tencent/WePocketModel1.0-4B"
+    ],
+    "stage": "instruct",
+    "architecture": "dense",
+    "attentionArchitecture": "hybrid",
+    "totalParametersB": {
+      "state": "known",
+      "value": 4.539265536,
+      "evidenceIds": [
+        "evidence:review1128-tencent-wepocketmodel-1-0-4b-inventory"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "not-applicable"
+    },
+    "kind": "vision-language",
+    "inputModalities": [
+      "text",
+      "image"
+    ],
+    "outputModalities": [
+      "text",
+      "embedding",
+      "structured-data"
+    ],
+    "applications": [
+      "text-work",
+      "document-vision",
+      "enterprise-rag"
+    ],
+    "languages": [],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "unknown"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-11-28",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1128-tencent-wepocketmodel-1-0-4b-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://huggingface.co/tencent/WePocketModel1.0-4B/blob/d57517468ff546df8cb9c6da5c76319810d3523b/LICENSE.txt",
+        "evidenceIds": [
+          "evidence:review1128-tencent-wepocketmodel-1-0-4b-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1128-tencent-wepocketmodel-1-0-4b-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1128-tencent-wepocketmodel-1-0-4b-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:review1128-tencent-wepocketmodel-1-0-4b-card",
+      "evidence:review1128-tencent-wepocketmodel-1-0-4b-inventory",
+      "evidence:review1128-tencent-wepocketmodel-1-0-4b-license"
+    ]
   }
 ]

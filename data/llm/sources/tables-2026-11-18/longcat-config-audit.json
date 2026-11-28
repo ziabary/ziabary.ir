@@ -1,0 +1,7 @@
+{
+  "model_type": "pro_v",
+  "architectures": [
+    "LongcatCausalLM"
+  ],
+  "max_position_embeddings": 524288
+}

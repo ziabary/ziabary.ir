@@ -55,6 +55,27 @@ export function buildWizardResult(repository:LlmGuideRepository,raw:WizardAnswer
   because:[],assumptions:[],answerIds:['phase','audience','users','concurrency','hardware','deployment','owner'],evidenceIds:['https://docs.vllm.ai/en/stable/']
  });
  const target=requestedSpecialty(a);
+ if(isLocal(a)&&candidates.some(c=>c.runtime==='vLLM'))decisions.push({
+  id:'vllm034-kv-after-warmup',area:'deployment',status:'conditional',answerIds:['hardware','deployment','concurrency'],because:[],assumptions:[],
+  evidenceIds:['https://github.com/vllm-project/vllm/releases/tag/v0.34.0'],
+  conclusion:L('در vLLM 0.34.0، مسیر GPU فقط Model Runner V2 است. در CUDA و ROCm، کش KV به‌طور پیش‌فرض پس از warmup و ضبط گراف، از حافظهٔ آزاد اندازه‌گذاری می‌شود؛ ظرفیت واقعی از اجرای همان مدل به دست می‌آید و این ویزارد ضریب ثابتی به حافظه یا سرعت اضافه نمی‌کند.',
+   'In vLLM 0.34.0, Model Runner V2 is the only GPU runner. On CUDA and ROCm, default KV sizing uses free memory after warmup and graph capture; capacity comes from running the actual model, and this wizard applies no fixed memory or speed multiplier.',
+   'En vLLM 0.34.0, Model Runner V2 es el único ejecutor GPU. En CUDA y ROCm, KV se dimensiona con la memoria libre tras calentamiento y captura del grafo; la capacidad depende de la ejecución real y el asistente no aplica un factor fijo de memoria ni velocidad.')
+ });
+ if(candidates.some(c=>c.model.id==='model:qvac-botpsy-0-8b'))decisions.push({
+  id:'botpsy-thinking-template',area:'deployment',status:'conditional',answerIds:['task','deployment'],because:[],assumptions:[],
+  evidenceIds:['https://huggingface.co/qvac/BotPsy-0.8B'],
+  conclusion:L('برای BotPsy-0.8B مقدار enable_thinking=True را در chat template فعال کنید؛ قالب پیش‌فرض غیرتفکری است. در vLLM، مسیر --language-model-only و parser ابزار qwen3_xml را نگه دارید. این مدل متنی برای فراخوانی ابزار در کارهای سبک عرضه شده است.',
+   'Enable enable_thinking=True in the BotPsy-0.8B chat template; its default is non-thinking. With vLLM, retain --language-model-only and the qwen3_xml tool parser. This text model is released for lightweight tool-calling tasks.',
+   'Active enable_thinking=True en la plantilla de BotPsy-0.8B; el valor predeterminado desactiva el razonamiento. En vLLM mantenga --language-model-only y el parser qwen3_xml. Es un modelo textual para tareas ligeras con herramientas.')
+ });
+ if(isLocal(a)&&a.hardware==='gpu'&&/apple\s+silicon|\bm[1-9]\d?\b/i.test(a.gpuName??'')&&candidates.some(c=>c.runtime==='llama.cpp'))decisions.push({
+  id:'llama-metal-solve-tri-1118',area:'deployment',status:'conditional',answerIds:['hardware','deployment'],because:[],assumptions:[],
+  evidenceIds:['https://github.com/ggml-org/llama.cpp/releases/tag/b12307'],
+  conclusion:L('اصلاح خواندن خارج از محدوده در کرنل SOLVE_TRI متال از b12307 ثبت شده است. این یک اصلاح صحت اجراست؛ از آن کاهش عمومی حافظه یا افزایش ثابت سرعت نتیجه نمی‌شود.',
+   'The Metal SOLVE_TRI out-of-bounds read fix is recorded from b12307. It is an execution-correctness fix, not a generic memory reduction or fixed speed increase.',
+   'La corrección de lectura fuera de límites en SOLVE_TRI de Metal está registrada desde b12307. Corrige la ejecución; no implica una reducción general de memoria ni un aumento fijo de velocidad.')
+ });
  if(isLocal(a)&&a.hardware==='gpu'&&candidates.some(c=>c.runtime==='llama.cpp'))decisions.push({
   id:'llama-gpu-allocation-1108',area:'deployment',status:'conditional',answerIds:['hardware','deployment'],because:[],assumptions:[],
   evidenceIds:['https://github.com/ggml-org/llama.cpp/releases/tag/b12171','https://github.com/ggml-org/llama.cpp/blob/b12195/docs/backend/SYCL.md'],

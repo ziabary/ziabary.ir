@@ -1102,5 +1102,35 @@
     "reasoningBudget": {
       "state": "not-applicable"
     }
+  },
+  {
+    "id": "workload:tencent-omnievie-4b-retrieval-pending",
+    "name": "بازیابی چندبرداری OmniEVIE؛ ارزیابی مستقل ثبت نشده",
+    "applicationId": "enterprise-rag",
+    "subapplicationId": "retrieval",
+    "inputLength": {
+      "state": "not-measured"
+    },
+    "outputLength": {
+      "state": "not-measured"
+    },
+    "contextLength": {
+      "state": "not-measured"
+    },
+    "batchSize": {
+      "state": "not-measured"
+    },
+    "concurrency": {
+      "state": "not-measured"
+    },
+    "arrivalRate": {
+      "state": "not-measured"
+    },
+    "reasoningMode": {
+      "state": "not-applicable"
+    },
+    "reasoningBudget": {
+      "state": "not-applicable"
+    }
   }
 ]

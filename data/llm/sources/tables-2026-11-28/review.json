@@ -1,0 +1,1173 @@
+{
+  "reviewedOn": "2026-11-28",
+  "scope": "Pinned public configs and file inventories only. No weights downloaded. Existing model revisions are retained.",
+  "files": [
+    {
+      "file": "baai-bge-m3-config.json",
+      "url": "https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/config.json",
+      "sha256": "26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa"
+    },
+    {
+      "file": "baai-bge-reranker-v2-m3-config.json",
+      "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/config.json",
+      "sha256": "13dcd6c31d9fec9d1d8e158702072f62d7fa7d312a64b9fe057bec9a08cfe41a"
+    },
+    {
+      "file": "huggingfacetb-smollm2-1-7b-instruct-config.json",
+      "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct/resolve/31b70e2e869a7173562077fd711b654946d38674/config.json",
+      "sha256": "994f50b16abb4ae00880baefe03c10260b5bd608d2bf586f7056ca05a534feea"
+    },
+    {
+      "file": "huggingfacetb-smollm2-135m-instruct-config.json",
+      "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/resolve/12fd25f77366fa6b3b4b768ec3050bf629380bac/config.json",
+      "sha256": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a"
+    },
+    {
+      "file": "huggingfacetb-smollm2-360m-instruct-config.json",
+      "url": "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/resolve/a10cc1512eabd3dde888204e902eca88bddb4951/config.json",
+      "sha256": "224f72354f10d617a359cc82ad15a3c96e866b9b2ffadb81997eeea9e88e22ee"
+    },
+    {
+      "file": "huggingfacetb-smollm3-3b-config.json",
+      "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B/resolve/a07cc9a04f16550a088caea529712d1d335b0ac1/config.json",
+      "sha256": "c72b1031274ff4626e434d0019e88e95a767460135db9ee492eb80652b786af1"
+    },
+    {
+      "file": "qwen-qwen3-0-6b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-0.6B/resolve/c1899de289a04d12100db370d81485cdf75e47ca/config.json",
+      "sha256": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd"
+    },
+    {
+      "file": "qwen-qwen3-1-7b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-1.7B/resolve/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/config.json",
+      "sha256": "1ddb5b89ebc90dcb417a45c213d818577e65976454d29385c8f6140771d95197"
+    },
+    {
+      "file": "qwen-qwen3-14b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-14B/resolve/40c069824f4251a91eefaf281ebe4c544efd3e18/config.json",
+      "sha256": "e73c3664ca09b10a673fef0c22e8a6b456201d49bd4713c9691f775720e8857a"
+    },
+    {
+      "file": "qwen-qwen3-30b-a3b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-30B-A3B/resolve/ad44e777bcd18fa416d9da3bd8f70d33ebb85d39/config.json",
+      "sha256": "2850ddb3bf7aecad20b611e2d44f3077fc8193f4827c93beddd4c02ad63c2297"
+    },
+    {
+      "file": "qwen-qwen3-32b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-32B/resolve/9216db5781bf21249d130ec9da846c4624c16137/config.json",
+      "sha256": "97e295b63283935788fac5e4f8860862a56d4089538cafc93f0431f2ebe483bb"
+    },
+    {
+      "file": "qwen-qwen3-4b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-4B/resolve/1cfa9a7208912126459214e8b04321603b3df60c/config.json",
+      "sha256": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a"
+    },
+    {
+      "file": "qwen-qwen3-8b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-8B/resolve/b968826d9c46dd6066d109eabc6255188de91218/config.json",
+      "sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30"
+    },
+    {
+      "file": "qwen-qwen3-coder-30b-a3b-instruct-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/resolve/b2cff646eb4bb1d68355c01b18ae02e7cf42d120/config.json",
+      "sha256": "e2c8d8eea39471785cd93379d8b48241ad7dcda299013155dd02526e34a0de62"
+    },
+    {
+      "file": "qwen-qwen3-embedding-0-6b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/resolve/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/config.json",
+      "sha256": "b5bf1f51fc45be473a54718cef92448d90a1be001bf9b9a44b8c7f10a19feaa9"
+    },
+    {
+      "file": "qwen-qwen3-embedding-4b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-Embedding-4B/resolve/5cf2132abc99cad020ac570b19d031efec650f2b/config.json",
+      "sha256": "78d2861cbbfd80eee05839200c5a3b7ed64c789f6c1cab4fbb84cc4eae33eaf5"
+    },
+    {
+      "file": "qwen-qwen3-embedding-8b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B/resolve/1d8ad4ca9b3dd8059ad90a75d4983776a23d44af/config.json",
+      "sha256": "dcccf7c7890c8debc4af8dace8d6acd8dd50bd56d50d4d8b60529381ba3de3d7"
+    },
+    {
+      "file": "qwen-qwen3-reranker-0-6b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-Reranker-0.6B/resolve/e61197ed45024b0ed8a2d74b80b4d909f1255473/config.json",
+      "sha256": "d479c427a9ca5295218063d4f9aca4f297ab4ac27487cca7af42c84643d51ef0"
+    },
+    {
+      "file": "qwen-qwen3-reranker-4b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-Reranker-4B/resolve/22e683669bc0f0bd69640a1354a6d0aebcfeede5/config.json",
+      "sha256": "38bff5eac700032a185745e4076eccad7aa453473cafc2a27de412cdb7b79e19"
+    },
+    {
+      "file": "qwen-qwen3-reranker-8b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-Reranker-8B/resolve/77d193c791ed757ca307ee72715aa132723da912/config.json",
+      "sha256": "e87a4f50c475c7276fc642eabfc986a7c8da1c8a30a4ee34b4979048b330f2be"
+    },
+    {
+      "file": "qwen-qwen3-vl-8b-instruct-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b/config.json",
+      "sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661"
+    },
+    {
+      "file": "qwen-qwen3-5-2b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-2B/resolve/15852e8c16360a2fea060d615a32b45270f8a8fc/config.json",
+      "sha256": "ed1c1723241f23f7f4e23430759cbd7dcfb4103cbdfe052bfe7626b57c2615b4"
+    },
+    {
+      "file": "qwen-qwen3-5-35b-a3b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B/resolve/59d61f3ce65a6d9863b86d2e96597125219dc754/config.json",
+      "sha256": "5e4d7f74fec2f360eb9cfbfcd6ec0c4c76e684d3a11caaed259d9fd9bfbc7944"
+    },
+    {
+      "file": "qwen-qwen3-5-4b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-4B/resolve/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/config.json",
+      "sha256": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670"
+    },
+    {
+      "file": "qwen-qwen3-5-9b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-9B/resolve/c202236235762e1c871ad0ccb60c8ee5ba337b9a/config.json",
+      "sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05"
+    },
+    {
+      "file": "qwen-qwen3-8-27b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B/resolve/1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0/config.json",
+      "sha256": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab"
+    },
+    {
+      "file": "allenai-olmo-3-7b-instruct-config.json",
+      "url": "https://huggingface.co/allenai/Olmo-3-7B-Instruct/resolve/6e5971d9eba42665f5bd5a0fcf047f299ce1dccc/config.json",
+      "sha256": "6282ae812f9e494bd212e9a3233d68dc4d5f1e2569642423d2b79a3e80373ef8"
+    },
+    {
+      "file": "deepseek-ai-deepseek-r1-0528-qwen3-8b-config.json",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B/resolve/6e8885a6ff5c1dc5201574c8fd700323f23c25fa/config.json",
+      "sha256": "1b1cbbba841c180e94192f7a25d2d97e21498fc1a0a0b4785942158af5eee183"
+    },
+    {
+      "file": "deepseek-ai-deepseek-r1-distill-llama-70b-config.json",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-70B/resolve/b1c0b44b4369b597ad119a196caf79a9c40e141e/config.json",
+      "sha256": "95ef9768e4741543dbfaf0c274f101855883ff338b235c99eca2b6a4f4abee12"
+    },
+    {
+      "file": "deepseek-ai-deepseek-r1-distill-qwen-1-5b-config.json",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B/resolve/ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562/config.json",
+      "sha256": "37bd455e9679d2959536270fed49d25cc7c290a64f6e52abb97c71345a9cee41"
+    },
+    {
+      "file": "deepseek-ai-deepseek-r1-distill-qwen-14b-config.json",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/resolve/1df8507178afcc1bef68cd8c393f61a886323761/config.json",
+      "sha256": "fdb89460be9a6383451437cdf632a3e087522efa682265461f33507e7069f026"
+    },
+    {
+      "file": "deepseek-ai-deepseek-r1-distill-qwen-32b-config.json",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B/resolve/711ad2ea6aa40cfca18895e8aca02ab92df1a746/config.json",
+      "sha256": "2c003fe40b13d2d1f372254d77177ed753176150f3d424d1b5ad22ff1d78a987"
+    },
+    {
+      "file": "deepseek-ai-deepseek-r1-distill-qwen-7b-config.json",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B/resolve/916b56a44061fd5cd7d6a8fb632557ed4f724f60/config.json",
+      "sha256": "8290d3c1e385e2616572eb6926f7e2745f901d1c13da95970326a8a73f6c379c"
+    },
+    {
+      "file": "deepseek-ai-deepseek-v3-2-config.json",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2/resolve/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/config.json",
+      "sha256": "c7fa8b191e9936d8e6a57d864baab82b792fae16a116416cdd3a75ba76bc5af1"
+    },
+    {
+      "file": "deepseek-ai-deepseek-v4-1-flash-config.json",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/resolve/dba1be0a40aa45a94ad051997016db3960a90277/config.json",
+      "sha256": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879"
+    },
+    {
+      "file": "google-gemma-4-26b-a4b-it-config.json",
+      "url": "https://huggingface.co/google/gemma-4-26B-A4B-it/resolve/4d7ae4984b7db7de8f8457170b3f1a419ee76d52/config.json",
+      "sha256": "ed0c1eb3633de771906e9ba004a44cc5635bcc06ee2062077c3d2e88a50707d3"
+    },
+    {
+      "file": "google-gemma-4-e2b-it-config.json",
+      "url": "https://huggingface.co/google/gemma-4-E2B-it/resolve/3e22461f65e89153144f8adb70e3b8c2cc9845a7/config.json",
+      "sha256": "1b28f3d2c3100f6c594754b81107428bd7b822a7f48272ca681dae9d2ec38330"
+    },
+    {
+      "file": "ibm-granite-granite-3-3-2b-instruct-config.json",
+      "url": "https://huggingface.co/ibm-granite/granite-3.3-2b-instruct/resolve/707f574c62054322f6b5b04b6d075f0a8f05e0f0/config.json",
+      "sha256": "9202d328d8368958aab7dad89a8e6aa35c250b3a2eedd2d8850ee0bcceca65f6"
+    },
+    {
+      "file": "intfloat-multilingual-e5-small-config.json",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/config.json",
+      "sha256": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959"
+    },
+    {
+      "file": "microsoft-phi-4-mini-instruct-config.json",
+      "url": "https://huggingface.co/microsoft/Phi-4-mini-instruct/resolve/cfbefacb99257ffa30c83adab238a50856ac3083/config.json",
+      "sha256": "ac65d86061d3d0d704ee2511fd0eb8713ef19eb6eedba17c3080a4165d5b933b"
+    },
+    {
+      "file": "mistralai-devstral-small-2-24b-instruct-2512-config.json",
+      "url": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512/resolve/55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128/config.json",
+      "sha256": "8d570ae877badd9ff5442afdc726385aba07f5757ba875a7491bde9549457e72"
+    },
+    {
+      "file": "mistralai-ministral-3-3b-instruct-2512-config.json",
+      "url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512/resolve/b35d4dfe56c142746f54dbd64f579faab2744308/config.json",
+      "sha256": "a9c3658d7bb45ab5be77e660d483a9d3f8a3d54bda2c69a1c576bdfefbc16be6"
+    },
+    {
+      "file": "mistralai-mistral-7b-instruct-v0-3-config.json",
+      "url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3/resolve/c170c708c41dac9275d15a8fff4eca08d52bab71/config.json",
+      "sha256": "affafc6478ec0fd07a32f0ca57aa2fc57743f4d17d6730f86a96ac24d1507f99"
+    },
+    {
+      "file": "mistralai-mistral-small-3-1-24b-instruct-2503-config.json",
+      "url": "https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/resolve/68faf511d618ef198fef186659617cfd2eb8e33a/config.json",
+      "sha256": "ce3ec410cac74da358f786c574b73b6624c50c8bb876bcb628f06500fe07adcc"
+    },
+    {
+      "file": "nvidia-nvidia-nemotron-nano-9b-v2-config.json",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2/resolve/6533e8de2c68e4536bf7c411d7a3ce5734111476/config.json",
+      "sha256": "642dc554a725ea216be55c3018d0a6f3dc9963b24779c3cc97f5a0ea21e9dcc3"
+    },
+    {
+      "file": "openai-gpt-oss-120b-config.json",
+      "url": "https://huggingface.co/openai/gpt-oss-120b/resolve/b5c939de8f754692c1647ca79fbf85e8c1e70f8a/config.json",
+      "sha256": "933aeb666a3fd851133ddd7686414f369bc564c4185fb5704416550879f10566"
+    },
+    {
+      "file": "openai-gpt-oss-20b-config.json",
+      "url": "https://huggingface.co/openai/gpt-oss-20b/resolve/6cee5e81ee83917806bbde320786a8fb61efebee/config.json",
+      "sha256": "3a2a26ded679375b7928ddeca59764df7cea83220c1961035f6d6e232659e9ce"
+    },
+    {
+      "file": "zai-org-glm-4-7-flash-config.json",
+      "url": "https://huggingface.co/zai-org/GLM-4.7-Flash/resolve/7dd20894a642a0aa287e9827cb1a1f7f91386b67/config.json",
+      "sha256": "dc9b97c7c9bed726a2e6939da4234d5c43abb3edec8812068c9a1af1dbc13acb"
+    },
+    {
+      "file": "moonshotai-kimi-k2-instruct-config.json",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct/resolve/fd1984e2b7a3350dbf7305fe73a4ede25c14de50/config.json",
+      "sha256": "8c13ae1049df55f29b3bdcae69a562433f243ff70dac251d819ecad8dbdf7439"
+    },
+    {
+      "file": "moonshotai-kimi-k2-thinking-config.json",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2-Thinking/resolve/a51ccc050d73dab088bf7b0e2dd9b30ae85a4e55/config.json",
+      "sha256": "666ee58fc3871ecc369a22bc8c100075c2ad24ccbe8b3e336fa5f726e6111c15"
+    },
+    {
+      "file": "moonshotai-kimi-k2-5-config.json",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2.5/resolve/4d01dfe0332d63057c186e0b262165819efb6611/config.json",
+      "sha256": "acd5bb01a16f64b309599cd6ed196be056f613c99d6bc9300692b82cd10882f6"
+    },
+    {
+      "file": "minimaxai-minimax-m2-5-config.json",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5/resolve/f710177d938eff80b684d42c5aa84b382612f21f/config.json",
+      "sha256": "3372a31ecbdba614b309cfa5b3dfec33ceea3c580cb9612ff35345d92ced8618"
+    },
+    {
+      "file": "minimaxai-minimax-m2-1-config.json",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.1/resolve/cd97f59135f37b2a6bf09356e485d5e4aeb7dc9c/config.json",
+      "sha256": "3372a31ecbdba614b309cfa5b3dfec33ceea3c580cb9612ff35345d92ced8618"
+    },
+    {
+      "file": "qwen-qwen3-235b-a22b-instruct-2507-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507/resolve/ac9c66cc9b46af7306746a9250f23d47083d689e/config.json",
+      "sha256": "ad59a339665ee1c68cbff06ac72c9e59f5183ebfaf3698c98737e003a870e9e2"
+    },
+    {
+      "file": "qwen-qwen3-coder-480b-a35b-instruct-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct/resolve/9d90cf8fca1bf7b7acca42d3fc9ae694a2194069/config.json",
+      "sha256": "653230e2dd1c41bd1125d046f00259ed98d6294c75c63969f8890c6e139af7de"
+    },
+    {
+      "file": "qwen-qwen3-5-27b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-27B/resolve/fc05daec18b0a78c049392ed2e771dde82bdf654/config.json",
+      "sha256": "f8d190c5b89c1521220f935d2567a587d6e291ed69066a45a106560b05a2174c"
+    },
+    {
+      "file": "qwen-qwen3-5-0-8b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/resolve/2fc06364715b967f1860aea9cf38778875588b17/config.json",
+      "sha256": "b90b86f35c8e6925ef74ee04d0e758f0a845c83a42089ad82bbaa948de9b4204"
+    },
+    {
+      "file": "qwen-qwen3-5-122b-a10b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B/resolve/dc4d348443bc740c68e2d77492492c11606384d5/config.json",
+      "sha256": "af07d0423658865afb52bd0d6fd3c2cc45d988425b76193467fd19129655cecd"
+    },
+    {
+      "file": "qwen-qwen3-5-397b-a17b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B/resolve/8472618112abcbd45acbcdc58436aff4233c23f7/config.json",
+      "sha256": "3ae7fa89c2f7d1354096418ddaf1331e9e0898a8ca11e804fb6dbaa087efb7da"
+    },
+    {
+      "file": "microsoft-phi-4-config.json",
+      "url": "https://huggingface.co/microsoft/phi-4/resolve/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/config.json",
+      "sha256": "07eedad2c48798b6e3728e4a1b75e0e092019a375ba725a40e40c78d13664045"
+    },
+    {
+      "file": "huggingfacetb-smolvlm2-2-2b-instruct-config.json",
+      "url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-2.2B-Instruct/resolve/482adb537c021c86670beed01cd58990d01e72e4/config.json",
+      "sha256": "ec1f7e45deeafba7601f8dd0b6ca9ba75985dffc2f053e82341d12d06e2d9d46"
+    },
+    {
+      "file": "sentence-transformers-all-minilm-l6-v2-config.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json",
+      "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41"
+    },
+    {
+      "file": "intfloat-multilingual-e5-base-config.json",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-base/resolve/d128750597153bb5987e10b1c3493a34e5a4502a/config.json",
+      "sha256": "9dab198f24c8c0879e481cf7822005d5ecbceedbacb390ffafa594e28d31bac4"
+    },
+    {
+      "file": "intfloat-multilingual-e5-large-config.json",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-large/resolve/3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3/config.json",
+      "sha256": "e42d98d0c211928d788467aa951000391017f647c76ca8ce2ef6dd8d0c9ce5ca"
+    },
+    {
+      "file": "baai-bge-small-en-v1-5-config.json",
+      "url": "https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json",
+      "sha256": "094f8e891b932f2000c92cfc663bac4c62069f5d8af5b5278c4306aef3084750"
+    },
+    {
+      "file": "baai-bge-reranker-base-config.json",
+      "url": "https://huggingface.co/BAAI/bge-reranker-base/resolve/2cfc18c9415c912f9d8155881c133215df768a70/config.json",
+      "sha256": "289adf7ada1eb6b4afa7589a48a032d45a076cf2e46dcdb3b4cabc33be14f708"
+    },
+    {
+      "file": "qwen-qwen2-5-coder-7b-instruct-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/resolve/c03e6d358207e414f1eca0bb1891e29f1db0e242/config.json",
+      "sha256": "c0242402ad6a13b331ea320feea8c7e3776ffb7a4eff0757b9cd667e116d9a28"
+    },
+    {
+      "file": "qwen-qwen2-5-coder-14b-instruct-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct/resolve/aedcc2d42b622764e023cf882b6652e646b95671/config.json",
+      "sha256": "9051fe83840dcd3a0f7e9f5b3372fc3927419eb56983273eac2dc635a5da7eae"
+    },
+    {
+      "file": "qwen-qwen2-5-coder-32b-instruct-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct/resolve/381fc969f78efac66bc87ff7ddeadb7e73c218a7/config.json",
+      "sha256": "9fb1473a47db69c00c02f365c7b9e9d84fd2163c687c63b5a31167ebb2b189a6"
+    },
+    {
+      "file": "jinaai-jina-embeddings-v3-config.json",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v3/resolve/ab036b023d30b4d1138c4c3bfa9f0c445ab455d6/config.json",
+      "sha256": "556941599709401b3dc94acf775526f1c4670abe5e123cb53cca8eb5250b0cb5"
+    },
+    {
+      "file": "jinaai-jina-reranker-v2-base-multilingual-config.json",
+      "url": "https://huggingface.co/jinaai/jina-reranker-v2-base-multilingual/resolve/9cfeff2df7d40d1b78e75e5e9cebec92a99813c9/config.json",
+      "sha256": "af16fe07e9b623d5a47b42bde0daba1b6510344212c03363145c51a81e9e4572"
+    },
+    {
+      "file": "mixedbread-ai-mxbai-embed-large-v1-config.json",
+      "url": "https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1/resolve/b33106f585b9ce46904ad7443a3b52b7a63e231c/config.json",
+      "sha256": "ce13f118fc183c005236901d2662ced752de632ebb161e6af800aadda2d176f7"
+    },
+    {
+      "file": "nomic-ai-nomic-embed-text-v1-5-config.json",
+      "url": "https://huggingface.co/nomic-ai/nomic-embed-text-v1.5/resolve/e9b6763023c676ca8431644204f50c2b100d9aab/config.json",
+      "sha256": "9ab00bd92cee80a569f708140b7b6c1661a65891ff3765b1519e181ba2f2c92b"
+    },
+    {
+      "file": "answerdotai-modernbert-base-config.json",
+      "url": "https://huggingface.co/answerdotai/ModernBERT-base/resolve/8949b909ec900327062f0ebf497f51aef5e6f0c8/config.json",
+      "sha256": "1609d59e627c33eaed524b4f01e546d42e84190a079a5a5ded84b212c41c324f"
+    },
+    {
+      "file": "qwen-qwen2-5-coder-1-5b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B/resolve/df3ce67c0e24480f20468b6ef2894622d69eb73b/config.json",
+      "sha256": "984abd4b3f21edb957012c7dc4352c462b08e15ffe8384b6d55990885e9dcc9a"
+    },
+    {
+      "file": "bigcode-starcoder2-3b-config.json",
+      "url": "https://huggingface.co/bigcode/starcoder2-3b/resolve/733247c55e3f73af49ce8e9c7949bf14af205928/config.json",
+      "sha256": "636a8a48c05d5882e4467aacc1e2cc0dcff83be582f5658e3af172bda5e7d94e"
+    },
+    {
+      "file": "qwen-qwen3-coder-next-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-Coder-Next/resolve/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/config.json",
+      "sha256": "a7b8098d3b05777f12bb5677a26bf1240a1bb09def1b06b29e6be86cae2e84f8"
+    },
+    {
+      "file": "intfloat-multilingual-e5-large-instruct-config.json",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-large-instruct/resolve/274baa43b0e13e37fafa6428dbc7938e62e5c439/config.json",
+      "sha256": "d185df634c872f06fc6dcb3bad4375d3c447234baea8a6e548103f653b595a35"
+    },
+    {
+      "file": "qwen-qwen3-4b-instruct-2507-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/config.json",
+      "sha256": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba"
+    },
+    {
+      "file": "partai-tooka-sbert-v2-small-config.json",
+      "url": "https://huggingface.co/PartAI/Tooka-SBERT-V2-Small/resolve/8bbed87e36669387f71437c061430ba56d1b496f/config.json",
+      "sha256": "44207364aa7adcf2042b765454bd8ff70acc94d4cdc0d157d7977992ab8b6ec7"
+    },
+    {
+      "file": "partai-tooka-sbert-v2-large-config.json",
+      "url": "https://huggingface.co/PartAI/Tooka-SBERT-V2-Large/resolve/b59682efa961122cc0e4408296d5852870c82eae/config.json",
+      "sha256": "89b97fbc546ddb96498e6826d8cbcd86927b7967ba2716edcdfe274e0b279cac"
+    },
+    {
+      "file": "hooshvarelab-bert-base-parsbert-uncased-config.json",
+      "url": "https://huggingface.co/HooshvareLab/bert-base-parsbert-uncased/resolve/d73a0e2c7492c33bd5819bcdb23eba207404dd19/config.json",
+      "sha256": "691b71c0655922527055f9b34d7365a1bd51aa3d77d459f67261d838174f24f0"
+    },
+    {
+      "file": "bsc-lt-salamandra-2b-instruct-config.json",
+      "url": "https://huggingface.co/BSC-LT/salamandra-2b-instruct/resolve/66b2be1e98fca5764696c1538f240a78f4b15433/config.json",
+      "sha256": "abb7e2066cfa9f3664065e73ffd375111e8b118c2a2947007bcc82b7e95dc1aa"
+    },
+    {
+      "file": "bsc-lt-salamandra-7b-instruct-config.json",
+      "url": "https://huggingface.co/BSC-LT/salamandra-7b-instruct/resolve/a3ed5452fafb3698a0423b1a18bfb5888f4e611b/config.json",
+      "sha256": "40af2dc0a4c6ec6e8c5801cf728df3199cc553d024fb5532a02cb947dc2aa87d"
+    },
+    {
+      "file": "openbmb-minicpm5-2b-config.json",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-2B/resolve/12a3808a956f869c767195e9266b59c4d21d92e2/config.json",
+      "sha256": "59613157e5357d62bcb121e04cb90f2170b43d789b142380c12c3d4277d95180"
+    },
+    {
+      "file": "liquidai-lfm2-5-1-2b-instruct-config.json",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct/resolve/0f604ada3f766f9f257460c4c9f0b5d6f69d431b/config.json",
+      "sha256": "15d6157fb6df3f8272e2fe90e18f57727ccf02a125c94469198b0f3281510185"
+    },
+    {
+      "file": "ibm-granite-granite-4-2-3b-config.json",
+      "url": "https://huggingface.co/ibm-granite/granite-4.2-3b/resolve/e459acceac81e5fe67c07d9cfc72329a332e7eb1/config.json",
+      "sha256": "e4f44b9c6924a283f1d1d36057a89f1a04404bf1561fc2c0b64cf98180e72915"
+    },
+    {
+      "file": "zai-org-glm-5-config.json",
+      "url": "https://huggingface.co/zai-org/GLM-5/resolve/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/config.json",
+      "sha256": "308d3ceebe7bd9c2246d20550d5b793098dd03838d1e504f8236063ae152bcae"
+    },
+    {
+      "file": "zai-org-glm-5-1-config.json",
+      "url": "https://huggingface.co/zai-org/GLM-5.1/resolve/26e1bd6e011feb778d25ae34b09b07074139d92d/config.json",
+      "sha256": "726e45e28d1be1636a5834048a4101a2cfe384819ad2ebe08d41f6fe04656526"
+    },
+    {
+      "file": "zai-org-glm-5-2-config.json",
+      "url": "https://huggingface.co/zai-org/GLM-5.2/resolve/cf457fa734ab149ffef225f80893eb38c6ff5cdc/config.json",
+      "sha256": "185f93ee6d12548e16a847e279dc0c3c90b1524c970b0866b42fb545747d859a"
+    },
+    {
+      "file": "zai-org-glm-5-3-bf16-config.json",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-BF16/resolve/9d2398f478cab2de883137db3a36ad2c96205e24/config.json",
+      "sha256": "ca8f2f47b07919a514c0ca223dc2ea2bc7445afaa5ac76c013a3784e096426ca"
+    },
+    {
+      "file": "moonshotai-kimi-k2-6-config.json",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2.6/resolve/7eb5002f6aadc958aed6a9177b7ed26bb94011bb/config.json",
+      "sha256": "85825ca6e18cbe539eb83ee09eedfb3f4222265929f06e9f535a6d9364f55899"
+    },
+    {
+      "file": "moonshotai-kimi-k2-7-code-config.json",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2.7-Code/resolve/74797c9c62378b951a1f6fcf5c4631024e9b8bef/config.json",
+      "sha256": "ffbb57bff844e024f6c112640b63da80af228ceb8fb3e2e21908a21febbcdffb"
+    },
+    {
+      "file": "moonshotai-kimi-k3-config.json",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3/resolve/f831ab66814297da540d832a5235f8e904f29d06/config.json",
+      "sha256": "9710e121a58d03ac92c8d6da287a19541994319afbbe6d6202af001ffd379213"
+    },
+    {
+      "file": "qwen-qwen3-vl-embedding-2b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-Embedding-2B/resolve/9f2f7e710d6d81056aa5c0a4f04764fec6bb7bda/config.json",
+      "sha256": "9172f55b0b9cce70b7f67b10c58a408ccf3ec15c587e6efd4d5f41631237fded"
+    },
+    {
+      "file": "qwen-qwen3-vl-embedding-8b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-Embedding-8B/resolve/2c4565515e0f265c6511776e7193b22c0968ddc7/config.json",
+      "sha256": "1eaa88d8d8824a47304e864c14101fe9efe3286607a7573f27eb723637f0d73d"
+    },
+    {
+      "file": "qwen-qwen3-vl-reranker-2b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-Reranker-2B/resolve/4bd860ac4f15ad1897a214615cccc700f8f71818/config.json",
+      "sha256": "82d38a8f803e38e13986fdd622114a6fec12a834adbd3cee9253d757a257d23d"
+    },
+    {
+      "file": "qwen-qwen3-vl-reranker-8b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-Reranker-8B/resolve/b212dc8c91a8164aef1ea2de9c1a867611e75c04/config.json",
+      "sha256": "5283059e91124c823d805fafc7636daa6978eba9fa1e206b00eabc03ec18c5e6"
+    },
+    {
+      "file": "qwen-qwen3-6-27b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3.6-27B/resolve/6a9e13bd6fc8f0983b9b99948120bc37f49c13e9/config.json",
+      "sha256": "69db4eb7196bc8190813231b3018ca05d8c2e3abc7b1af19d55c157af44a9d9c"
+    },
+    {
+      "file": "qwen-qwen3-6-35b-a3b-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B/resolve/995ad96eacd98c81ed38be0c5b274b04031597b0/config.json",
+      "sha256": "93a4693fa9d8392fbfccd4b3c9873f4bfdcb14fdede978b123d07d19675efe99"
+    },
+    {
+      "file": "tencent-hy-mt1-5-1-8b-config.json",
+      "url": "https://huggingface.co/tencent/HY-MT1.5-1.8B/resolve/dbad03788f49709801014c95d481a514c272ca52/config.json",
+      "sha256": "a1788df3224420f43ed1a424ad58bfacc34f689b0e477ce69d1298fa6d26292b"
+    },
+    {
+      "file": "tencent-hy-mt1-5-7b-config.json",
+      "url": "https://huggingface.co/tencent/HY-MT1.5-7B/resolve/397085d46158ad0b437ffd74228499e8c2a35c76/config.json",
+      "sha256": "fde831b202d5e43429c43a425d9d3d139e9453502a2dd84f64e362fa0dac983a"
+    },
+    {
+      "file": "tencent-hy-mt2-1-8b-config.json",
+      "url": "https://huggingface.co/tencent/Hy-MT2-1.8B/resolve/9a341cd1b679d3efd23b46e847b01745a71ed792/config.json",
+      "sha256": "da40c514cc74a5748a2e591b1b95fca4b7e94de05349abe4ea4164a82641de1a"
+    },
+    {
+      "file": "tencent-hy-mt2-7b-config.json",
+      "url": "https://huggingface.co/tencent/Hy-MT2-7B/resolve/9b0eb4e8f001def3e5ff6469a0ac96fdb39ec223/config.json",
+      "sha256": "42ed02c39f281192535511c94be1a86a93cedca5a995ab4ad886cd36955602c0"
+    },
+    {
+      "file": "tencent-hy-mt2-30b-a3b-config.json",
+      "url": "https://huggingface.co/tencent/Hy-MT2-30B-A3B/resolve/d3ead4dba61c09aac60a261a96ad1df3e705febb/config.json",
+      "sha256": "a89b1e461fffb2e9a93138e2ada37f98b7fba77fe2159f73ffd8419dc5a5d3ff"
+    },
+    {
+      "file": "google-madlad400-3b-mt-config.json",
+      "url": "https://huggingface.co/google/madlad400-3b-mt/resolve/fa184c675da0b5c9e1c8694fccd4e12e2d422094/config.json",
+      "sha256": "cad399cab799b99409a6ec2d90d72552257c2bb752861261d2016691e0643e7c"
+    },
+    {
+      "file": "facebook-nllb-200-distilled-600m-config.json",
+      "url": "https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/f8d333a098d19b4fd9a8b18f94170487ad3f821d/config.json",
+      "sha256": "f9b4081d3d108e9d06532ea8d92b932c04ed3a15ff2f87e6982f8e14db51fbc5"
+    },
+    {
+      "file": "mimo-v2-6-pro-rl-config.json",
+      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/resolve/73875d00b30a89ef8cc353a0b60b0e9f9561952d/config.json",
+      "sha256": "a9dc00e2a0c2c172efd198f42e81e41c95472021b57c65366c06587d44038b62"
+    },
+    {
+      "file": "liquidai-lfm2-5-vl-3b-config.json",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-VL-3B/resolve/35a118d938ce6d123ac2d371649f24a8efb69058/config.json",
+      "sha256": "68ed2ea181e1fe305a43b8d5b68e9b912f1f6fd9fcb2a3c45006077ff171cb7f"
+    },
+    {
+      "file": "liquidai-lfm2-5-vl-3b-dspark-config.json",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-VL-3B-DSpark/resolve/af77e9306a26e8625fde74d2a3051ab6d21bd955/config.json",
+      "sha256": "d27752772953bb64e70a6a1c5a28b23b03dfb76bb920a001184b87dbf61d98df"
+    },
+    {
+      "file": "reflection-beam-config.json",
+      "url": "https://huggingface.co/reflection/Beam-1.0-501B-A23B/resolve/78f8f654d40a40919b8e9954b40dd879ecb9a692/config.json",
+      "sha256": "c5dcc35e5f0135faaf50f91cedde15f66a50859663b4f669b077b3bc75bb65fd"
+    },
+    {
+      "file": "ifm-k2-horizon-0-9b-config.json",
+      "url": "https://huggingface.co/IFM/K2-Horizon-0.9B/resolve/383cb66347be4d361138e8157c2f8779b7440752/config.json",
+      "sha256": "0ba8f6a0fe8daa5003f88c335735cabc7dba20600ace939efab949ae5e59b936"
+    },
+    {
+      "file": "ifm-k2-horizon-3-7b-config.json",
+      "url": "https://huggingface.co/IFM/K2-Horizon-3.7B/resolve/d6e5432c59637093c0e125e791d89ea4a0b53559/config.json",
+      "sha256": "d08ee6a1798db2a049a86dc1faf5d62700fa805ae420d636aaee85b87868c677"
+    },
+    {
+      "file": "ifm-k2-horizon-7b-config.json",
+      "url": "https://huggingface.co/IFM/K2-Horizon-7B/resolve/3b6ae394c1b863c27a306d168b25555837955192/config.json",
+      "sha256": "bf4df2c9253d62a89170038ee73cba1e75173cc50e2b4142458b4f5a95ee268c"
+    },
+    {
+      "file": "ifm-k2-horizon-32b-config.json",
+      "url": "https://huggingface.co/IFM/K2-Horizon-32B/resolve/7eb3d2dceccb27bad4f97d76ce92e7431b3f786a/config.json",
+      "sha256": "57e5dd2aa8139f706cc8ccf081d3bd3ac87ea0eece1875f377b26cb71d81c0b7"
+    },
+    {
+      "file": "ifm-k2-horizon-mova-36b-a4b-config.json",
+      "url": "https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B/resolve/cca48b6631d03c338a0e1d8beb0c392af8becbd3/config.json",
+      "sha256": "1d8fe85082f5ff707c9e53ddd3c229b9c0fd12ec0066fa672baa1c13a274fc0d"
+    },
+    {
+      "file": "google-embeddinggemma-2-config.json",
+      "url": "https://huggingface.co/google/embeddinggemma-2/resolve/914f7f89142e33e77833254d9c9b90c3cef7303b/config.json",
+      "sha256": "b8f1e9931b57fbc054acdb445c41765d55b0074c58d145fa82839941ad1b5bb3"
+    },
+    {
+      "file": "nvidia-nemotron-3-5-super-vl-120b-a12b-config.json",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/resolve/1f8953f7f0935358e3605150d22bc15df062061c/config.json",
+      "sha256": "be121eafe4c174c8bc7204da2cd063baa0392c0adfd41dd82fc9e0bba5b0f9a0"
+    },
+    {
+      "file": "nvidia-nemotron-3-5-bolt-74b-a9b-config.json",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16/resolve/a6a1e5030819a130a1ea08aadb1fe42f4cc86777/config.json",
+      "sha256": "ccd28f87d7c5c405dcd82271e20492a2beddcfa446acbbd7b9f8c48eab890820"
+    },
+    {
+      "file": "deepseek-ai-deepseek-v4-1-flash-1017-config.json",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/resolve/1bae0e1088993b9b82de08f59de5be5a34e42170/config.json",
+      "sha256": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879"
+    },
+    {
+      "file": "liquidai-lfm2-5-24b-a2b-config.json",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/resolve/1769516ac588c4c558089c94f27d96b0dc67b183/config.json",
+      "sha256": "b0c46662afe3881e49cf542e683bf5ea8a5e0b780a429b6141a48defc33531bf"
+    },
+    {
+      "file": "ibm-granite-granite-switch-4-1-8b-config.json",
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-8b/resolve/0d1625d16df2d54cafb6bc5cb0650aec043f77d6/config.json",
+      "sha256": "2009c0ae9800681e540498677734d65364ffcd53d92caaf6521f339994b869b0"
+    },
+    {
+      "file": "ibm-granite-granite-switch-4-1-30b-config.json",
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-30b/resolve/70b75c6fd254db33418e490714769ef028d16166/config.json",
+      "sha256": "aff59d46125eba294a6c825c0aa77f2361c0fabc1457a1ea4f062a7a4edf1627"
+    },
+    {
+      "file": "nvidia-nemotron-labs-dory1-0-4b-config.json",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16/resolve/b366b87f762ea334ba3eb55912031baba1515810/config.json",
+      "sha256": "8fcd066bdf77982e3d14d169a8f158eca1d05e42fb122cf31d0150ca71b3a84d"
+    },
+    {
+      "file": "nvidia-nemotron-3-5-embed-1b-bf16-config.json",
+      "url": "https://huggingface.co/nvidia/Nemotron-3.5-Embed-1B-BF16/resolve/407b5319891cbe8e3f24a6872804b6afe2a24e7b/config.json",
+      "sha256": "93649248de2170a6921dabf5500a02ec7125f17adf16eca8da7faa4fed24f5ff"
+    },
+    {
+      "file": "nvidia-nemotron-3-5-embed-8b-bf16-config.json",
+      "url": "https://huggingface.co/nvidia/Nemotron-3.5-Embed-8B-BF16/resolve/ca773cfffe5200e831920718257b932016859ed7/config.json",
+      "sha256": "03b3e791b5c4e1f2d880394ad82d617c0406ff6b84fe134c33b0dd63efb4ab1d"
+    },
+    {
+      "file": "minicpm-v-4-7-1b-config.json",
+      "url": "https://huggingface.co/openbmb/MiniCPM-V-4.7-1B/resolve/379f120c2ff3588e6e06559ec6b9ec15cc05114e/config.json",
+      "sha256": "20ed1fe71b174719b88ed1ce37c840ec45e3657f1120391d45f33505be7638a4"
+    },
+    {
+      "file": "minicpm-v-4-7-35b-a3b-config.json",
+      "url": "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B/resolve/896c2d454672476a7b45dcc5e3f0c700a0218577/config.json",
+      "sha256": "3a47edeb5fdd3e0c7b95fee2b8a3d7dfcd3c193ca6c185ef54142134c53e0097"
+    },
+    {
+      "file": "vllm-sr-d3-nano-config.json",
+      "url": "https://huggingface.co/vllm-sr/d3-nano/resolve/462efc366229ea268cf4eed3738b3fc4415e4817/config.json",
+      "sha256": "9caa6ab8956c859c3852328dda6322893a18b30826d3916db91d938d6c74ac4f"
+    },
+    {
+      "file": "vllm-sr-d3-mini-config.json",
+      "url": "https://huggingface.co/vllm-sr/d3-mini/resolve/bd0090dd758d32ba59ef5c749910a8e87fc4391f/config.json",
+      "sha256": "8f5f404a71ecc53c4ff26fc42cb4c778ffacfb4c9623f5e2d51245166d6b5057"
+    },
+    {
+      "file": "vllm-sr-d3-flash-config.json",
+      "url": "https://huggingface.co/vllm-sr/d3-flash/resolve/13dc1cc8ef23caefa765907e1d764751e5629f7d/config.json",
+      "sha256": "9c3e6eea217964096c7b032285bab6757720a847fbb9d0a04e551d2b1606c0eb"
+    },
+    {
+      "file": "vllm-sr-d3-config.json",
+      "url": "https://huggingface.co/vllm-sr/d3/resolve/20f37b9a892acc13d4b07a4f3c4f11b2518c615c/config.json",
+      "sha256": "7e16284fafd2d54b73c10073c0391bfd6804886ceaf2cbe37fdb62d4c6813dea"
+    },
+    {
+      "file": "nvidia-nemotron-3-5-bolt-e4b-config.json",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16/resolve/49843eed8db1f1c616c47af75cfd36e07aec0667/config.json",
+      "sha256": "6f7a13f1d5fc3295e682616f937a4a573756f59cb9a1700cd4801fef08ad6546"
+    },
+    {
+      "file": "nvidia-nemotron-3-5-rerank-8b-bf16-config.json",
+      "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-8B-BF16/resolve/f88f8d9104726747791283ab156d2fcdb29e90a7/config.json",
+      "sha256": "e1f442a21c464cf54259e7ca2ab09f6777f50a61fbf017efed8e6044894b4303"
+    },
+    {
+      "file": "mistral-large-4-1t-a52b-config.json",
+      "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/af26e7869af601441d5cdf75a1272469ddc3d059/config.json",
+      "sha256": "3081fb94f5001f34a21e08437df710bb0b6423beada9184b566a8f5b1ee46277"
+    },
+    {
+      "file": "mage-vl-cowork-config.json",
+      "url": "https://huggingface.co/microsoft/Mage-VL-Cowork/resolve/6fbe7f91da477c1c73790dbb1f08d001b8626be1/config.json",
+      "sha256": "b1af304453ea5af1a296aa012ab85402e2e811b693aebfb6a2bbaa8bdd908ee5"
+    },
+    {
+      "file": "bytedance-seed-cola2-config.json",
+      "url": "https://huggingface.co/ByteDance-Seed/Cola2/resolve/db876b905cf719b60da33c12a75021ac111f7a67/config.json",
+      "sha256": "5a05246f1c71e311cdf0ea836ce86e9a765950037b99d7996ac21b2198a59878"
+    },
+    {
+      "file": "kanana-2-v-decide-3b-2611-config.json",
+      "url": "https://huggingface.co/kakaocorp/kanana-2-v-decide-3b-2611/resolve/1489062def4145ae3a0a9261fbac4f4d88a8c6d1/config.json",
+      "sha256": "64f4a103accb8946bb7ded7dc5d200f9d6041df3eaa891c04124bb41fa06a69b"
+    },
+    {
+      "file": "nemotron-3.5-parse-config.json",
+      "url": "https://huggingface.co/nvidia/Nemotron-3.5-Parse/resolve/72ad4d71dd827135ee581502363e14748008900a/config.json",
+      "sha256": "bff3460ae530573ad2e276627be86cab1b6859754b76e8b196410f17e7f0b7d5"
+    },
+    {
+      "file": "nemotron-3.5-parse-dflash2-config.json",
+      "url": "https://huggingface.co/nvidia/Nemotron-3.5-Parse/resolve/72ad4d71dd827135ee581502363e14748008900a/config.json",
+      "sha256": "bff3460ae530573ad2e276627be86cab1b6859754b76e8b196410f17e7f0b7d5"
+    },
+    {
+      "file": "meituan-longcat-2-5-config.json",
+      "url": "https://huggingface.co/meituan-longcat/LongCat-2.5/resolve/60032d966e6369b822f0e61d2eff01368d38b111/config.json",
+      "sha256": "3205affd35b93bf5f0dbb89315fa12ce8be04087b5a7e01d7b9455a9fe38d4e6"
+    },
+    {
+      "file": "nvidia-nemotron-3-5-transcribe-30b-a4b-config.json",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/resolve/c17667641642c4265ff2b7037dd101b7d4567634/config.json",
+      "sha256": "671882895b3711f93b2e88149e11271f4591680e2756976a43a2967992c946c7"
+    },
+    {
+      "file": "qvac-botpsy-0-8b-config.json",
+      "url": "https://huggingface.co/qvac/BotPsy-0.8B/resolve/24561e9681643eaf807fc28b0875210cb17f89c1/config.json",
+      "sha256": "1dd43fe49e93b4778f67be093bf1d03b3a6cadf487ff5585ab7ffb2b34631543"
+    },
+    {
+      "file": "thinkingmachines-inkling-2-mini-config.json",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/resolve/7a67ae2314b44ef05c87fd1d4d311c58aaeb18f6/config.json",
+      "sha256": "a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2"
+    },
+    {
+      "file": "tencent-hy4-flash-config.json",
+      "url": "https://huggingface.co/tencent/Hy4-flash/resolve/eccd3123eec73f2040f4c9ed0de1883593470510/config.json",
+      "sha256": "1f56ac1a3063f926e91ec43842bfdc0fd6d4401ef91bcdecd1fc27dd506ea968"
+    },
+    {
+      "file": "omnievie-4b-metadata.json",
+      "url": "https://huggingface.co/api/models/tencent/OmniEVIE-4B?blobs=true",
+      "sha256": "6f965b39e1a76185465be69fedddaef0add06cbdfc3015b04337bf59a6193ece"
+    },
+    {
+      "file": "omnievie-4b-README.md",
+      "url": "https://huggingface.co/tencent/OmniEVIE-4B/resolve/bb026e67fd4600b737088903df736817a45d2e50/README.md",
+      "sha256": "78955961235a9b5fa65c3878cb7010698526074cd840ee3553f9a98694775cd8"
+    },
+    {
+      "file": "omnievie-4b-config.json",
+      "url": "https://huggingface.co/tencent/OmniEVIE-4B/resolve/bb026e67fd4600b737088903df736817a45d2e50/config.json",
+      "sha256": "4cbb61b2d54ae7e6aa50781ece7b6e46ffae2f72ae28bdef1ebc4d8ed6e9065b"
+    },
+    {
+      "file": "wepocketmodel1.0-4b-mlx-metadata.json",
+      "url": "https://huggingface.co/api/models/tencent/WePocketModel1.0-4B-MLX?blobs=true",
+      "sha256": "444790ce638dec046c93f52b2ee583bd6d8d51ec833c12b8b5cb5ae2f1748057"
+    },
+    {
+      "file": "wepocketmodel1.0-4b-mlx-README.md",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-4B-MLX/resolve/64e072bdad142d2890a6ef5d180db3defddb8461/README.md",
+      "sha256": "3d018ca6e027f7b5226e94f0d7e5bfb83f0903b42ec337639f55f4b88fb7cf47"
+    },
+    {
+      "file": "wepocketmodel1.0-4b-mlx-config.json",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-4B-MLX/resolve/64e072bdad142d2890a6ef5d180db3defddb8461/config.json",
+      "sha256": "aba79994b63bf57cd7ee8c5ef6fa9090a80c3e9be6b678bc08b5427a448615f7"
+    },
+    {
+      "file": "wepocketmodel1.0-2b-mlx-metadata.json",
+      "url": "https://huggingface.co/api/models/tencent/WePocketModel1.0-2B-MLX?blobs=true",
+      "sha256": "7d57af64fbcd461bbcae2f222cfe5d5f1fb04fa1296c71ead8fcbb8c60363f56"
+    },
+    {
+      "file": "wepocketmodel1.0-2b-mlx-README.md",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX/resolve/e414eab36749b8a8592e6a5122d0f26a4585af9f/README.md",
+      "sha256": "f5f86304e5557f76de5f8fd8675a6b067c0076706c3f352c5a77aef780ea3644"
+    },
+    {
+      "file": "wepocketmodel1.0-2b-mlx-config.json",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX/resolve/e414eab36749b8a8592e6a5122d0f26a4585af9f/config.json",
+      "sha256": "e59ccf54324fb0334768eb09b73b0a0aacbace0d86f59767c8a3480a20fa38c7"
+    },
+    {
+      "file": "bsc-lt-salamandra-2b-instruct-inventory.json",
+      "url": "https://huggingface.co/api/models/BSC-LT/salamandra-2b-instruct?blobs=true",
+      "sha256": "f2622e89ea78c419b89e2387c4b48e9798fb025018fbfdbe8d904ae11173a292"
+    },
+    {
+      "file": "bsc-lt-salamandra-2b-instruct-current-README.md",
+      "url": "https://huggingface.co/BSC-LT/salamandra-2b-instruct/resolve/66b2be1e98fca5764696c1538f240a78f4b15433/README.md",
+      "sha256": "86bf2abca55aa3a671110e0a848057bf0b3f985138a53c3c5d122a9a6744bfd4"
+    },
+    {
+      "file": "bsc-lt-salamandra-2b-instruct-current-config.json",
+      "url": "https://huggingface.co/BSC-LT/salamandra-2b-instruct/resolve/66b2be1e98fca5764696c1538f240a78f4b15433/config.json",
+      "sha256": "abb7e2066cfa9f3664065e73ffd375111e8b118c2a2947007bcc82b7e95dc1aa"
+    },
+    {
+      "file": "bsc-lt-salamandra-7b-instruct-inventory.json",
+      "url": "https://huggingface.co/api/models/BSC-LT/salamandra-7b-instruct?blobs=true",
+      "sha256": "8bef432cc4df14a63100e95e123a6c6b5f2cd10d36d9a3be6bd541a00e4e21f2"
+    },
+    {
+      "file": "bsc-lt-salamandra-7b-instruct-current-README.md",
+      "url": "https://huggingface.co/BSC-LT/salamandra-7b-instruct/resolve/a3ed5452fafb3698a0423b1a18bfb5888f4e611b/README.md",
+      "sha256": "4b1a4f6bac51c5939b782cddabd563f53fd29f8f0b3c818d778c68e135440d6e"
+    },
+    {
+      "file": "bsc-lt-salamandra-7b-instruct-current-config.json",
+      "url": "https://huggingface.co/BSC-LT/salamandra-7b-instruct/resolve/a3ed5452fafb3698a0423b1a18bfb5888f4e611b/config.json",
+      "sha256": "40af2dc0a4c6ec6e8c5801cf728df3199cc553d024fb5532a02cb947dc2aa87d"
+    },
+    {
+      "file": "openbmb-minicpm5-2b-inventory.json",
+      "url": "https://huggingface.co/api/models/openbmb/MiniCPM5-2B?blobs=true",
+      "sha256": "90784bc18d2096ca8cb9d9544d4ad54c1869cc6d1fd1b762a432652809bdcca1"
+    },
+    {
+      "file": "openbmb-minicpm5-2b-current-README.md",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-2B/resolve/42433e90dad95123ab87729fd7011e7110629556/README.md",
+      "sha256": "59e93770502358d56b30b8e2ef7e744cf7fc91bfb923c7c787876defac35cdbe"
+    },
+    {
+      "file": "openbmb-minicpm5-2b-current-config.json",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-2B/resolve/42433e90dad95123ab87729fd7011e7110629556/config.json",
+      "sha256": "59613157e5357d62bcb121e04cb90f2170b43d789b142380c12c3d4277d95180"
+    },
+    {
+      "file": "liquidai-lfm2-5-1-2b-instruct-inventory.json",
+      "url": "https://huggingface.co/api/models/LiquidAI/LFM2.5-1.2B-Instruct?blobs=true",
+      "sha256": "1b9240a882ff76448974761418c5744b23f98a1ed38922d07c7e09ed12250438"
+    },
+    {
+      "file": "liquidai-lfm2-5-1-2b-instruct-current-README.md",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct/resolve/b9d816ab510f9a28dca37cb182e9da8b0226e13c/README.md",
+      "sha256": "b685a20de8241fc8de6a2562e57134697f0cd2b524cc2868570c6a3a1f6c43f6"
+    },
+    {
+      "file": "liquidai-lfm2-5-1-2b-instruct-current-config.json",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct/resolve/b9d816ab510f9a28dca37cb182e9da8b0226e13c/config.json",
+      "sha256": "15d6157fb6df3f8272e2fe90e18f57727ccf02a125c94469198b0f3281510185"
+    },
+    {
+      "file": "ibm-granite-granite-4-2-3b-inventory.json",
+      "url": "https://huggingface.co/api/models/ibm-granite/granite-4.2-3b?blobs=true",
+      "sha256": "927b2f5a8f85466787403f759e65691e2a5c50656c4f893d93ef8bea160be7d1"
+    },
+    {
+      "file": "ibm-granite-granite-4-2-3b-current-README.md",
+      "url": "https://huggingface.co/ibm-granite/granite-4.2-3b/resolve/4e9c275e232f10211ec88644d106a1f6a1b60e06/README.md",
+      "sha256": "8f22ddce440f0c15ecb58fc9f8501b882baf5f2b7ab0d13872fe77d88c1ad792"
+    },
+    {
+      "file": "ibm-granite-granite-4-2-3b-current-config.json",
+      "url": "https://huggingface.co/ibm-granite/granite-4.2-3b/resolve/4e9c275e232f10211ec88644d106a1f6a1b60e06/config.json",
+      "sha256": "e4f44b9c6924a283f1d1d36057a89f1a04404bf1561fc2c0b64cf98180e72915"
+    },
+    {
+      "file": "liquidai-lfm2-5-vl-3b-inventory.json",
+      "url": "https://huggingface.co/api/models/LiquidAI/LFM2.5-VL-3B?blobs=true",
+      "sha256": "847e13bde8eccd54c4269446d7bba077221bfb32ab323057cd18ea333e03268a"
+    },
+    {
+      "file": "liquidai-lfm2-5-vl-3b-current-README.md",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-VL-3B/resolve/35a118d938ce6d123ac2d371649f24a8efb69058/README.md",
+      "sha256": "7453c0e9cde760baccb06ef2fb4ac15d63c61ad4cfff6831d337d4a530a250ad"
+    },
+    {
+      "file": "liquidai-lfm2-5-vl-3b-current-config.json",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-VL-3B/resolve/35a118d938ce6d123ac2d371649f24a8efb69058/config.json",
+      "sha256": "68ed2ea181e1fe305a43b8d5b68e9b912f1f6fd9fcb2a3c45006077ff171cb7f"
+    },
+    {
+      "file": "liquidai-lfm2-5-vl-3b-dspark-inventory.json",
+      "url": "https://huggingface.co/api/models/LiquidAI/LFM2.5-VL-3B-DSpark?blobs=true",
+      "sha256": "0c602cad8579fa551d2937d1c3cd583692c18cf673ce6346d31c52c09b0fb5fb"
+    },
+    {
+      "file": "liquidai-lfm2-5-vl-3b-dspark-current-README.md",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-VL-3B-DSpark/resolve/af77e9306a26e8625fde74d2a3051ab6d21bd955/README.md",
+      "sha256": "e2506a13bb6712d7b6354bfd957210b3b873f5e58bd6c365fae0cf5e4704b983"
+    },
+    {
+      "file": "liquidai-lfm2-5-vl-3b-dspark-current-config.json",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-VL-3B-DSpark/resolve/af77e9306a26e8625fde74d2a3051ab6d21bd955/config.json",
+      "sha256": "d27752772953bb64e70a6a1c5a28b23b03dfb76bb920a001184b87dbf61d98df"
+    },
+    {
+      "file": "coherelabs-north-small-translate-1-0-inventory.json",
+      "url": "https://huggingface.co/api/models/CohereLabs/North-Small-Translate-1.0?blobs=true",
+      "sha256": "f8bc2bb1d48ea5a0c6ad0e23975e502098dc91e554d01b934a07d53c58bf12b9"
+    },
+    {
+      "file": "coherelabs-north-small-translate-1-0-current-README.md",
+      "url": "https://huggingface.co/CohereLabs/North-Small-Translate-1.0/resolve/e5b9495c5093b828bc72e6ee39af58ac7c52fe1e/README.md",
+      "sha256": "2952d65277ef94bf1a4bd53ac5ded954db7a4efae197cf8b0bb67fc8ee718ef3"
+    },
+    {
+      "file": "bespokelabs-bespoke-nimble-9b-inventory.json",
+      "url": "https://huggingface.co/api/models/bespokelabs/Bespoke-Nimble-9B?blobs=true",
+      "sha256": "dc521d3ac90a07d627aab5ca73ca2ae7d4375d6ba0722a019abb71ee08ac06a5"
+    },
+    {
+      "file": "bespokelabs-bespoke-nimble-9b-current-README.md",
+      "url": "https://huggingface.co/bespokelabs/Bespoke-Nimble-9B/resolve/bd792f44ec8e265be861bfcdf4e05967ffe0e858/README.md",
+      "sha256": "1d968b0816997a7cfb31ed0cd7fc77f65b5ce725451bdde632ff5922abc1f250"
+    },
+    {
+      "file": "zai-org-glm-5-3-flash-inventory.json",
+      "url": "https://huggingface.co/api/models/zai-org/GLM-5.3-Flash?blobs=true",
+      "sha256": "32efa744ba52ac6970b166707c7f659ae563370c0cd1ce135b6570e0577f75d5"
+    },
+    {
+      "file": "zai-org-glm-5-3-flash-current-README.md",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash/resolve/46a050bec13002ad29ee795c16e61cf4fa3c4a9c/README.md",
+      "sha256": "e6c5d41400e28f5a89418a0d15b09b9c113314a7553d40d7d4a8a72fcdb87d02"
+    },
+    {
+      "file": "zai-org-glm-5-3-flash-current-config.json",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash/resolve/46a050bec13002ad29ee795c16e61cf4fa3c4a9c/config.json",
+      "sha256": "bb8f01c42cb92a52ca72e65afb4d5bd8d11aef083cd210e8de25dfb904f23e9f"
+    },
+    {
+      "file": "wepocketmodel1.0-2b-metadata.json",
+      "url": "https://huggingface.co/api/models/tencent/WePocketModel1.0-2B?blobs=true",
+      "sha256": "8143532789b167c938220e3ea5589095c138dbc523f3c02ae44df90e62469b43"
+    },
+    {
+      "file": "wepocketmodel1.0-2b-README.md",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-2B/resolve/68d8975772f76ea053ce9f696e47b185d51936b4/README.md",
+      "sha256": "763882479e0696ad4b2277b11f7989ad2f634c92d94068ea00e1e9f0415ec0d6"
+    },
+    {
+      "file": "wepocketmodel1.0-2b-config.json",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-2B/resolve/68d8975772f76ea053ce9f696e47b185d51936b4/config.json",
+      "sha256": "e59ccf54324fb0334768eb09b73b0a0aacbace0d86f59767c8a3480a20fa38c7"
+    },
+    {
+      "file": "wepocketmodel1.0-2b-LICENSE.txt",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-2B/resolve/68d8975772f76ea053ce9f696e47b185d51936b4/LICENSE.txt",
+      "sha256": "b43a7b5897a4ab81aa61a43b60494865e34308a2d55d3ba9edd5c8e39b247a56"
+    },
+    {
+      "file": "wepocketmodel1.0-4b-metadata.json",
+      "url": "https://huggingface.co/api/models/tencent/WePocketModel1.0-4B?blobs=true",
+      "sha256": "0ba0f1dd22e0127d369cd3b18f7a080f6420b84e177a92a15e0e2e6a3505c010"
+    },
+    {
+      "file": "wepocketmodel1.0-4b-README.md",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-4B/resolve/d57517468ff546df8cb9c6da5c76319810d3523b/README.md",
+      "sha256": "db17e3e074778fbb9591d011eabda77a058bedcb3e249e442d6040a7d8f172d8"
+    },
+    {
+      "file": "wepocketmodel1.0-4b-config.json",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-4B/resolve/d57517468ff546df8cb9c6da5c76319810d3523b/config.json",
+      "sha256": "aba79994b63bf57cd7ee8c5ef6fa9090a80c3e9be6b678bc08b5427a448615f7"
+    },
+    {
+      "file": "wepocketmodel1.0-4b-LICENSE.txt",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-4B/resolve/d57517468ff546df8cb9c6da5c76319810d3523b/LICENSE.txt",
+      "sha256": "3973d89be6d76f950f4d6f0b4d85595fa52a6ced4fdf2ef24a2687783052c3ae"
+    },
+    {
+      "file": "omnievie-4b-LICENSE.txt",
+      "url": "https://huggingface.co/tencent/OmniEVIE-4B/resolve/bb026e67fd4600b737088903df736817a45d2e50/LICENSE.txt",
+      "sha256": "a5e9e8d6ec940b3c936f3cec9d47e2ec7220b32c8a7d4b27e42ef85900d3ae15"
+    },
+    {
+      "file": "wepocketmodel1.0-2b-mlx-LICENSE.txt",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX/resolve/e414eab36749b8a8592e6a5122d0f26a4585af9f/LICENSE.txt",
+      "sha256": "b43a7b5897a4ab81aa61a43b60494865e34308a2d55d3ba9edd5c8e39b247a56"
+    },
+    {
+      "file": "wepocketmodel1.0-4b-mlx-LICENSE.txt",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-4B-MLX/resolve/64e072bdad142d2890a6ef5d180db3defddb8461/LICENSE.txt",
+      "sha256": "3973d89be6d76f950f4d6f0b4d85595fa52a6ced4fdf2ef24a2687783052c3ae"
+    },
+    {
+      "file": "transformers-5.20.2-qwen3_5.py",
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/v5.20.2/src/transformers/models/qwen3_5/modeling_qwen3_5.py",
+      "sha256": "b4b17fe08d8d54da34a0fce78639666279ae7fd0a9e4ec06fce6602774707ca3"
+    },
+    {
+      "file": "ollama-v0-40-19.json",
+      "url": "https://api.github.com/repos/ollama/ollama/releases/459061903",
+      "sha256": "ac6fa652d05bc3b2bc4916df3baddf26bb654c088ff6f4ae747a234957a6f093",
+      "capture": "Selected release metadata; binary assets excluded."
+    },
+    {
+      "file": "llama-cpp-b12823.json",
+      "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases/461212757",
+      "sha256": "7df232449a23a1bbc23d83c4b705bee68ab8249cf9b85cd09d587b924fc73ce9",
+      "capture": "Selected release metadata; binary assets excluded."
+    },
+    {
+      "file": "llama-cpp-b12819.json",
+      "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases/461181022",
+      "sha256": "eddbf01097451cc978052b39576bbca4139bfdcd297396c005b537e99e03012b",
+      "capture": "Selected release metadata; binary assets excluded."
+    },
+    {
+      "file": "llama-cpp-b12818.json",
+      "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases/461047992",
+      "sha256": "b9e0257ec123877987bf52861d253994eb65f23564c696bb1eea23b9cd20513e",
+      "capture": "Selected release metadata; binary assets excluded."
+    },
+    {
+      "file": "llama-cpp-b12815.json",
+      "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases/460680579",
+      "sha256": "17a33c5b144672f35c21f3322e86635943c890dd6e95d4cabf8ad316d83752f7",
+      "capture": "Selected release metadata; binary assets excluded."
+    },
+    {
+      "file": "llama-cpp-b12812.json",
+      "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases/460612243",
+      "sha256": "2c1c12b42bdb7a307519660cd0d020058a0bf98e4436a74f98deb63a0e565d90",
+      "capture": "Selected release metadata; binary assets excluded."
+    }
+  ],
+  "unavailable": [
+    {
+      "file": "coherelabs-aya-expanse-32b-config.json",
+      "url": "https://huggingface.co/CohereLabs/aya-expanse-32b/resolve/b306ea27e360683b50c005d7fcbad6a242317910/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "coherelabs-aya-expanse-8b-config.json",
+      "url": "https://huggingface.co/CohereLabs/aya-expanse-8b/resolve/5062468bf9bc0c6035fd64e06274333ec127d980/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "coherelabs-tiny-aya-global-config.json",
+      "url": "https://huggingface.co/CohereLabs/tiny-aya-global/resolve/00590ff258ccd84a805f13efcd1c34c2a542654f/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "google-gemma-3-12b-it-config.json",
+      "url": "https://huggingface.co/google/gemma-3-12b-it/resolve/96b6f1eccf38110c56df3a15bffe176da04bfd80/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "google-gemma-3-1b-it-config.json",
+      "url": "https://huggingface.co/google/gemma-3-1b-it/resolve/dcc83ea841ab6100d6b47a070329e1ba4cf78752/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "google-gemma-3-27b-it-config.json",
+      "url": "https://huggingface.co/google/gemma-3-27b-it/resolve/005ad3404e59d6023443cb575daa05336842228a/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "google-gemma-3-4b-it-config.json",
+      "url": "https://huggingface.co/google/gemma-3-4b-it/resolve/093f9f388b31de276ce2de164bdc2081324b9767/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "meta-llama-llama-3-1-70b-instruct-config.json",
+      "url": "https://huggingface.co/meta-llama/Llama-3.1-70B-Instruct/resolve/1605565b47bb9346c5515c34102e054115b4f98b/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "meta-llama-llama-3-1-8b-instruct-config.json",
+      "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct/resolve/0e9e39f249a16976918f6564b8830bc894c89659/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "meta-llama-llama-3-2-1b-instruct-config.json",
+      "url": "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct/resolve/9213176726f574b556790deb65791e0c5aa438b6/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "meta-llama-llama-3-2-3b-instruct-config.json",
+      "url": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct/resolve/0cb88a4f764b7a12671c53f0838cd831a0843b95/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "meta-llama-llama-3-3-70b-instruct-config.json",
+      "url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct/resolve/6f6073b423013f6a7d4d9f39144961bfbfbc386b/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "google-embeddinggemma-300m-config.json",
+      "url": "https://huggingface.co/google/embeddinggemma-300m/resolve/57c266a740f537b4dc058e1b0cda161fd15afa75/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "google-translategemma-4b-it-config.json",
+      "url": "https://huggingface.co/google/translategemma-4b-it/resolve/10042cb0e6e7fdce748996a71dc3dc432a4e0c89/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "google-translategemma-12b-it-config.json",
+      "url": "https://huggingface.co/google/translategemma-12b-it/resolve/d1b225e1caa17f1ddc7e62065d8637d0923f34e2/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "google-translategemma-27b-it-config.json",
+      "url": "https://huggingface.co/google/translategemma-27b-it/resolve/7d10f0b72f89a2d0f268cea30727d8b77c0d25c2/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "qwen-image-2-1-config.json",
+      "url": "https://huggingface.co/Qwen/Qwen-Image-2.1/resolve/790c92633540aa0cb11d9abf19eb46d861714758/config.json",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "file": "meta-models-muse-spark-open-816b-a42b-config.json",
+      "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/resolve/0fb02478b02565b2ce7fc57e6051c91172774ac9/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "omnievie-4b-LICENSE",
+      "url": "https://huggingface.co/tencent/OmniEVIE-4B/resolve/bb026e67fd4600b737088903df736817a45d2e50/LICENSE",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "file": "wepocketmodel1.0-4b-mlx-LICENSE",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-4B-MLX/resolve/64e072bdad142d2890a6ef5d180db3defddb8461/LICENSE",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "file": "wepocketmodel1.0-2b-mlx-LICENSE",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX/resolve/e414eab36749b8a8592e6a5122d0f26a4585af9f/LICENSE",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "file": "coherelabs-north-small-translate-1-0-current-config.json",
+      "url": "https://huggingface.co/CohereLabs/North-Small-Translate-1.0/resolve/e5b9495c5093b828bc72e6ee39af58ac7c52fe1e/config.json",
+      "error": "HTTP Error 401: Unauthorized"
+    },
+    {
+      "file": "bespokelabs-bespoke-nimble-9b-current-config.json",
+      "url": "https://huggingface.co/bespokelabs/Bespoke-Nimble-9B/resolve/bd792f44ec8e265be861bfcdf4e05967ffe0e858/config.json",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "upstreamChecks": [
+    {
+      "product": "vLLM",
+      "latestStable": "v0.34.0"
+    },
+    {
+      "product": "SGLang",
+      "latestStable": "v0.5.23"
+    },
+    {
+      "product": "Ollama",
+      "latestStable": "v0.40.19"
+    }
+  ],
+  "publisherScan": {
+    "since": "2026-11-24",
+    "publishers": [
+      "Qwen",
+      "google",
+      "nvidia",
+      "deepseek-ai",
+      "MiniMaxAI",
+      "moonshotai",
+      "zai-org",
+      "tencent",
+      "mistralai",
+      "LiquidAI",
+      "thinkingmachines",
+      "ibm-granite",
+      "baidu",
+      "meituan-longcat"
+    ],
+    "included": [
+      "tencent/OmniEVIE-4B",
+      "tencent/WePocketModel1.0-2B-MLX",
+      "tencent/WePocketModel1.0-4B-MLX"
+    ],
+    "excluded": [
+      {
+        "id": "tencent/Hy-Embodied-Apexio-1.0",
+        "reason": "Embodied robotics policy; outside this language-model catalogue."
+      }
+    ]
+  }
+}

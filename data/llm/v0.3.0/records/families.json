@@ -364,5 +364,53 @@
     "evidenceIds": [
       "evidence:tables1108-kanana-card"
     ]
+  },
+  {
+    "id": "family:longcat",
+    "name": "LongCat",
+    "publisher": "Meituan",
+    "evidenceIds": [
+      "evidence:atlas1118-meituan-longcat-2-5-card"
+    ]
+  },
+  {
+    "id": "family:qvac",
+    "name": "QVAC",
+    "publisher": "Tether AI Research / QVAC",
+    "evidenceIds": [
+      "evidence:atlas1118-qvac-botpsy-0-8b-card"
+    ]
+  },
+  {
+    "id": "family:inkling",
+    "name": "Inkling",
+    "publisher": "Thinking Machines Lab",
+    "evidenceIds": [
+      "evidence:review1124-thinkingmachines-inkling-2-mini"
+    ]
+  },
+  {
+    "id": "family:hunyuan",
+    "name": "Hunyuan",
+    "publisher": "Tencent",
+    "evidenceIds": [
+      "evidence:review1124-tencent-hy4-flash"
+    ]
+  },
+  {
+    "id": "family:omnievie",
+    "name": "OmniEVIE",
+    "publisher": "Tencent",
+    "evidenceIds": [
+      "evidence:review1128-tencent-omnievie-4b-card"
+    ]
+  },
+  {
+    "id": "family:wepocket",
+    "name": "WePocketModel",
+    "publisher": "Tencent",
+    "evidenceIds": [
+      "evidence:review1128-tencent-wepocketmodel-1-0-2b-card"
+    ]
   }
 ]

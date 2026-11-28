@@ -1,5 +1,383 @@
 [
   {
+    "id": "gpufit1128",
+    "guide": "llm",
+    "date": "2026-11-28",
+    "kind": "model",
+    "target": "model:qwen-qwen3-8b",
+    "copy": {
+      "fa": {
+        "title": "پیشنهاد GPU با هندسهٔ حافظهٔ هر مدل",
+        "summary": "پوشش مدل‌ها گسترش یافت؛ برآورد اجرای متن، ظرفیت صرف وزن و پیکربندی ناشر جدا و قابل فیلتر شدند."
+      },
+      "en": {
+        "title": "GPU advice from model-specific cache geometry",
+        "summary": "Expanded coverage with filterable text execution estimates, weight-capacity screens and publisher configurations."
+      },
+      "es": {
+        "title": "Recomendaciones GPU con geometría específica",
+        "summary": "Mayor cobertura con filtros para estimaciones textuales, capacidad de pesos y configuraciones del editor."
+      }
+    }
+  },
+  {
+    "id": "runtime1128",
+    "guide": "llm",
+    "date": "2026-11-28",
+    "kind": "software",
+    "target": "Ollama",
+    "copy": {
+      "fa": {
+        "title": "Ollama 0.40.19 و اصلاح‌های llama.cpp",
+        "summary": "تاریخچهٔ Inkling، فشرده‌سازی Engram و اصلاح‌های CUDA، HIP و Metal ثبت شدند؛ پایدار و پیش‌انتشار جدا ماندند."
+      },
+      "en": {
+        "title": "Ollama 0.40.19 and llama.cpp fixes",
+        "summary": "Recorded Inkling history, Engram compaction and CUDA, HIP and Metal fixes; stable and prerelease remain distinct."
+      },
+      "es": {
+        "title": "Ollama 0.40.19 y correcciones llama.cpp",
+        "summary": "Historial Inkling, compactación Engram y correcciones CUDA, HIP y Metal; estable y prelanzamiento separados."
+      }
+    }
+  },
+  {
+    "id": "wepmmlx",
+    "guide": "llm",
+    "date": "2026-11-28",
+    "kind": "model",
+    "target": "model:tencent-wepocketmodel-1-0-4b",
+    "copy": {
+      "fa": {
+        "title": "WePocketModel؛ بسته‌های MLX روی Apple Silicon",
+        "summary": "مدل‌های ۲B و ۴B و بسته‌های مستقل MLX ثبت شدند؛ تبدیل MLX تأیید اجرای CUDA نیست."
+      },
+      "en": {
+        "title": "WePocketModel: MLX on Apple Silicon",
+        "summary": "Recorded the 2B and 4B models and separate MLX packages; MLX does not establish CUDA support."
+      },
+      "es": {
+        "title": "WePocketModel: MLX en Apple Silicon",
+        "summary": "Modelos 2B y 4B y paquetes MLX separados; MLX no confirma soporte CUDA."
+      }
+    }
+  },
+  {
+    "id": "omnievie4b",
+    "guide": "llm",
+    "date": "2026-11-28",
+    "kind": "model",
+    "target": "model:tencent-omnievie-4b",
+    "copy": {
+      "fa": {
+        "title": "OmniEVIE-4B برای بازیابی چندوجهی",
+        "summary": "مدل ۴٫۵۴ میلیاردی، خروجی چندبرداری و مسیر Sentence Transformers با فایل‌های پین‌شده اضافه شدند."
+      },
+      "en": {
+        "title": "OmniEVIE-4B for multimodal retrieval",
+        "summary": "Added the 4.54B model, multi-vector output and Sentence Transformers route with pinned files."
+      },
+      "es": {
+        "title": "OmniEVIE-4B para recuperación multimodal",
+        "summary": "Modelo de 4,54B, salida multivector y ruta Sentence Transformers con archivos fijados."
+      }
+    }
+  },
+  {
+    "id": "llmgpufit",
+    "guide": "llm",
+    "date": "2026-11-24",
+    "kind": "model",
+    "target": "model:qwen-qwen3-8b",
+    "copy": {
+      "fa": {
+        "title": "GPU حداقلی و پیشنهادی در جدول مدل‌ها",
+        "summary": "پیشنهاد GPU و کوانتیزه با فرض بار مشخص و فایل‌های بررسی‌شده؛ موارد فاقد شواهد صریحاً نامعلوم می‌مانند."
+      },
+      "en": {
+        "title": "Minimum and preferred GPUs in the model table",
+        "summary": "GPU and quantization advice uses explicit workload assumptions and reviewed files; unsupported cases remain unknown."
+      },
+      "es": {
+        "title": "GPU mínimas y preferidas en la tabla de modelos",
+        "summary": "Las recomendaciones usan una carga explícita y archivos revisados; los casos sin evidencia quedan sin verificar."
+      }
+    }
+  },
+  {
+    "id": "nvl8scope",
+    "guide": "gpu-selection",
+    "date": "2026-11-24",
+    "kind": "server",
+    "target": "lenovo-hgx-rubin-nvl8",
+    "copy": {
+      "fa": {
+        "title": "تفکیک مشخصات حافظهٔ NVL8",
+        "summary": "مجموع فعلی پلتفرم NVIDIA و حافظهٔ DDR5 میزبان Lenovo جدا شدند؛ مشخصات SKU نیازمند تأیید سازنده است."
+      },
+      "en": {
+        "title": "NVL8 memory specification scope clarified",
+        "summary": "Separated current NVIDIA platform totals from Lenovo host DDR5; exact SKU capacity needs OEM confirmation."
+      },
+      "es": {
+        "title": "Aclarado el alcance de memoria NVL8",
+        "summary": "Separados los totales de NVIDIA y DDR5 del host Lenovo; confirme la capacidad del SKU con el fabricante."
+      }
+    }
+  },
+  {
+    "id": "rubinhpc",
+    "guide": "gpu-selection",
+    "date": "2026-11-24",
+    "kind": "gpu",
+    "target": "nvidia-rubin-hpc",
+    "copy": {
+      "fa": {
+        "title": "Rubin HPC؛ عرضهٔ پیش‌بینی‌شده در ۲۰۲۸",
+        "summary": "معرفی SC26 با مشخصات نامعلوم حافظه و توان؛ از پیشنهاد اجرای مدل کنار گذاشته شده است."
+      },
+      "en": {
+        "title": "Rubin HPC: expected in 2028",
+        "summary": "SC26 announcement with memory and power unpublished; excluded from model deployment recommendations."
+      },
+      "es": {
+        "title": "Rubin HPC: prevista para 2028",
+        "summary": "Anuncio SC26 sin memoria ni potencia publicadas; excluida de recomendaciones de ejecución."
+      }
+    }
+  },
+  {
+    "id": "ollama4018",
+    "guide": "llm",
+    "date": "2026-11-24",
+    "kind": "software",
+    "target": "Ollama",
+    "copy": {
+      "fa": {
+        "title": "Ollama 0.40.18 و ساخت تازهٔ llama.cpp",
+        "summary": "بهبود Inkling روی Metal، حذف JetPack 5 و اصلاح کش در b12675؛ نسخهٔ پایدار llama.cpp حفظ شد."
+      },
+      "en": {
+        "title": "Ollama 0.40.18 and a new llama.cpp build",
+        "summary": "Inkling Metal improvements, JetPack 5 removal and the b12675 cache fix; stable llama.cpp retained."
+      },
+      "es": {
+        "title": "Ollama 0.40.18 y nueva compilación de llama.cpp",
+        "summary": "Mejoras de Inkling en Metal, retirada de JetPack 5 y corrección de caché b12675; se conserva llama.cpp estable."
+      }
+    }
+  },
+  {
+    "id": "hy4flash",
+    "guide": "llm",
+    "date": "2026-11-24",
+    "kind": "model",
+    "target": "model:tencent-hy4-flash",
+    "copy": {
+      "fa": {
+        "title": "Hy4-flash اضافه شد",
+        "summary": "مدل چندوجهی ۲۲۰ میلیاردی، وزن BF16 و مسیر اختصاصی FP8 با شرایط مجوز ثبت شدند."
+      },
+      "en": {
+        "title": "Hy4-flash added",
+        "summary": "Recorded the 220B multimodal model, BF16 weights and dedicated FP8 route with license conditions."
+      },
+      "es": {
+        "title": "Hy4-flash añadido",
+        "summary": "Modelo multimodal de 220B, pesos BF16 y ruta FP8 específica con condiciones de licencia."
+      }
+    }
+  },
+  {
+    "id": "inkling2m",
+    "guide": "llm",
+    "date": "2026-11-24",
+    "kind": "model",
+    "target": "model:thinkingmachines-inkling-2-mini",
+    "copy": {
+      "fa": {
+        "title": "Inkling 2 Mini اضافه شد",
+        "summary": "وزن مخلوط NVFP4/MXFP8، معماری حلقه‌ای و شرایط اجرای ناشر ثبت شدند."
+      },
+      "en": {
+        "title": "Inkling 2 Mini added",
+        "summary": "Recorded mixed NVFP4/MXFP8 weights, looped architecture and publisher deployment conditions."
+      },
+      "es": {
+        "title": "Inkling 2 Mini añadido",
+        "summary": "Pesos mixtos NVFP4/MXFP8, arquitectura con bucles y condiciones de ejecución del editor."
+      }
+    }
+  },
+  {
+    "id": "llama1119",
+    "guide": "llm",
+    "date": "2026-11-19",
+    "kind": "software",
+    "target": "llama.cpp",
+    "copy": {
+      "fa": {
+        "title": "اصلاح NaN و مسیرهای تازهٔ llama.cpp",
+        "summary": "سه ساخت توسعه‌ای: بازنشانی وضعیت بازگشتی، اصلاح CUDA برای MoE روی V100 و پشتیبانی VoxCPM2 در mtmd؛ نسخهٔ پایدار حفظ شد."
+      },
+      "en": {
+        "title": "llama.cpp NaN fix and new routes",
+        "summary": "Three development builds: recurrent-state reset, CUDA MoE kernel selection on V100 and VoxCPM2 in mtmd; the stable release is retained."
+      },
+      "es": {
+        "title": "Corrección NaN y nuevas rutas de llama.cpp",
+        "summary": "Tres compilaciones de desarrollo: reinicio del estado recurrente, selección CUDA para MoE en V100 y VoxCPM2 en mtmd; se conserva la versión estable."
+      }
+    }
+  },
+  {
+    "id": "servers1118",
+    "guide": "gpu-selection",
+    "date": "2026-11-18",
+    "kind": "server",
+    "target": "lenovo-sr755-v5",
+    "copy": {
+      "fa": {
+        "title": "سه پیکربندی تازه در جدول سرورها",
+        "summary": "Lenovo SR755 V5، سامانهٔ هشت‌GPU Lenovo NVL8 و نمونهٔ ابری چهار‌GPU Google A5X جداگانه ثبت شدند."
+      },
+      "en": {
+        "title": "Three server configurations added",
+        "summary": "Lenovo SR755 V5, eight-GPU Lenovo NVL8 and four-GPU Google A5X cloud instances are recorded separately."
+      },
+      "es": {
+        "title": "Tres configuraciones añadidas",
+        "summary": "Lenovo SR755 V5, Lenovo NVL8 de ocho GPU e instancia Google A5X de cuatro GPU se registran por separado."
+      }
+    }
+  },
+  {
+    "id": "botpsy08",
+    "guide": "llm",
+    "date": "2026-11-18",
+    "kind": "model",
+    "target": "model:qvac-botpsy-0-8b",
+    "copy": {
+      "fa": {
+        "title": "BotPsy-0.8B برای فراخوانی ابزار",
+        "summary": "مدل متنی کوچک و GGUF رسمی با شرط فعال‌بودن thinking در راهنمای اجرا اضافه شدند."
+      },
+      "en": {
+        "title": "BotPsy-0.8B for tool calling",
+        "summary": "Added the small text model and official GGUF files, with thinking required in the execution guidance."
+      },
+      "es": {
+        "title": "BotPsy-0.8B para invocar herramientas",
+        "summary": "Añadidos el modelo textual pequeño y GGUF oficiales, con razonamiento activado en la guía de ejecución."
+      }
+    }
+  },
+  {
+    "id": "nemo35asr",
+    "guide": "llm",
+    "date": "2026-11-18",
+    "kind": "model",
+    "target": "model:nvidia-nemotron-3-5-transcribe-30b-a4b",
+    "copy": {
+      "fa": {
+        "title": "Nemotron 3.5 Transcribe برای ضبط صوت",
+        "summary": "رونویسی و تفکیک گوینده با ۳۴ میلیارد پارامتر کل؛ مسیر پایدار vLLM 0.34.0 ثبت شد."
+      },
+      "en": {
+        "title": "Nemotron 3.5 Transcribe for recordings",
+        "summary": "Added transcription and speaker attribution with 34 billion total parameters and stable vLLM 0.34.0 support."
+      },
+      "es": {
+        "title": "Nemotron 3.5 Transcribe para grabaciones",
+        "summary": "Transcripción y atribución de hablantes con 34 mil millones de parámetros totales y soporte vLLM 0.34.0 estable."
+      }
+    }
+  },
+  {
+    "id": "longcat25",
+    "guide": "llm",
+    "date": "2026-11-18",
+    "kind": "model",
+    "target": "model:meituan-longcat-2-5",
+    "copy": {
+      "fa": {
+        "title": "LongCat-2.5؛ مسیر Atlas A2",
+        "summary": "مدل چندوجهی ۱٫۶ تریلیونی با ۴۸ میلیارد پارامتر فعال و مسیر مستند NPU اضافه شد."
+      },
+      "en": {
+        "title": "LongCat-2.5: Atlas A2 route",
+        "summary": "Added the multimodal 1.6-trillion-parameter model with 48 billion active parameters and its documented NPU route."
+      },
+      "es": {
+        "title": "LongCat-2.5: ruta Atlas A2",
+        "summary": "Añadido el modelo multimodal de 1,6 billones, 48 mil millones activos y ruta NPU documentada."
+      }
+    }
+  },
+  {
+    "id": "llama100",
+    "guide": "llm",
+    "date": "2026-11-18",
+    "kind": "software",
+    "target": "llama.cpp",
+    "copy": {
+      "fa": {
+        "title": "llama.cpp 1.0.0 پایدار",
+        "summary": "نسخهٔ جاری 1.0.0، ردیف تاریخی 0.8.0 و مسیرهای نسخه‌مند Metal و بینایی Kimi اضافه شدند."
+      },
+      "en": {
+        "title": "Stable llama.cpp 1.0.0",
+        "summary": "Added current 1.0.0, historical 0.8.0 and versioned Metal and Kimi vision routes."
+      },
+      "es": {
+        "title": "llama.cpp 1.0.0 estable",
+        "summary": "Añadidas la versión actual 1.0.0, la histórica 0.8.0 y rutas versionadas de Metal y visión Kimi."
+      }
+    }
+  },
+  {
+    "id": "ollama4016",
+    "guide": "llm",
+    "date": "2026-11-18",
+    "kind": "software",
+    "target": "Ollama",
+    "copy": {
+      "fa": {
+        "title": "Ollama 0.40.16؛ اصلاح API و حافظه",
+        "summary": "رفتار truncation در Responses اصلاح شد و مصرف حافظهٔ Qwen3.8 Flash Next روی Apple Silicon کاهش یافت."
+      },
+      "en": {
+        "title": "Ollama 0.40.16: API and memory fixes",
+        "summary": "Corrected Responses truncation and reduced Qwen3.8 Flash Next memory use on Apple Silicon."
+      },
+      "es": {
+        "title": "Ollama 0.40.16: API y memoria",
+        "summary": "Corregido truncation en Responses y reducido el consumo de Qwen3.8 Flash Next en Apple Silicon."
+      }
+    }
+  },
+  {
+    "id": "vllm034",
+    "guide": "llm",
+    "date": "2026-11-18",
+    "kind": "software",
+    "target": "vLLM",
+    "copy": {
+      "fa": {
+        "title": "vLLM 0.34.0 پایدار",
+        "summary": "پشتیبانی پایدار Mistral Large 4 و Nemotron Transcribe؛ مسیر GPU به V2 منتقل شده و KV پس از warmup اندازه‌گذاری می‌شود."
+      },
+      "en": {
+        "title": "Stable vLLM 0.34.0",
+        "summary": "Stable Mistral Large 4 and Nemotron Transcribe support; GPU execution uses V2 and KV is sized after warmup."
+      },
+      "es": {
+        "title": "vLLM 0.34.0 estable",
+        "summary": "Soporte estable para Mistral Large 4 y Nemotron Transcribe; GPU usa V2 y KV se dimensiona tras el calentamiento."
+      }
+    }
+  },
+  {
     "id": "granite411",
     "guide": "llm",
     "date": "2026-11-08",

@@ -249,11 +249,17 @@ const llmViewConfigs: LlmViewConfig[] = [
       { key: 'size-architecture', label: t('views.0349'), sortable: true },
       { key: 'modalities', label: t('views.0350') },
       { key: 'context', label: t('views.0351'), sortable: true, numeric: true },
+      { key: 'minimum-gpu', label: t('gpuAdvice.minimum') },
+      { key: 'preferred-gpu', label: t('gpuAdvice.preferred') },
       { key: 'applications', label: t('views.0352') },
       { key: 'license', label: t('views.0353') },
       { key: 'downloads', label: t('views.0354') }
     ],
     detailColumns: [
+      { key: 'gpu-status', label: t('gpuAdvice.status') },
+      { key: 'minimum-gpu', label: t('gpuAdvice.minimum') },
+      { key: 'preferred-gpu', label: t('gpuAdvice.preferred') },
+      { key: 'gpu-assumptions', label: t('gpuAdvice.assumptions') },
       { key: 'model-id', label: t('views.0355') }, { key: 'revision', label: t('views.0356') },
       { key: 'kind-stage', label: t('views.0357') }, { key: 'lineage', label: t('views.0358') },
       { key: 'total-parameters', label: t('views.0359') }, { key: 'active-parameters', label: t('views.0360') },
@@ -268,6 +274,7 @@ const llmViewConfigs: LlmViewConfig[] = [
       { key: 'sources', label: t('views.0373') }
     ],
     filters: [
+      { id: 'gpu-advice', label: t('gpuAdvice.status'), control: 'multi', level: 'advanced', options: ['memory-estimate', 'weight-capacity', 'publisher', 'service', 'dependent', 'validation', 'platform', 'inventory', 'format', 'capacity'].map(value => option(value, t('gpuAdvice.basis.' + value))) },
       { id: 'download-format', label: t('views.0374'), control: 'multi', level: 'main', options: options(['gguf', 'safetensors', 'pytorch', 'onnx', 'ollama']) },
       { id: 'run-engine', label: t('views.0375'), control: 'multi', level: 'main', options: options(['Ollama', 'llama.cpp', 'vLLM', 'SGLang', 'Transformers', 'Sentence Transformers', 'FlagEmbedding']) },
       { id: 'download-authority', label: t('views.0376'), control: 'multi', level: 'advanced', options: [option('official', t('views.0377')), option('third-party', t('views.0378'))] },

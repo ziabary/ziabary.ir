@@ -387,7 +387,20 @@
       "evidence:huggingfacetb-smollm2-1-7b-instruct-config",
       "evidence:v03-9c5cd7741b6bd7013a",
       "evidence:v03-ed596e606436e6adbc"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "architecture": "llama",
+      "contextLimitTokens": 8192,
+      "attentionLayers": 24,
+      "kvHeads": 32,
+      "headDim": 64,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-huggingfacetb-smollm2-1-7b-instruct-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:huggingfacetb-smollm2-135m-instruct",
@@ -441,7 +454,20 @@
       "evidence:huggingfacetb-smollm2-135m-instruct-config",
       "evidence:v03-fa4d5f78d993271304",
       "evidence:v03-d02395a33c4e1cbd3d"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "architecture": "llama",
+      "contextLimitTokens": 8192,
+      "attentionLayers": 30,
+      "kvHeads": 3,
+      "headDim": 64,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-huggingfacetb-smollm2-135m-instruct-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:huggingfacetb-smollm2-360m-instruct",
@@ -488,7 +514,20 @@
       "evidence:huggingfacetb-smollm2-360m-instruct-config",
       "evidence:v03-c4f522374a6511e10d",
       "evidence:v03-f53a4a5fef8c2c2ce1"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+      "architecture": "llama",
+      "contextLimitTokens": 8192,
+      "attentionLayers": 32,
+      "kvHeads": 5,
+      "headDim": 64,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-huggingfacetb-smollm2-360m-instruct-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:huggingfacetb-smollm3-3b",
@@ -560,7 +599,20 @@
       "evidence:four-tables-huggingfacetb-smollm3-3b-declared-context",
       "evidence:v03-1cb00d19b57837ab69",
       "evidence:v03-9f2eadd707ffa13313"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "a07cc9a04f16550a088caea529712d1d335b0ac1",
+      "architecture": "smollm3",
+      "contextLimitTokens": 65536,
+      "attentionLayers": 36,
+      "kvHeads": 4,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-huggingfacetb-smollm3-3b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-0-6b",
@@ -643,7 +695,20 @@
       "evidence:four-tables-release-qwen3-launch",
       "evidence:v03-21af22da05ddae881c",
       "evidence:v03-e6280795e7725ad4ac"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+      "architecture": "qwen3",
+      "contextLimitTokens": 40960,
+      "attentionLayers": 28,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-0-6b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-1-7b",
@@ -738,7 +803,20 @@
       "evidence:four-tables-release-qwen3-launch",
       "evidence:v03-49f96d4bca8be6d031",
       "evidence:v03-f4af1bdd23931614a8"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "architecture": "qwen3",
+      "contextLimitTokens": 40960,
+      "attentionLayers": 28,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-1-7b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-14b",
@@ -821,7 +899,20 @@
       "evidence:four-tables-release-qwen3-launch",
       "evidence:v03-02c6053d6bac907d15",
       "evidence:v03-b09711a16e1512597f"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+      "architecture": "qwen3",
+      "contextLimitTokens": 40960,
+      "attentionLayers": 40,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-14b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-30b-a3b",
@@ -904,7 +995,20 @@
       "evidence:four-tables-release-qwen3-launch",
       "evidence:v03-3fbdfa840af9cf314f",
       "evidence:v03-07e08c793e53cc334e"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "ad44e777bcd18fa416d9da3bd8f70d33ebb85d39",
+      "architecture": "qwen3_moe",
+      "contextLimitTokens": 40960,
+      "attentionLayers": 48,
+      "kvHeads": 4,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-30b-a3b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-32b",
@@ -987,7 +1091,20 @@
       "evidence:four-tables-release-qwen3-launch",
       "evidence:v03-eee862b4eceaa376da",
       "evidence:v03-b053ad2e41f49215c0"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+      "architecture": "qwen3",
+      "contextLimitTokens": 40960,
+      "attentionLayers": 64,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-32b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-4b",
@@ -1070,7 +1187,20 @@
       "evidence:four-tables-release-qwen3-launch",
       "evidence:v03-5438c7e36f3bb1bdd2",
       "evidence:v03-2b0f967a1c3c10cc9f"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "architecture": "qwen3",
+      "contextLimitTokens": 40960,
+      "attentionLayers": 36,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-4b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-8b",
@@ -1147,7 +1277,20 @@
       "evidence:four-tables-release-qwen3-launch",
       "evidence:v03-83f599b0dc739c8491",
       "evidence:v03-67d48db1f25765c0ea"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "architecture": "qwen3",
+      "contextLimitTokens": 40960,
+      "attentionLayers": 36,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-8b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-coder-30b-a3b-instruct",
@@ -1228,7 +1371,20 @@
       "evidence:qwen-qwen3-coder-30b-a3b-instruct-config",
       "evidence:v03-504a98b0928e421cf9",
       "evidence:v03-e598f90a8959674b74"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "b2cff646eb4bb1d68355c01b18ae02e7cf42d120",
+      "architecture": "qwen3_moe",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 48,
+      "kvHeads": 4,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-coder-30b-a3b-instruct-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-embedding-0-6b",
@@ -1626,7 +1782,20 @@
       "evidence:four-tables-release-qwen3-vl-4b-and-8b-release",
       "evidence:v03-d1601e1a4e651a447e",
       "evidence:v03-9ebf35788ef07e2236"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+      "architecture": "qwen3_vl_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 36,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-vl-8b-instruct-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-5-2b",
@@ -1717,7 +1886,21 @@
       "evidence:v03-1fb0e66ad27f4a35c4",
       "evidence:v03-f6437c3de485b00992",
       "evidence:ollama-v0-40-0-release"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+      "architecture": "qwen3_5_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 6,
+      "kvHeads": 2,
+      "headDim": 256,
+      "recurrentStateBytes": 20643840,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-5-2b-cache-config",
+        "evidence:review1128-qwen35-state-shapes"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-5-35b-a3b",
@@ -1808,7 +1991,21 @@
       "evidence:v03-02a81d4ca4dfa9b099",
       "evidence:v03-dd831b60bd47fa08c8",
       "evidence:ollama-v0-40-0-release"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "59d61f3ce65a6d9863b86d2e96597125219dc754",
+      "architecture": "qwen3_5_moe_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 10,
+      "kvHeads": 2,
+      "headDim": 256,
+      "recurrentStateBytes": 66846720,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-5-35b-a3b-cache-config",
+        "evidence:review1128-qwen35-state-shapes"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-5-4b",
@@ -1899,7 +2096,21 @@
       "evidence:v03-a70fca6b263839d3e5",
       "evidence:v03-794bfb947531f5882c",
       "evidence:ollama-v0-40-0-release"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "architecture": "qwen3_5_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 8,
+      "kvHeads": 4,
+      "headDim": 256,
+      "recurrentStateBytes": 53477376,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-5-4b-cache-config",
+        "evidence:review1128-qwen35-state-shapes"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-5-9b",
@@ -1990,7 +2201,21 @@
       "evidence:v03-de0f4e149976e25127",
       "evidence:v03-c353dc5ca170848d47",
       "evidence:ollama-v0-40-0-release"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "architecture": "qwen3_5_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 8,
+      "kvHeads": 4,
+      "headDim": 256,
+      "recurrentStateBytes": 53477376,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-5-9b-cache-config",
+        "evidence:review1128-qwen35-state-shapes"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-8-27b",
@@ -2007,10 +2232,12 @@
         "engine": "unknown",
         "href": "https://huggingface.co/Qwen/Qwen3.8-27B",
         "conditions": [
-          "قابلیت‌های وعده‌داده‌شدهٔ سرویس ابری، مانند ابزارهای داخلی و زمینهٔ پیش‌فرض، جزء تضمین وزن محلی نیستند."
+          "قابلیت‌های وعده‌داده‌شدهٔ سرویس ابری، مانند ابزارهای داخلی و زمینهٔ پیش‌فرض، جزء تضمین وزن محلی نیستند.",
+          "اگر برای استقرار مدل‌های بازگشتی یا ترکیبی Qwen3.8 از llama.cpp استفاده می‌کنید، ساخت توسعه‌ای b12529 حاوی اصلاح بازنشانی NaN است. مشکل روی Qwen3.8-Flash-Next گزارش شده؛ این شاهد آزمون مستقل Qwen3.8-27B یا تأیید artifact آن نیست."
         ],
         "evidenceIds": [
-          "evidence:qwen-qwen3-8-27b-card"
+          "evidence:qwen-qwen3-8-27b-card",
+          "evidence:runtime1119-pr-31913"
         ],
         "engineLabel": "مسیر اجرای ناشر"
       },
@@ -2079,8 +2306,23 @@
       "evidence:four-tables-release-qwen3-8-27b-release",
       "evidence:v03-6ef1dc4cde68af6f92",
       "evidence:v03-7f8be85de2b32906d5",
-      "evidence:ollama-v0-40-0-release"
-    ]
+      "evidence:ollama-v0-40-0-release",
+      "evidence:runtime1119-pr-31913"
+    ],
+    "gpuMemory": {
+      "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+      "architecture": "qwen3_5_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 16,
+      "kvHeads": 4,
+      "headDim": 256,
+      "recurrentStateBytes": 158859264,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-8-27b-cache-config",
+        "evidence:review1128-qwen35-state-shapes"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:allenai-olmo-3-7b-instruct",
@@ -2135,7 +2377,20 @@
       "evidence:four-tables-release-olmo-3-7b-instruct-release",
       "evidence:v03-7367d81634c9c1999e",
       "evidence:v03-ae5d503e77194daf65"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
+      "architecture": "olmo3",
+      "contextLimitTokens": 65536,
+      "attentionLayers": 32,
+      "kvHeads": 32,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-allenai-olmo-3-7b-instruct-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:deepseek-ai-deepseek-r1-0528-qwen3-8b",
@@ -2180,7 +2435,20 @@
       "evidence:four-tables-release-deepseek-r1-0528-qwen3-8b-release",
       "evidence:v03-85cc9f3b5064833673",
       "evidence:v03-9e630b4d9f4d397348"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
+      "architecture": "qwen3",
+      "contextLimitTokens": 131072,
+      "attentionLayers": 36,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-deepseek-ai-deepseek-r1-0528-qwen3-8b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:deepseek-ai-deepseek-r1-distill-llama-70b",
@@ -2243,7 +2511,20 @@
       "evidence:four-tables-release-deepseek-r1-distilled-release",
       "evidence:v03-6f0d230842d2e501bf",
       "evidence:v03-82cff004001765bc44"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "b1c0b44b4369b597ad119a196caf79a9c40e141e",
+      "architecture": "llama",
+      "contextLimitTokens": 131072,
+      "attentionLayers": 80,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-deepseek-ai-deepseek-r1-distill-llama-70b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:deepseek-ai-deepseek-r1-distill-qwen-1-5b",
@@ -2306,7 +2587,20 @@
       "evidence:four-tables-release-deepseek-r1-distilled-release",
       "evidence:v03-d1dcd8b370f21f76e7",
       "evidence:v03-1daa709bcb6d3d6061"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562",
+      "architecture": "qwen2",
+      "contextLimitTokens": 131072,
+      "attentionLayers": 28,
+      "kvHeads": 2,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-deepseek-ai-deepseek-r1-distill-qwen-1-5b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:deepseek-ai-deepseek-r1-distill-qwen-14b",
@@ -2369,7 +2663,20 @@
       "evidence:four-tables-release-deepseek-r1-distilled-release",
       "evidence:v03-f7b9b749f262729f2d",
       "evidence:v03-497fb15a5fa2e0e5de"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "1df8507178afcc1bef68cd8c393f61a886323761",
+      "architecture": "qwen2",
+      "contextLimitTokens": 131072,
+      "attentionLayers": 48,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-deepseek-ai-deepseek-r1-distill-qwen-14b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:deepseek-ai-deepseek-r1-distill-qwen-32b",
@@ -2432,7 +2739,20 @@
       "evidence:four-tables-release-deepseek-r1-distilled-release",
       "evidence:v03-653e71cc77765cd433",
       "evidence:v03-6bdfd6be002fb9578f"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "711ad2ea6aa40cfca18895e8aca02ab92df1a746",
+      "architecture": "qwen2",
+      "contextLimitTokens": 131072,
+      "attentionLayers": 64,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-deepseek-ai-deepseek-r1-distill-qwen-32b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:deepseek-ai-deepseek-r1-distill-qwen-7b",
@@ -2495,7 +2815,20 @@
       "evidence:four-tables-release-deepseek-r1-distilled-release",
       "evidence:v03-6094f3fa17206810f9",
       "evidence:v03-06dc9aef5d9e0da145"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "916b56a44061fd5cd7d6a8fb632557ed4f724f60",
+      "architecture": "qwen2",
+      "contextLimitTokens": 131072,
+      "attentionLayers": 28,
+      "kvHeads": 4,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-deepseek-ai-deepseek-r1-distill-qwen-7b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:deepseek-ai-deepseek-v3-2",
@@ -3112,7 +3445,20 @@
       "evidence:four-tables-release-ibm-granite-3-3-release",
       "evidence:v03-0734c7ad0dd63a75da",
       "evidence:v03-ae9866cb7ade8f6bef"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "707f574c62054322f6b5b04b6d075f0a8f05e0f0",
+      "architecture": "granite",
+      "contextLimitTokens": 131072,
+      "attentionLayers": 40,
+      "kvHeads": 8,
+      "headDim": 64,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-ibm-granite-granite-3-3-2b-instruct-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:intfloat-multilingual-e5-small",
@@ -3554,7 +3900,20 @@
       "evidence:four-tables-release-phi-4-mini-instruct-release",
       "evidence:v03-ba9cd843c0a35040af",
       "evidence:v03-a381f87e0595d66bb4"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+      "architecture": "phi3",
+      "contextLimitTokens": 131072,
+      "attentionLayers": 32,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-microsoft-phi-4-mini-instruct-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:mistralai-devstral-small-2-24b-instruct-2512",
@@ -3637,7 +3996,19 @@
       "evidence:four-tables-release-devstral-small-2-release",
       "evidence:v03-143cf593115d83d150",
       "evidence:v03-19c6925f3bfe6955b2"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "55c5b41e98c2dbd21b0c8afffc540dcfc9eb5128",
+      "architecture": "ministral3",
+      "contextLimitTokens": 393216,
+      "attentionLayers": 40,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-mistralai-devstral-small-2-24b-instruct-2512-cache-config"
+      ]
+    }
   },
   {
     "id": "model-profile:mistralai-ministral-3-3b-instruct-2512",
@@ -3702,7 +4073,19 @@
       "evidence:four-tables-release-ministral-3-release",
       "evidence:v03-422e53fb9ef68804c9",
       "evidence:v03-6d2fb461f9bd72440b"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "b35d4dfe56c142746f54dbd64f579faab2744308",
+      "architecture": "ministral3",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 26,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-mistralai-ministral-3-3b-instruct-2512-cache-config"
+      ]
+    }
   },
   {
     "id": "model-profile:mistralai-mistral-7b-instruct-v0-3",
@@ -3757,7 +4140,20 @@
       "evidence:four-tables-mistralai-mistral-7b-instruct-v0-3-declared-context",
       "evidence:v03-d38ebbe65582b41c27",
       "evidence:v03-da4832a5e1de205edf"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+      "architecture": "mistral",
+      "contextLimitTokens": 32768,
+      "attentionLayers": 32,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-mistralai-mistral-7b-instruct-v0-3-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:mistralai-mistral-small-3-1-24b-instruct-2503",
@@ -3813,7 +4209,20 @@
       "evidence:four-tables-release-mistral-small-3-1-release",
       "evidence:v03-87c60f49d69f5b94bc",
       "evidence:v03-b2ab60760fa738c0cc"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "68faf511d618ef198fef186659617cfd2eb8e33a",
+      "architecture": "mistral",
+      "contextLimitTokens": 131072,
+      "attentionLayers": 40,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-mistralai-mistral-small-3-1-24b-instruct-2503-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:nvidia-nvidia-nemotron-nano-9b-v2",
@@ -4277,7 +4686,19 @@
       "evidence:v03-f8de01b175289d53a6",
       "evidence:v03-7640341105ebedc8e6",
       "evidence:v03-eee503b0e4bf8c3f8e"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "f710177d938eff80b684d42c5aa84b382612f21f",
+      "architecture": "minimax_m2",
+      "contextLimitTokens": 196608,
+      "attentionLayers": 62,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-minimaxai-minimax-m2-5-cache-config"
+      ]
+    }
   },
   {
     "id": "model-profile:minimaxai-minimax-m2-1",
@@ -4314,7 +4735,19 @@
       "evidence:v03-b2eea93b10fdf84161",
       "evidence:v03-3f3c5c51b03688076f",
       "evidence:v03-53b2f9cf9aabff678c"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "cd97f59135f37b2a6bf09356e485d5e4aeb7dc9c",
+      "architecture": "minimax_m2",
+      "contextLimitTokens": 196608,
+      "attentionLayers": 62,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-minimaxai-minimax-m2-1-cache-config"
+      ]
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-235b-a22b-instruct-2507",
@@ -4380,7 +4813,20 @@
       "evidence:v03-7ca38e2c74126feb92",
       "evidence:v03-e72fa22f5d039b4315",
       "evidence:v03-381417148de0dd495b"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "ac9c66cc9b46af7306746a9250f23d47083d689e",
+      "architecture": "qwen3_moe",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 94,
+      "kvHeads": 4,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-235b-a22b-instruct-2507-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-coder-480b-a35b-instruct",
@@ -4451,7 +4897,20 @@
       "evidence:v03-ce258ef838123c6796",
       "evidence:v03-f647db3a19c9a0deea",
       "evidence:v03-9ed4e6900578054d84"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "9d90cf8fca1bf7b7acca42d3fc9ae694a2194069",
+      "architecture": "qwen3_moe",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 62,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-coder-480b-a35b-instruct-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-5-27b",
@@ -4525,7 +4984,21 @@
       "evidence:v03-bd8ff876ae3abe060f",
       "evidence:v03-a18cd47c2a8148b452",
       "evidence:ollama-v0-40-0-release"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "fc05daec18b0a78c049392ed2e771dde82bdf654",
+      "architecture": "qwen3_5_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 16,
+      "kvHeads": 4,
+      "headDim": 256,
+      "recurrentStateBytes": 158859264,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-5-27b-cache-config",
+        "evidence:review1128-qwen35-state-shapes"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-5-0-8b",
@@ -4599,7 +5072,21 @@
       "evidence:v03-2f179b658d60e4483f",
       "evidence:v03-444ae591d1df96c579",
       "evidence:ollama-v0-40-0-release"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "architecture": "qwen3_5_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 6,
+      "kvHeads": 2,
+      "headDim": 256,
+      "recurrentStateBytes": 20643840,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-5-0-8b-cache-config",
+        "evidence:review1128-qwen35-state-shapes"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-5-122b-a10b",
@@ -4673,7 +5160,21 @@
       "evidence:v03-077b49671bb5ca41ae",
       "evidence:v03-57983cea3403d384e7",
       "evidence:ollama-v0-40-0-release"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "dc4d348443bc740c68e2d77492492c11606384d5",
+      "architecture": "qwen3_5_moe_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 12,
+      "kvHeads": 2,
+      "headDim": 256,
+      "recurrentStateBytes": 158072832,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-5-122b-a10b-cache-config",
+        "evidence:review1128-qwen35-state-shapes"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-5-397b-a17b",
@@ -4736,7 +5237,21 @@
       "evidence:v03-2ee03fb807e16d7989",
       "evidence:v03-1d91b02cc4cb97b07e",
       "evidence:ollama-v0-40-0-release"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "8472618112abcbd45acbcdc58436aff4233c23f7",
+      "architecture": "qwen3_5_moe_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 15,
+      "kvHeads": 2,
+      "headDim": 256,
+      "recurrentStateBytes": 197591040,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-5-397b-a17b-cache-config",
+        "evidence:review1128-qwen35-state-shapes"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:meta-llama-llama-3-3-70b-instruct",
@@ -4832,7 +5347,20 @@
       "evidence:v03-c703b8abd17c62f0d4",
       "evidence:v03-606b11c691a36f7f48",
       "evidence:v03-6fe507bb1b7985be07"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+      "architecture": "phi3",
+      "contextLimitTokens": 16384,
+      "attentionLayers": 40,
+      "kvHeads": 10,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-microsoft-phi-4-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:huggingfacetb-smolvlm2-2-2b-instruct",
@@ -5121,7 +5649,20 @@
       "evidence:v03-409211188b03baa742",
       "evidence:v03-6cacb45b6a53ee5b07",
       "evidence:v03-843697a18e617d59c0"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+      "architecture": "qwen2",
+      "contextLimitTokens": 32768,
+      "attentionLayers": 28,
+      "kvHeads": 4,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen2-5-coder-7b-instruct-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen2-5-coder-14b-instruct",
@@ -5169,7 +5710,20 @@
       "evidence:v03-f48bf2d137d0fb4870",
       "evidence:v03-372fbdddb400aa9652",
       "evidence:v03-24b3b6f0d5d25dc5c4"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "aedcc2d42b622764e023cf882b6652e646b95671",
+      "architecture": "qwen2",
+      "contextLimitTokens": 32768,
+      "attentionLayers": 48,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen2-5-coder-14b-instruct-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen2-5-coder-32b-instruct",
@@ -5217,7 +5771,20 @@
       "evidence:v03-12a8034a3f8b975a18",
       "evidence:v03-8dc6a67f1d3ac055f4",
       "evidence:v03-6569e767d0be12a19a"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "381fc969f78efac66bc87ff7ddeadb7e73c218a7",
+      "architecture": "qwen2",
+      "contextLimitTokens": 32768,
+      "attentionLayers": 64,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen2-5-coder-32b-instruct-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:google-embeddinggemma-300m",
@@ -5508,7 +6075,20 @@
     ],
     "evidenceIds": [
       "evidence:audit-20260916-qwen-qwen2-5-coder-1-5b"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "df3ce67c0e24480f20468b6ef2894622d69eb73b",
+      "architecture": "qwen2",
+      "contextLimitTokens": 32768,
+      "attentionLayers": 28,
+      "kvHeads": 2,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen2-5-coder-1-5b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:bigcode-starcoder2-3b",
@@ -5536,7 +6116,19 @@
     ],
     "evidenceIds": [
       "evidence:audit-20260916-bigcode-starcoder2-3b"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "733247c55e3f73af49ce8e9c7949bf14af205928",
+      "architecture": "starcoder2",
+      "contextLimitTokens": 16384,
+      "attentionLayers": 30,
+      "kvHeads": 2,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-bigcode-starcoder2-3b-cache-config"
+      ]
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-coder-next",
@@ -5677,7 +6269,20 @@
     ],
     "evidenceIds": [
       "evidence:audit-20260916-qwen-qwen3-4b-instruct-2507"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "architecture": "qwen3",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 36,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-4b-instruct-2507-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:partai-tooka-sbert-v2-small",
@@ -5788,7 +6393,20 @@
       "evidence:reference-bsc-lt-salamandra-2b-instruct-config-json-47e785ca3a",
       "evidence:reference-bsc-lt-salamandra-2b-instruct-readme-md-2365657aeb",
       "evidence:reference-bsc-lt-salamandra-2b-instruct-readme-md-456890d7cc"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "66b2be1e98fca5764696c1538f240a78f4b15433",
+      "architecture": "llama",
+      "contextLimitTokens": 8192,
+      "attentionLayers": 24,
+      "kvHeads": 16,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-bsc-lt-salamandra-2b-instruct-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:bsc-lt-salamandra-7b-instruct",
@@ -5814,7 +6432,20 @@
       "evidence:reference-bsc-lt-salamandra-7b-instruct-config-json-47e785ca3a",
       "evidence:reference-bsc-lt-salamandra-7b-instruct-readme-md-2365657aeb",
       "evidence:reference-bsc-lt-salamandra-7b-instruct-readme-md-456890d7cc"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "a3ed5452fafb3698a0423b1a18bfb5888f4e611b",
+      "architecture": "llama",
+      "contextLimitTokens": 8192,
+      "attentionLayers": 32,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-bsc-lt-salamandra-7b-instruct-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:openbmb-minicpm5-2b",
@@ -5840,7 +6471,20 @@
       "evidence:reference-openbmb-minicpm5-2b-config-json-47e785ca3a",
       "evidence:reference-openbmb-minicpm5-2b-readme-md-2365657aeb",
       "evidence:reference-openbmb-minicpm5-2b-readme-md-456890d7cc"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "12a3808a956f869c767195e9266b59c4d21d92e2",
+      "architecture": "llama",
+      "contextLimitTokens": 131072,
+      "attentionLayers": 42,
+      "kvHeads": 2,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-openbmb-minicpm5-2b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:liquidai-lfm2-5-1-2b-instruct",
@@ -5893,7 +6537,20 @@
       "evidence:reference-ibm-granite-granite-4-2-3b-config-json-47e785ca3a",
       "evidence:reference-ibm-granite-granite-4-2-3b-readme-md-2365657aeb",
       "evidence:reference-ibm-granite-granite-4-2-3b-readme-md-456890d7cc"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "e459acceac81e5fe67c07d9cfc72329a332e7eb1",
+      "architecture": "granite",
+      "contextLimitTokens": 131072,
+      "attentionLayers": 40,
+      "kvHeads": 8,
+      "headDim": 64,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-ibm-granite-granite-4-2-3b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:zai-org-glm-5",
@@ -6308,7 +6965,21 @@
     "evidenceIds": [
       "evidence:wizard0920-qwen-qwen3-6-27b",
       "evidence:ollama-v0-40-0-release"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "6a9e13bd6fc8f0983b9b99948120bc37f49c13e9",
+      "architecture": "qwen3_5_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 16,
+      "kvHeads": 4,
+      "headDim": 256,
+      "recurrentStateBytes": 158859264,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-6-27b-cache-config",
+        "evidence:review1128-qwen35-state-shapes"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:qwen-qwen3-6-35b-a3b",
@@ -6363,7 +7034,21 @@
     "evidenceIds": [
       "evidence:wizard0920-qwen-qwen3-6-35b-a3b",
       "evidence:ollama-v0-40-0-release"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "995ad96eacd98c81ed38be0c5b274b04031597b0",
+      "architecture": "qwen3_5_moe_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 10,
+      "kvHeads": 2,
+      "headDim": 256,
+      "recurrentStateBytes": 66846720,
+      "evidenceIds": [
+        "evidence:review1128-qwen-qwen3-6-35b-a3b-cache-config",
+        "evidence:review1128-qwen35-state-shapes"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:tencent-hy-mt1-5-1-8b",
@@ -6401,7 +7086,20 @@
     ],
     "evidenceIds": [
       "evidence:tasks0920-tencent-hy-mt1-5-1-8b"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "dbad03788f49709801014c95d481a514c272ca52",
+      "architecture": "hunyuan_v1_dense",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 32,
+      "kvHeads": 4,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-tencent-hy-mt1-5-1-8b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:tencent-hy-mt1-5-7b",
@@ -6439,7 +7137,20 @@
     ],
     "evidenceIds": [
       "evidence:tasks0920-tencent-hy-mt1-5-7b"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "397085d46158ad0b437ffd74228499e8c2a35c76",
+      "architecture": "hunyuan_v1_dense",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 32,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-tencent-hy-mt1-5-7b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:tencent-hy-mt2-1-8b",
@@ -6485,7 +7196,20 @@
     ],
     "evidenceIds": [
       "evidence:translation0920-tencent-hy-mt2-1-8b"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "9a341cd1b679d3efd23b46e847b01745a71ed792",
+      "architecture": "hunyuan_v1_dense",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 32,
+      "kvHeads": 4,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-tencent-hy-mt2-1-8b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:tencent-hy-mt2-7b",
@@ -6531,7 +7255,20 @@
     ],
     "evidenceIds": [
       "evidence:translation0920-tencent-hy-mt2-7b"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "9b0eb4e8f001def3e5ff6469a0ac96fdb39ec223",
+      "architecture": "hunyuan_v1_dense",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 32,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-tencent-hy-mt2-7b-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:tencent-hy-mt2-30b-a3b",
@@ -8100,7 +8837,21 @@
       "evidence:tables1024-minicpm-v-4-7-1b-files",
       "evidence:tables1024-minicpm-v-4-7-1b-config",
       "evidence:tables1024-minicpm-news"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "379f120c2ff3588e6e06559ec6b9ec15cc05114e",
+      "architecture": "qwen3_5_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 6,
+      "kvHeads": 2,
+      "headDim": 256,
+      "recurrentStateBytes": 20643840,
+      "evidenceIds": [
+        "evidence:review1128-minicpm-v-4-7-1b-cache-config",
+        "evidence:review1128-qwen35-state-shapes"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:minicpm-v-4-7-35b-a3b",
@@ -8149,7 +8900,21 @@
       "evidence:tables1024-minicpm-v-4-7-35b-a3b-files",
       "evidence:tables1024-minicpm-v-4-7-35b-a3b-config",
       "evidence:tables1024-minicpm-news"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "896c2d454672476a7b45dcc5e3f0c700a0218577",
+      "architecture": "qwen3_5_moe_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 10,
+      "kvHeads": 2,
+      "headDim": 256,
+      "recurrentStateBytes": 66846720,
+      "evidenceIds": [
+        "evidence:review1128-minicpm-v-4-7-35b-a3b-cache-config",
+        "evidence:review1128-qwen35-state-shapes"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:vllm-sr-d3-nano",
@@ -8534,15 +9299,18 @@
     "runGuides": [
       {
         "engine": "vLLM",
-        "label": "vLLM · mistral-large-4",
-        "href": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+        "label": "vLLM 0.34.0 — پشتیبانی مستند در نسخهٔ پایدار",
+        "href": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
         "conditions": [
-          "وزن FP8 برای مسیر اصلی و NVFP4 برای Blackwell منتشر شده است؛ تصویر Docker مخصوص Mistral Large 4 را انتخاب کنید."
+          "وزن FP8 برای مسیر اصلی و NVFP4 برای Blackwell منتشر شده است؛ پشتیبانی پایدار این مسیر، تأیید اجرای همهٔ کوانتیزه‌ها نیست."
         ],
-        "instructions": "docker pull vllm/vllm-openai:mistral-large-4",
+        "instructions": "docker pull vllm/vllm-openai:v0.34.0",
         "evidenceIds": [
-          "evidence:tables1103-mistral-card"
-        ]
+          "evidence:tables1103-mistral-card",
+          "evidence:atlas1118-vllm-v0-34-0"
+        ],
+        "softwareReleaseId": "software-release:vllm-v0-34-0",
+        "compatibilityScope": "model"
       },
       {
         "engine": "SGLang",
@@ -8572,7 +9340,8 @@
     "evidenceIds": [
       "evidence:tables1103-mistral-card",
       "evidence:tables1103-mistral-config",
-      "evidence:tables1103-mistral-files"
+      "evidence:tables1103-mistral-files",
+      "evidence:atlas1118-vllm-v0-34-0"
     ]
   },
   {
@@ -8619,7 +9388,20 @@
       "evidence:tables1103-mage-files",
       "evidence:tables1108-b12192",
       "evidence:tables1108-mage-31819"
-    ]
+    ],
+    "gpuMemory": {
+      "revision": "6fbe7f91da477c1c73790dbb1f08d001b8626be1",
+      "architecture": "qwen3",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 36,
+      "kvHeads": 8,
+      "headDim": 128,
+      "recurrentStateBytes": 0,
+      "evidenceIds": [
+        "evidence:review1128-mage-vl-cowork-cache-config"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
   },
   {
     "id": "model-profile:bytedance-seed-cola2",
@@ -8749,5 +9531,311 @@
       "evidence:tables1108-parse-dflash2-config",
       "evidence:tables1108-parse-license"
     ]
+  },
+  {
+    "id": "model-profile:meituan-longcat-2-5",
+    "modelVersionId": "model:meituan-longcat-2-5",
+    "introduction": "مدل چندوجهی MoE با ۱٫۶ تریلیون پارامتر کل و حدود ۴۸ میلیارد پارامتر فعال؛ برای کدنویسی و کارهای عامل‌محور طولانی عرضه شده است.",
+    "roleSummary": "کدنویسی و عامل‌های چندوجهی",
+    "distinguishingFeatures": [
+      "مسیر مستند W4A4 روی Atlas A2 با شاخهٔ longcat-2.5-npu از SGLang-FluentLLM است."
+    ],
+    "officialUrl": "https://huggingface.co/meituan-longcat/LongCat-2.5",
+    "runGuides": [
+      {
+        "engine": "SGLang-FluentLLM",
+        "label": "Atlas A2 · longcat-2.5-npu",
+        "href": "https://github.com/meituan-longcat/SGLang-FluentLLM/blob/longcat-2.5-npu/npu_test/ReadMe.md",
+        "conditions": [
+          "نمونهٔ ناشر از خوشهٔ ۱۹۴‌کارت Atlas A2 و جداسازی Encoder، Prefill و Decode استفاده می‌کند؛ این مسیر به GPUهای عمومی یا SGLang اصلی تعمیم داده نمی‌شود."
+        ],
+        "evidenceIds": [
+          "evidence:atlas1118-longcat-npu"
+        ]
+      }
+    ],
+    "evidenceIds": [
+      "evidence:atlas1118-meituan-longcat-2-5-card",
+      "evidence:atlas1118-longcat-npu"
+    ]
+  },
+  {
+    "id": "model-profile:nvidia-nemotron-3-5-transcribe-30b-a4b",
+    "modelVersionId": "model:nvidia-nemotron-3-5-transcribe-30b-a4b",
+    "introduction": "مدل تخصصی رونویسی ضبط و تفکیک گوینده با ۳۴ میلیارد پارامتر کل و حدود ۴٫۳ میلیارد فعال، با احتساب رمزگذار صوت؛ ورودی صوت و متن را به متن تبدیل می‌کند.",
+    "roleSummary": "رونویسی ضبط و تفکیک گوینده",
+    "distinguishingFeatures": [
+      "ضبط تا یک ساعت و زمینهٔ ۶۵٬۵۳۶ توکنی؛ اندازهٔ 30B در نام، کل وزن‌های مدل را نشان نمی‌دهد."
+    ],
+    "officialUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+    "runGuides": [
+      {
+        "engine": "vLLM",
+        "label": "vLLM 0.34.0",
+        "href": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+        "conditions": [
+          "انتشار پایدار 0.34.0 مسیر audio chat و /v1/audio/transcriptions را ثبت می‌کند. مدل برای پردازش ضبط معرفی شده است؛ اجرای جریانی و کیفیت فارسی در این ردیف ثبت نشده‌اند."
+        ],
+        "softwareReleaseId": "software-release:vllm-v0-34-0",
+        "compatibilityScope": "model",
+        "evidenceIds": [
+          "evidence:atlas1118-vllm-v0-34-0",
+          "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+        ]
+      }
+    ],
+    "evidenceIds": [
+      "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+    ],
+    "languageSummary": "۴۰ زبان در کارت مدل آمده‌اند؛ فارسی در این فهرست نیست."
+  },
+  {
+    "id": "model-profile:qvac-botpsy-0-8b",
+    "modelVersionId": "model:qvac-botpsy-0-8b",
+    "introduction": "مدل متنی کوچک برای فراخوانی ابزار، بر پایهٔ Qwen3.5-0.8B؛ خروجی ابزار را با قالب Qwen3.5 XML تولید می‌کند.",
+    "roleSummary": "فراخوانی ابزار در کارهای سبک",
+    "distinguishingFeatures": [
+      "قالب پیش‌فرض غیرتفکری است، اما مدل در حالت enable_thinking=True آموزش و ارزیابی شده است."
+    ],
+    "officialUrl": "https://huggingface.co/qvac/BotPsy-0.8B",
+    "runGuides": [
+      {
+        "engine": "llama.cpp",
+        "label": "llama.cpp · official GGUF",
+        "href": "https://huggingface.co/qvac/BotPsy-0.8B-GGUFs",
+        "conditions": [
+          "enable_thinking=True را در chat template فعال کنید و parser ابزار Qwen3.5 XML را نگه دارید؛ مدل برای کارهای کم‌ تا میان‌پیچیدگی عرضه شده است."
+        ],
+        "instructions": "llama-server -m botpsy-0.8b-q8_0.gguf --jinja -c 32768 --temp 0.3 --top-p 0.95 --top-k 20 --presence-penalty 1.5 --chat-template-kwargs '{\"enable_thinking\": true}'",
+        "evidenceIds": [
+          "evidence:atlas1118-botpsy-gguf"
+        ]
+      },
+      {
+        "engine": "vLLM",
+        "label": "vLLM · Qwen3.5 XML tools",
+        "href": "https://huggingface.co/qvac/BotPsy-0.8B",
+        "conditions": [
+          "enable_thinking=True را در chat template فعال کنید و parser ابزار Qwen3.5 XML را نگه دارید؛ مدل برای کارهای کم‌ تا میان‌پیچیدگی عرضه شده است."
+        ],
+        "instructions": "vllm serve qvac/BotPsy-0.8B --language-model-only --enable-auto-tool-choice --tool-call-parser qwen3_xml --reasoning-parser qwen3",
+        "evidenceIds": [
+          "evidence:atlas1118-qvac-botpsy-0-8b-card"
+        ]
+      }
+    ],
+    "evidenceIds": [
+      "evidence:atlas1118-qvac-botpsy-0-8b-card"
+    ],
+    "languageSummary": "زبان اصلی آموزش و آزمون انگلیسی است؛ فارسی در ارزیابی گزارش‌شده نیست.",
+    "gpuMemory": {
+      "revision": "24561e9681643eaf807fc28b0875210cb17f89c1",
+      "architecture": "qwen3_5_text",
+      "contextLimitTokens": 262144,
+      "attentionLayers": 6,
+      "kvHeads": 2,
+      "headDim": 256,
+      "recurrentStateBytes": 20643840,
+      "evidenceIds": [
+        "evidence:review1128-qvac-botpsy-0-8b-cache-config",
+        "evidence:review1128-qwen35-state-shapes"
+      ],
+      "nativeComputePrecision": "BF16"
+    }
+  },
+  {
+    "id": "model-profile:thinkingmachines-inkling-2-mini",
+    "modelVersionId": "model:thinkingmachines-inkling-2-mini",
+    "introduction": "مدل چندوجهی MoE با ۲۶٫۴ میلیارد پارامتر ذخیره‌شده؛ لایه‌های میانی سه بار با وزن مشترک اجرا می‌شوند.",
+    "roleSummary": "کدنویسی، ابزار و بینایی",
+    "distinguishingFeatures": [
+      "۳٫۴ میلیارد پارامتر فعال؛ با تکرار لایه‌ها، محاسبهٔ مؤثر فعال ۵٫۴ میلیارد است. وزن اصلی مخلوط NVFP4 و MXFP8 است، نه BF16."
+    ],
+    "officialUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "runGuides": [
+      {
+        "engine": "vLLM",
+        "label": "vLLM",
+        "href": "https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini",
+        "conditions": [
+          "ناشر DGX Spark و Apple Silicon با حداقل ۳۲GB را پشتیبانی می‌کند و برای GPUهای دیگر ۳۲GB VRAM یا بیشتر پیشنهاد می‌دهد؛ این مقدار حداقل اندازه‌گیری‌شده برای همهٔ زمینه‌ها نیست. از recipe مدل استفاده کنید؛ پشتیبانی نسخهٔ پایدار به‌صورت خودکار فرض نشده است."
+        ],
+        "evidenceIds": [
+          "evidence:review1124-thinkingmachines-inkling-2-mini"
+        ]
+      }
+    ],
+    "evidenceIds": [
+      "evidence:review1124-thinkingmachines-inkling-2-mini"
+    ],
+    "gpuConfigurations": [
+      {
+        "gpuId": "nvidia-h100-sxm",
+        "count": 1,
+        "precision": "NVFP4 + MXFP8",
+        "contextTokens": 262144,
+        "activeSequences": 1,
+        "engine": "vLLM nightly",
+        "hostOffload": false,
+        "href": "https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini",
+        "evidenceIds": [
+          "evidence:review1128-thinkingmachines-inkling-2-mini-gpu-recipe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "model-profile:tencent-hy4-flash",
+    "modelVersionId": "model:tencent-hy4-flash",
+    "introduction": "مدل چندوجهی با ۲۲۰ میلیارد پارامتر کل، شامل حدود ۶۴ میلیارد پارامتر Engram، و حدود ۱۲ میلیارد فعال در هر توکن.",
+    "roleSummary": "استدلال و عامل‌های چندوجهی",
+    "distinguishingFeatures": [
+      "نسخهٔ اصلی BF16 و نسخهٔ FP8 جدا هستند؛ نمونه‌های ناشر برای FP8 از تقسیم مدل روی هشت GPU استفاده می‌کنند."
+    ],
+    "officialUrl": "https://huggingface.co/tencent/Hy4-flash",
+    "runGuides": [
+      {
+        "engine": "vLLM",
+        "label": "vLLM",
+        "href": "https://recipes.vllm.ai/tencent/Hy4-flash",
+        "conditions": [
+          "تصویر اختصاصی vllm/vllm-openai:hy4-flash، وزن tencent/Hy4-flash-FP8 و tensor-parallel-size 8 در نمونهٔ ناشر آمده‌اند. این نمونه حداقل یا GPU پیشنهادی را تعیین نمی‌کند؛ ۱۲ میلیارد فعال جای ۲۲۰ میلیارد وزن کل را نمی‌گیرد."
+        ],
+        "evidenceIds": [
+          "evidence:review1124-tencent-hy4-flash"
+        ]
+      }
+    ],
+    "evidenceIds": [
+      "evidence:review1124-tencent-hy4-flash"
+    ],
+    "gpuConfigurations": [
+      {
+        "gpuId": "nvidia-h200-sxm",
+        "count": 8,
+        "precision": "BF16",
+        "contextTokens": 8192,
+        "activeSequences": 4,
+        "engine": "vLLM / hy4-flash image",
+        "hostOffload": true,
+        "href": "https://recipes.vllm.ai/tencent/Hy4-flash",
+        "evidenceIds": [
+          "evidence:review1128-tencent-hy4-flash-gpu-recipe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "model-profile:tencent-omnievie-4b",
+    "modelVersionId": "model:tencent-omnievie-4b",
+    "introduction": "مدل بازیابی چندوجهی و چندبرداری Tencent با ۴٫۵۴ میلیارد پارامتر؛ متن، تصویر و ویدئو را به بردارهای قابل بازیابی تبدیل می‌کند.",
+    "roleSummary": "بازیابی چندبرداری متن و سند تصویری",
+    "distinguishingFeatures": [
+      "خروجی کامل ۲۰۴۸بُعدی و حالت فشردهٔ چندبرداری جدا هستند؛ اندازهٔ ایندکس سند، حافظهٔ GPU مدل نیست."
+    ],
+    "officialUrl": "https://huggingface.co/tencent/OmniEVIE-4B",
+    "runGuides": [
+      {
+        "label": "Sentence Transformers",
+        "engine": "Sentence Transformers",
+        "href": "https://huggingface.co/tencent/OmniEVIE-4B",
+        "conditions": [
+          "حداقل sentence-transformers 6.3.0 و transformers 5.13.1؛ برای تصویر و ویدئو extras مربوط را نصب کنید. خروجی چندبرداری و حالت فشرده را یکسان نگیرید؛ حافظهٔ activation و رسانه اندازه‌گیری نشده است."
+        ],
+        "evidenceIds": [
+          "evidence:review1128-tencent-omnievie-4b-card"
+        ],
+        "codeLanguage": "python",
+        "code": "from sentence_transformers import MultiVectorEncoder\nmodel = MultiVectorEncoder(\"tencent/OmniEVIE-4B\", device=\"cuda\")\nqueries = model.encode_query([\"Search query\"], batch_size=1)\ndocuments = model.encode_document([\"Document text\"], batch_size=1)\nprint(model.similarity(queries, documents))"
+      }
+    ],
+    "evidenceIds": [
+      "evidence:review1128-tencent-omnievie-4b-card",
+      "evidence:review1128-tencent-omnievie-4b-inventory"
+    ]
+  },
+  {
+    "id": "model-profile:tencent-wepocketmodel-1-0-2b",
+    "modelVersionId": "model:tencent-wepocketmodel-1-0-2b",
+    "introduction": "مدل چندوجهی 2B Tencent برای تولید متن، embedding و تصمیم ساختاریافته روی دستگاه؛ بستهٔ MLX مستقل با وزن اصلی یکی نیست.",
+    "roleSummary": "تولید، embedding و تصمیم روی دستگاه",
+    "distinguishingFeatures": [
+      "سه خانوادهٔ قابلیت در یک مدل؛ بستهٔ MLX شامل runtime اختصاصی Apple Silicon است."
+    ],
+    "officialUrl": "https://huggingface.co/tencent/WePocketModel1.0-2B",
+    "runGuides": [
+      {
+        "label": "MLX / Apple Silicon",
+        "engine": "MLX",
+        "hardwareTarget": "apple-silicon",
+        "href": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX/blob/e414eab36749b8a8592e6a5122d0f26a4585af9f/README.md",
+        "conditions": [
+          "runtime همراه همین بسته را روی Apple Silicon اجرا کنید؛ این تبدیل MLX تأیید CUDA، Transformers عمومی یا حداقل RAM نیست. حالت generation، embedding و decision را مطابق راهنما انتخاب کنید."
+        ],
+        "evidenceIds": [
+          "evidence:review1128-tencent-wepocketmodel-1-0-2b-mlx"
+        ]
+      },
+      {
+        "label": "WePM / Transformers / CUDA",
+        "engine": "Transformers",
+        "href": "https://huggingface.co/tencent/WePocketModel1.0-2B",
+        "conditions": [
+          "کد inference اختصاصی Tencent/WePocketModel و نصب PyTorch 2.10.0 برای CUDA 12.8 را مطابق کارت مدل به کار ببرید؛ صرف بارگذاری با Transformers عمومی کافی نیست. برای 4B ناشر دست‌کم 16GB حافظهٔ GPU پیشنهاد می‌دهد؛ حافظهٔ واقعی به ورودی و طول تولید وابسته است."
+        ],
+        "evidenceIds": [
+          "evidence:review1128-tencent-wepocketmodel-1-0-2b-card"
+        ]
+      }
+    ],
+    "evidenceIds": [
+      "evidence:review1128-tencent-wepocketmodel-1-0-2b-card",
+      "evidence:review1128-tencent-wepocketmodel-1-0-2b-inventory"
+    ]
+  },
+  {
+    "id": "model-profile:tencent-wepocketmodel-1-0-4b",
+    "modelVersionId": "model:tencent-wepocketmodel-1-0-4b",
+    "introduction": "مدل چندوجهی 4B Tencent برای تولید متن، embedding و تصمیم ساختاریافته روی دستگاه؛ بستهٔ MLX مستقل با وزن اصلی یکی نیست.",
+    "roleSummary": "تولید، embedding و تصمیم روی دستگاه",
+    "distinguishingFeatures": [
+      "سه خانوادهٔ قابلیت در یک مدل؛ بستهٔ MLX شامل runtime اختصاصی Apple Silicon است."
+    ],
+    "officialUrl": "https://huggingface.co/tencent/WePocketModel1.0-4B",
+    "runGuides": [
+      {
+        "label": "MLX / Apple Silicon",
+        "engine": "MLX",
+        "hardwareTarget": "apple-silicon",
+        "href": "https://huggingface.co/tencent/WePocketModel1.0-4B-MLX/blob/64e072bdad142d2890a6ef5d180db3defddb8461/README.md",
+        "conditions": [
+          "runtime همراه همین بسته را روی Apple Silicon اجرا کنید؛ این تبدیل MLX تأیید CUDA، Transformers عمومی یا حداقل RAM نیست. حالت generation، embedding و decision را مطابق راهنما انتخاب کنید."
+        ],
+        "evidenceIds": [
+          "evidence:review1128-tencent-wepocketmodel-1-0-4b-mlx"
+        ]
+      },
+      {
+        "label": "WePM / Transformers / CUDA",
+        "engine": "Transformers",
+        "href": "https://huggingface.co/tencent/WePocketModel1.0-4B",
+        "conditions": [
+          "کد inference اختصاصی Tencent/WePocketModel و نصب PyTorch 2.10.0 برای CUDA 12.8 را مطابق کارت مدل به کار ببرید؛ صرف بارگذاری با Transformers عمومی کافی نیست. برای 4B ناشر دست‌کم 16GB حافظهٔ GPU پیشنهاد می‌دهد؛ حافظهٔ واقعی به ورودی و طول تولید وابسته است."
+        ],
+        "evidenceIds": [
+          "evidence:review1128-tencent-wepocketmodel-1-0-4b-card"
+        ]
+      }
+    ],
+    "evidenceIds": [
+      "evidence:review1128-tencent-wepocketmodel-1-0-4b-card",
+      "evidence:review1128-tencent-wepocketmodel-1-0-4b-inventory"
+    ],
+    "gpuMemoryRecommendation": {
+      "perDeviceGB": 16,
+      "evidenceIds": [
+        "evidence:review1128-tencent-wepocketmodel-1-0-4b-card"
+      ]
+    }
   }
 ]

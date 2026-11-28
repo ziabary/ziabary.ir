@@ -4636,7 +4636,8 @@
     "runGuides/4/label": "record.0414",
     "runGuides/0/engineLabel": "record.0426",
     "runGuides/5/conditions/0": "ollama040.route.general",
-    "runGuides/5/conditions/1": "ollama040.route.qwen"
+    "runGuides/5/conditions/1": "ollama040.route.qwen",
+    "runGuides/0/conditions/1": "runtime1119.dafcae03e7d2c7"
   },
   "repository.modelProfiles/model-profile:allenai-olmo-3-7b-instruct": {
     "introduction": "record.0550",
@@ -8769,10 +8770,10 @@
     "targetScenario/value": "reference.8a492b7e7792d4be"
   },
   "repository.artifactListings/artifact-listing:reference-bsc-lt-salamandra-2b-instruct": {
-    "sizeDescription": "reference.b56a1125dace1931"
+    "sizeDescription": "review1128.d7ffc036412e1c"
   },
   "repository.artifactListings/artifact-listing:reference-bsc-lt-salamandra-7b-instruct": {
-    "sizeDescription": "reference.38d9394d7ab80e14"
+    "sizeDescription": "review1128.14948b0af94a5d"
   },
   "repository.artifactListings/artifact-listing:reference-openbmb-minicpm5-2b": {
     "sizeDescription": "reference.14c71365ba1c72b7"
@@ -9246,10 +9247,10 @@
     "roleSummary": "sep26.model-profile:liquidai-lfm2-5-vl-3b-dspark.roleSummary"
   },
   "repository.artifactListings/artifact-listing:liquidai-lfm2-5-vl-3b": {
-    "sizeDescription": "sep26.artifact-listing:liquidai-lfm2-5-vl-3b.sizeDescription"
+    "sizeDescription": "review1128.d5c3bf664d57e7"
   },
   "repository.artifactListings/artifact-listing:liquidai-lfm2-5-vl-3b-dspark": {
-    "sizeDescription": "sep26.artifact-listing:liquidai-lfm2-5-vl-3b-dspark.sizeDescription"
+    "sizeDescription": "review1128.f917a04c0afb2b"
   },
   "repository.artifactListings/artifact-listing:liquidai-lfm2-5-vl-3b-dspark-gguf": {
     "sizeDescription": "sep26.artifact-listing:liquidai-lfm2-5-vl-3b-dspark-gguf.sizeDescription"
@@ -9455,13 +9456,13 @@
     "runGuides/0/conditions/0": "auditmodel.run.zai-org-glm-5-3-flash"
   },
   "repository.artifactListings/artifact-listing:coherelabs-north-small-translate-1-0": {
-    "sizeDescription": "auditmodel.artifact.north"
+    "sizeDescription": "review1128.efc864f9a1e1f6"
   },
   "repository.artifactListings/artifact-listing:bespokelabs-bespoke-nimble-9b": {
-    "sizeDescription": "auditmodel.artifact.nimble"
+    "sizeDescription": "review1128.b73820c9bfb76f"
   },
   "repository.artifactListings/artifact-listing:zai-org-glm-5-3-flash": {
-    "sizeDescription": "auditmodel.artifact.glm"
+    "sizeDescription": "review1128.b3c9f1e0be84df"
   },
   "repository.softwareReleases/software-release:llama-cpp-v0-6-0": {
     "targetScenario/value": "oct06.software-release:llama-cpp-v0-6-0.targetScenario.value",
@@ -11182,9 +11183,10 @@
     "roleSummary": "record.tables1103.004",
     "distinguishingFeatures/0": "record.tables1103.005",
     "languageSummary": "record.tables1103.006",
-    "runGuides/0/conditions/0": "record.tables1103.007",
+    "runGuides/0/conditions/0": "atlas1118.b16f7b811936e3",
     "runGuides/1/conditions/0": "record.tables1103.007",
-    "runGuides/2/conditions/0": "record.tables1103.008"
+    "runGuides/2/conditions/0": "record.tables1103.008",
+    "runGuides/0/label": "atlas1118.2df01b704b0968"
   },
   "repository.modelProfiles/model-profile:mage-vl-cowork": {
     "introduction": "record.tables1103.009",
@@ -11350,5 +11352,296 @@
     "description": "tables1108.8acdb2474eafa1",
     "distinguishingFeature": "tables1108.b07b049035230a",
     "conditions/0": "tables1108.b07b049035230a"
+  },
+  "repository.softwareReleases/software-release:vllm-v0-34-0": {
+    "targetScenario/value": "atlas1118.9ab89f2ec725c4",
+    "backendSummary/value": "atlas1118.931c7aca8ece4c",
+    "selectionCaveat": "atlas1118.9b866b4bc9f9cd",
+    "offlineOperation/note": "atlas1118.e9fba30c853a42"
+  },
+  "repository.softwareReleases/software-release:ollama-v0-40-16": {
+    "targetScenario/value": "atlas1118.917b6ff7de1a66",
+    "backendSummary/value": "atlas1118.213a4de0beef2e",
+    "selectionCaveat": "atlas1118.13f090de6f9994",
+    "offlineOperation/note": "atlas1118.2db003d2850b3c"
+  },
+  "repository.softwareReleases/software-release:llama-cpp-v0-8-0": {
+    "targetScenario/value": "atlas1118.44929d132a0c8f",
+    "backendSummary/value": "atlas1118.b64743c059e607",
+    "selectionCaveat": "atlas1118.7800bfbdea31cf",
+    "offlineOperation/note": "atlas1118.22c54e4130b4a4"
+  },
+  "repository.softwareReleases/software-release:llama-cpp-v1-0-0": {
+    "targetScenario/value": "atlas1118.12371ab069d447",
+    "backendSummary/value": "atlas1118.f1914a44cf7100",
+    "selectionCaveat": "atlas1118.3b538af94ff3ba",
+    "offlineOperation/note": "atlas1118.671708704ccea4"
+  },
+  "repository.softwareReleases/software-release:llama-cpp-b12307": {
+    "targetScenario/value": "atlas1118.a36af825500a9a",
+    "backendSummary/value": "atlas1118.2092ffd72d28f6",
+    "selectionCaveat": "atlas1118.ddf9031d77b3f2",
+    "offlineOperation/note": "atlas1118.f4f82e6cfff4e4"
+  },
+  "repository.softwareReleases/software-release:llama-cpp-b12259": {
+    "targetScenario/value": "atlas1118.f694ff16fab408",
+    "backendSummary/value": "atlas1118.6330e2f5000697",
+    "selectionCaveat": "atlas1118.22fd79efa11ecb",
+    "offlineOperation/note": "atlas1118.f3b14ec68626f0"
+  },
+  "repository.modelProfiles/model-profile:meituan-longcat-2-5": {
+    "introduction": "atlas1118.42adef560101a0",
+    "roleSummary": "atlas1118.37dea92615e654",
+    "distinguishingFeatures/0": "atlas1118.a7bf69042e9856",
+    "runGuides/0/conditions/0": "atlas1118.7dd1cc2e73de08"
+  },
+  "repository.modelProfiles/model-profile:nvidia-nemotron-3-5-transcribe-30b-a4b": {
+    "introduction": "atlas1118.054cc32a713816",
+    "roleSummary": "atlas1118.c98f04d02b1a56",
+    "distinguishingFeatures/0": "atlas1118.45818b1cd7a38f",
+    "languageSummary": "atlas1118.bcedd13a8e9e11",
+    "runGuides/0/conditions/0": "atlas1118.8e1a09be2bc881"
+  },
+  "repository.modelProfiles/model-profile:qvac-botpsy-0-8b": {
+    "introduction": "atlas1118.d78a511bbe373c",
+    "roleSummary": "atlas1118.13dc4dc6a32cfd",
+    "distinguishingFeatures/0": "atlas1118.b14890a69fd85b",
+    "languageSummary": "atlas1118.52b4b58b6da62b",
+    "runGuides/0/conditions/0": "atlas1118.91eee691183f37",
+    "runGuides/1/conditions/0": "atlas1118.f5d6928e8430ee"
+  },
+  "repository.modelUseGuidance/model-use:meituan-longcat-2-5:coding-assistant": {
+    "summary": "atlas1118.e548d69c9cdbaa",
+    "description": "atlas1118.421b8f65d46ad6",
+    "distinguishingFeature": "atlas1118.00df51bcf89c4a"
+  },
+  "repository.modelUseGuidance/model-use:meituan-longcat-2-5:agents-tools": {
+    "summary": "atlas1118.d023d2da31404c",
+    "description": "atlas1118.c247da33e808ed",
+    "distinguishingFeature": "atlas1118.1eb4926dccecb9"
+  },
+  "repository.modelUseGuidance/model-use:meituan-longcat-2-5:document-vision": {
+    "summary": "atlas1118.f38b5db3edc39f",
+    "description": "atlas1118.5c29307c5df62b",
+    "distinguishingFeature": "atlas1118.2a0d2f19401067"
+  },
+  "repository.modelUseGuidance/model-use:meituan-longcat-2-5:reasoning-analysis": {
+    "summary": "atlas1118.806a280b0cc554",
+    "description": "atlas1118.39e8270fb33628",
+    "distinguishingFeature": "atlas1118.d75f07db45dc1b"
+  },
+  "repository.modelUseGuidance/model-use:nvidia-nemotron-3-5-transcribe-30b-a4b:text-work": {
+    "summary": "atlas1118.b4bfd34fcba616",
+    "description": "atlas1118.0dc86c9a9a6d85",
+    "distinguishingFeature": "atlas1118.f5622b40b52330"
+  },
+  "repository.modelUseGuidance/model-use:qvac-botpsy-0-8b:agents-tools": {
+    "summary": "atlas1118.b058aa24621497",
+    "description": "atlas1118.7784c323f0f324",
+    "distinguishingFeature": "atlas1118.38daeacb889871"
+  },
+  "repository.softwareReleases/software-release:llama-cpp-b12529": {
+    "targetScenario/value": "runtime1119.3a4bed15668fc9",
+    "backendSummary/value": "runtime1119.ff15015af65ed0",
+    "selectionCaveat": "runtime1119.ac76903f137063",
+    "offlineOperation/note": "runtime1119.444f24d0a299a8"
+  },
+  "repository.softwareReleases/software-release:llama-cpp-b12502": {
+    "targetScenario/value": "runtime1119.fe430396a9ff36",
+    "backendSummary/value": "runtime1119.eb77a2177f6bdb",
+    "selectionCaveat": "runtime1119.8eb90e29b33dc6",
+    "offlineOperation/note": "runtime1119.35205297576761"
+  },
+  "repository.softwareReleases/software-release:llama-cpp-b12531": {
+    "targetScenario/value": "runtime1119.9dc2331f0913f9",
+    "backendSummary/value": "runtime1119.be1c9b2c6a42e4",
+    "selectionCaveat": "runtime1119.21c185edccde2f",
+    "offlineOperation/note": "runtime1119.4ad41bfd4537aa"
+  },
+  "repository.modelProfiles/model-profile:thinkingmachines-inkling-2-mini": {
+    "introduction": "review1124.7c241851a142f8",
+    "roleSummary": "review1124.4eac6ae6150979",
+    "distinguishingFeatures/0": "review1124.951a7849069b02",
+    "runGuides/0/conditions/0": "review1124.519f92b264e02b"
+  },
+  "repository.modelProfiles/model-profile:tencent-hy4-flash": {
+    "introduction": "review1124.8ffb262ba2cafb",
+    "roleSummary": "review1124.06e667841dc0c6",
+    "distinguishingFeatures/0": "review1124.72df6d02f37020",
+    "runGuides/0/conditions/0": "review1124.25aea69d62ac46"
+  },
+  "repository.models/model:tencent-hy4-flash": {
+    "license/restrictions/0": "review1124.5819cd6ffb39e0"
+  },
+  "repository.softwareReleases/software-release:ollama-v0-40-18": {
+    "offlineOperation/note": "record.0121",
+    "targetScenario/value": "review1124.ccfea3ec4661f1",
+    "backendSummary/value": "review1124.fedef7cdc6b9a6",
+    "selectionCaveat": "review1124.7f6c25d4697e98"
+  },
+  "repository.softwareReleases/software-release:llama-cpp-b12675": {
+    "targetScenario/value": "review1124.cfb30b66dffe3b",
+    "backendSummary/value": "review1124.a92e83e5b95d80",
+    "selectionCaveat": "review1124.5c37177eaf8a6b"
+  },
+  "repository.applicationAssessments/application-assessment:review1124-thinkingmachines-inkling-2-mini-coding-assistant": {
+    "summary": "review1124.bf55cce826640a"
+  },
+  "repository.modelUseGuidance/model-use:thinkingmachines-inkling-2-mini:coding-assistant": {
+    "summary": "review1124.61bdaa3ea4d80e",
+    "description": "review1124.76da73de2c5c38",
+    "distinguishingFeature": "review1124.c286c7ec3cb14c"
+  },
+  "repository.applicationAssessments/application-assessment:review1124-thinkingmachines-inkling-2-mini-agents-tools": {
+    "summary": "review1124.29efb62c39461d"
+  },
+  "repository.modelUseGuidance/model-use:thinkingmachines-inkling-2-mini:agents-tools": {
+    "summary": "review1124.6a870f28118b47",
+    "description": "review1124.63ea2772e5e8f8",
+    "distinguishingFeature": "review1124.7626c1f7431f2f"
+  },
+  "repository.applicationAssessments/application-assessment:review1124-thinkingmachines-inkling-2-mini-document-vision": {
+    "summary": "review1124.e095eb7809e64a"
+  },
+  "repository.modelUseGuidance/model-use:thinkingmachines-inkling-2-mini:document-vision": {
+    "summary": "review1124.c5433cd8774977",
+    "description": "review1124.2ff98b54dbf8be",
+    "distinguishingFeature": "review1124.f3d4716727d721"
+  },
+  "repository.applicationAssessments/application-assessment:review1124-thinkingmachines-inkling-2-mini-reasoning-analysis": {
+    "summary": "review1124.7f662cf89da1ea"
+  },
+  "repository.modelUseGuidance/model-use:thinkingmachines-inkling-2-mini:reasoning-analysis": {
+    "summary": "review1124.c2550c1a63a349",
+    "description": "review1124.490cabe9584ac7",
+    "distinguishingFeature": "review1124.5bed50dc4e81eb"
+  },
+  "repository.applicationAssessments/application-assessment:review1124-tencent-hy4-flash-coding-assistant": {
+    "summary": "review1124.04389850878dad"
+  },
+  "repository.modelUseGuidance/model-use:tencent-hy4-flash:coding-assistant": {
+    "summary": "review1124.d21b6378d5ebe0",
+    "description": "review1124.5cc66d5e6ef2e8",
+    "distinguishingFeature": "review1124.87abe75941f59a"
+  },
+  "repository.applicationAssessments/application-assessment:review1124-tencent-hy4-flash-agents-tools": {
+    "summary": "review1124.d6e7929cfc8b7d"
+  },
+  "repository.modelUseGuidance/model-use:tencent-hy4-flash:agents-tools": {
+    "summary": "review1124.ec73d7e5c6b385",
+    "description": "review1124.a6a63869fa6f9f",
+    "distinguishingFeature": "review1124.4850a2bdd57ba6"
+  },
+  "repository.applicationAssessments/application-assessment:review1124-tencent-hy4-flash-document-vision": {
+    "summary": "review1124.94761a38d580af"
+  },
+  "repository.modelUseGuidance/model-use:tencent-hy4-flash:document-vision": {
+    "summary": "review1124.15f0be484f3698",
+    "description": "review1124.b4ac8dea1439b1",
+    "distinguishingFeature": "review1124.254baef96160bd"
+  },
+  "repository.applicationAssessments/application-assessment:review1124-tencent-hy4-flash-reasoning-analysis": {
+    "summary": "review1124.d034e1f2368fcc"
+  },
+  "repository.modelUseGuidance/model-use:tencent-hy4-flash:reasoning-analysis": {
+    "summary": "review1124.a3076414367a26",
+    "description": "review1124.36cbeecb8b520c",
+    "distinguishingFeature": "review1124.a466255cd5dbc5"
+  },
+  "repository.softwareReleases/software-release:ollama-v0-40-19": {
+    "offlineOperation/note": "record.0121",
+    "targetScenario/value": "review1128.080a4600cc360d",
+    "backendSummary/value": "review1128.62fad99c5b93ec",
+    "selectionCaveat": "review1128.2cc68507fe5fda"
+  },
+  "repository.softwareReleases/software-release:llama-cpp-b12823": {
+    "targetScenario/value": "review1128.2792e94d70664f",
+    "backendSummary/value": "review1128.7f5da5d02c5769",
+    "selectionCaveat": "review1128.6c569c63b397f4"
+  },
+  "repository.softwareReleases/software-release:llama-cpp-b12819": {
+    "targetScenario/value": "review1128.b6522ad92b759a",
+    "backendSummary/value": "review1128.186cb1432d6581",
+    "selectionCaveat": "review1128.22bf38d15e7d16"
+  },
+  "repository.softwareReleases/software-release:llama-cpp-b12818": {
+    "targetScenario/value": "review1128.4259a3313166e1",
+    "backendSummary/value": "review1128.fb5cf16b1f3563",
+    "selectionCaveat": "review1128.84e278bcb41650"
+  },
+  "repository.softwareReleases/software-release:llama-cpp-b12815": {
+    "targetScenario/value": "review1128.09cd335e5ac672",
+    "backendSummary/value": "review1128.5d3961b05c9b62",
+    "selectionCaveat": "review1128.a271039995df2e"
+  },
+  "repository.softwareReleases/software-release:llama-cpp-b12812": {
+    "targetScenario/value": "review1128.c73e70afe06520",
+    "backendSummary/value": "review1128.c983ac100846cd",
+    "selectionCaveat": "review1128.29eae165c78bce"
+  },
+  "repository.modelProfiles/model-profile:tencent-omnievie-4b": {
+    "introduction": "review1128.4f0d743070c714",
+    "roleSummary": "review1128.c1571577a75613",
+    "distinguishingFeatures/0": "review1128.607f3d6bac8a8d",
+    "runGuides/0/conditions/0": "review1128.d1665783d0f3c9"
+  },
+  "repository.models/model:tencent-omnievie-4b": {
+    "specializedSpecs/task/value": "review1128.e1f88739a4b380",
+    "specializedSpecs/output/value": "review1128.798707c13250a2",
+    "specializedSpecs/poolingOrScoring/value": "review1128.a45696559669ce",
+    "specializedSpecs/features/value": "review1128.ba778d35b34f42"
+  },
+  "repository.modelProfiles/model-profile:tencent-wepocketmodel-1-0-2b": {
+    "introduction": "review1128.35ae659ec06c68",
+    "roleSummary": "review1128.8f4a3363ef8618",
+    "distinguishingFeatures/0": "review1128.9040bebd49ae0a",
+    "runGuides/0/conditions/0": "review1128.adb7b3934fc9d7",
+    "runGuides/1/conditions/0": "review1128.5af1e36e689d3b"
+  },
+  "repository.modelProfiles/model-profile:tencent-wepocketmodel-1-0-4b": {
+    "introduction": "review1128.868891097e9d1c",
+    "roleSummary": "review1128.bb78ae634bcaff",
+    "distinguishingFeatures/0": "review1128.f070cbbae1c21f",
+    "runGuides/0/conditions/0": "review1128.c94ece65e94d1b",
+    "runGuides/1/conditions/0": "review1128.2fc3c770379055"
+  },
+  "repository.applicationAssessments/application-assessment:tencent-omnievie-4b-enterprise-rag": {
+    "summary": "review1128.6945ffaf251373",
+    "rationale": "review1128.caf33a14d6ce7f",
+    "limitations/0": "review1128.49ea06d120ac4e"
+  },
+  "repository.modelUseGuidance/model-use:tencent-omnievie-4b:enterprise-rag": {
+    "summary": "review1128.c2ac2e0790508c",
+    "description": "review1128.5bd52f76f06c6c",
+    "distinguishingFeature": "review1128.822210efbb41b8",
+    "conditions/0": "review1128.caa32c0de9f9e0"
+  },
+  "repository.applicationAssessments/application-assessment:tencent-wepocketmodel-1-0-2b-enterprise-rag": {
+    "summary": "review1128.bbff89164e99e0",
+    "rationale": "review1128.cde51b3949e604",
+    "limitations/0": "review1128.2cd7854e844b3b"
+  },
+  "repository.modelUseGuidance/model-use:tencent-wepocketmodel-1-0-2b:enterprise-rag": {
+    "summary": "review1128.f85ceeae30eda5",
+    "description": "review1128.5189b49120f278",
+    "distinguishingFeature": "review1128.ab33a6426131a4",
+    "conditions/0": "review1128.4a8d2be34466a1"
+  },
+  "repository.applicationAssessments/application-assessment:tencent-wepocketmodel-1-0-4b-enterprise-rag": {
+    "summary": "review1128.f5d1d560809086",
+    "rationale": "review1128.ff0a47602873c0",
+    "limitations/0": "review1128.5bfc7029fe37b0"
+  },
+  "repository.modelUseGuidance/model-use:tencent-wepocketmodel-1-0-4b:enterprise-rag": {
+    "summary": "review1128.e7be3a70c86837",
+    "description": "review1128.2393970935387d",
+    "distinguishingFeature": "review1128.3997755ab78f15",
+    "conditions/0": "review1128.25396351893a1a"
+  },
+  "repository.workloads/workload:tencent-omnievie-4b-retrieval-pending": {
+    "name": "review1128.d0536d062cef31"
+  },
+  "repository.specializedAssessments/specialized-assessment:tencent-omnievie-4b": {
+    "limitations/0": "review1128.e1d75a351046bc"
   }
 }

@@ -213,6 +213,7 @@ export interface ModelVersion {
     task: Datum<string>;
     output: Datum<string>;
     embeddingDimensions?: Datum<number>;
+    embeddingRepresentation?: 'single-vector' | 'multi-vector';
     adjustableDimensions?: Datum<string>;
     poolingOrScoring: Datum<string>;
     features: Datum<string>;
@@ -327,6 +328,31 @@ export interface ModelProfile {
   officialUrl: string;
   runGuides: ModelRunGuide[];
   downloadSearchNote?: string;
+  /** Reviewed cache geometry from this model's pinned configuration; text input only. */
+  gpuMemory?: {
+    revision: string;
+    architecture: string;
+    contextLimitTokens: number;
+    attentionLayers: number;
+    kvHeads: number;
+    headDim: number;
+    recurrentStateBytes: number;
+    nativeComputePrecision?: 'BF16' | 'FP16';
+    evidenceIds: EvidenceId[];
+  };
+  /** Publisher examples retain their own workload; they are not measured minima. */
+  gpuConfigurations?: Array<{
+    gpuId: string;
+    count: number;
+    precision: string;
+    engine: string;
+    contextTokens: number;
+    activeSequences: number;
+    hostOffload?: boolean;
+    href: string;
+    evidenceIds: EvidenceId[];
+  }>;
+  gpuMemoryRecommendation?: { perDeviceGB: number; evidenceIds: EvidenceId[] };
   evidenceIds: EvidenceId[];
 }
 

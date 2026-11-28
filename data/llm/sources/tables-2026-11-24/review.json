@@ -1,0 +1,76 @@
+{
+  "reviewedOn": "2026-11-24",
+  "scope": "Public metadata, cards, licenses, configuration and release notes only; no model weights downloaded. HTML captures stored as extracted text.",
+  "files": [
+    {
+      "file": "inkling-api.json",
+      "url": "https://huggingface.co/api/models/thinkingmachines/Inkling-2-Mini?blobs=true",
+      "sha256": "4079c197e22662d2587ebe619de4f1195c459f6d2756b43b6941a54cf681c30f"
+    },
+    {
+      "file": "hy4-api.json",
+      "url": "https://huggingface.co/api/models/tencent/Hy4-flash?blobs=true",
+      "sha256": "7e67768bdbda385ee4eba4c7b0ee0980db71b65dbf30697c2501fc7c8cd6b7a6"
+    },
+    {
+      "file": "ollama-release.json",
+      "url": "https://api.github.com/repos/ollama/ollama/releases/tags/v0.40.18",
+      "sha256": "d296936f9910a108f254a7852b9aae8a31f4441289f28c2f749987d14d2755ec"
+    },
+    {
+      "file": "llama-release.json",
+      "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases/tags/b12675",
+      "sha256": "a6bc400e0fb44c4cf786624a0d9f1dde02264a8c7c5c5546c1df50575e6212f8"
+    },
+    {
+      "file": "sglang-latest.json",
+      "url": "https://api.github.com/repos/sgl-project/sglang/releases/latest",
+      "sha256": "0fc00561d4735400855e71f8f3a013c499af3f089267319d4913a3fa2259c959"
+    },
+    {
+      "file": "hgx.txt",
+      "url": "https://www.nvidia.com/en-us/data-center/hgx/",
+      "sha256": "3ac045a62a2d51c5a79f443df910d5ee06ea220571bad48e98de81291f0923f3"
+    },
+    {
+      "file": "rubin-hpc.txt",
+      "url": "https://blogs.nvidia.com/blog/rubin-hpc/",
+      "sha256": "c029e47e5c310bef6e536b6625cc3c63c910c40c0230101731caae36113eefc0"
+    },
+    {
+      "file": "inkling-recipe.txt",
+      "url": "https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini",
+      "sha256": "d9adc666e3a91fac995ea1651ddc975ae0d58f378716e88a199bd1afb5683be1"
+    },
+    {
+      "file": "hy4-recipe.txt",
+      "url": "https://recipes.vllm.ai/tencent/Hy4-flash",
+      "sha256": "ebc45863c0ee7079eecdecd3c7321b250786fe49c6ef8829fecbd50a696fc134"
+    },
+    {
+      "file": "inkling-config.json",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/resolve/7a67ae2314b44ef05c87fd1d4d311c58aaeb18f6/config.json",
+      "sha256": "a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2"
+    },
+    {
+      "file": "inkling-README.md",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini/resolve/7a67ae2314b44ef05c87fd1d4d311c58aaeb18f6/README.md",
+      "sha256": "ab4fbc79a26f57a4160eae83ff33f7ec5442f4a6cae21478fdda36b4a0c13592"
+    },
+    {
+      "file": "hy4-config.json",
+      "url": "https://huggingface.co/tencent/Hy4-flash/resolve/eccd3123eec73f2040f4c9ed0de1883593470510/config.json",
+      "sha256": "1f56ac1a3063f926e91ec43842bfdc0fd6d4401ef91bcdecd1fc27dd506ea968"
+    },
+    {
+      "file": "hy4-README.md",
+      "url": "https://huggingface.co/tencent/Hy4-flash/resolve/eccd3123eec73f2040f4c9ed0de1883593470510/README.md",
+      "sha256": "5a18ae4cb5b17425975d4e631ce03f2050494589ebfc544a6719e36bbf4f26e9"
+    },
+    {
+      "file": "hy4-LICENSE",
+      "url": "https://huggingface.co/tencent/Hy4-flash/resolve/eccd3123eec73f2040f4c9ed0de1883593470510/LICENSE",
+      "sha256": "52755a6786f2f4b83b48cd7246aa9e34f7aac98563e4e60808ab02390799fdbd"
+    }
+  ]
+}

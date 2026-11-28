@@ -280,8 +280,12 @@ function enrichExistingRows(repository: LlmGuideRepository, all: Record<LlmViewI
   const rows = { ...all };
   rows['specialized-models'] = all['specialized-models'].map(item => {
     const extra = research.specialized.find(extra => researchModel(repository, extra.modelRepository)?.id === item.modelId);
+    const model = repository.models.find(model => model.id === item.modelId);
+    if (model?.specializedSpecs?.embeddingRepresentation === 'multi-vector') {
+      return { ...item, cells: { ...item.cells, 'vector-memory': textValue(t('gpuAdvice.multiVectorMemory')) },
+        details: { ...item.details, 'vector-scope': textValue(t('gpuAdvice.multiVectorMemory')) } };
+    }
     if (!extra) {
-      const model = repository.models.find(model => model.id === item.modelId);
       const dimension = model?.specializedSpecs?.embeddingDimensions;
       if (model?.kind === 'embedding' && dimension?.state === 'known') {
         const gib = dimension.value * 4 * 1_000_000 / 2 ** 30;

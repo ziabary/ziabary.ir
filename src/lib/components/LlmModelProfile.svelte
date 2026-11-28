@@ -70,7 +70,12 @@
           <LlmValue value={row.details['commercial-use']} />
           {#each model.license.restrictions ?? [] as restriction}<p>{restriction}</p>{/each}
         </div>
-        {#if model.specializedSpecs}<div class="specialized-specs">{#each Object.entries(model.specializedSpecs).filter(([key, value]) => key === 'poolingOrScoring' && !(value.state === 'known' && uses.some(use => use.conditions.includes(String(value.value))))) as [key,value]}<p><LlmValue value={value.state === 'known' ? {state: 'known', display: String(value.value)} : value} /></p>{/each}</div>{/if}
+        {#if model.specializedSpecs}
+          {@const scoring = model.specializedSpecs.poolingOrScoring}
+          {#if !(scoring.state === 'known' && uses.some(use => use.conditions.includes(String(scoring.value))))}
+            <div class="specialized-specs"><p><LlmValue value={scoring.state === 'known' ? {state: 'known', display: String(scoring.value)} : scoring} /></p></div>
+          {/if}
+        {/if}
         {#if profile.securityNotes?.length}<section><h4>{t('model.security-notes')}</h4>{#each profile.securityNotes as note}<p>{note}</p>{/each}<LlmEvidence ids={profile.evidenceIds} evidence={repository.evidence} /></section>{/if}
         {#if profile.languageSummary}<p class="muted">{profile.languageSummary}</p>{/if}
         {#if uses.length}<h3>{t('LlmModelProfile.1071')}</h3>{/if}
@@ -108,6 +113,16 @@
         {/each}
         {#if runs.shared.length}<aside class="run-notes" aria-label={t('LlmModelProfile.1097')}>{#each runs.shared as note}<p><small><bdi>{note.engines.join(t('LlmModelProfile.1098'))}</bdi></small>{note.text}</p>{/each}</aside>{/if}
       {:else if selectedPanel === 'infrastructure'}
+        <section class="gpu-catalog-advice">
+          <h3>{t('gpuAdvice.status')}</h3>
+          <dl class="source-facts">
+            {#each [{key:'minimum-gpu',label:t('gpuAdvice.minimum')}, {key:'preferred-gpu',label:t('gpuAdvice.preferred')}] as item}
+              <div><dt>{item.label}</dt><dd><LlmValue value={row.cells[item.key]} /></dd></div>
+            {/each}
+          </dl>
+          <p class="muted">{t('gpuAdvice.policy')}</p>
+          <LlmEvidence ids={[...new Set(['minimum-gpu','preferred-gpu'].flatMap(key => row.cells[key]?.evidenceIds ?? []))]} evidence={repository.evidence} />
+        </section>
         <LlmModelResearch {repository} {modelId} />
       {:else if selectedPanel === 'quality'}
         <h3>{t('LlmModelProfile.1099')}</h3>
@@ -123,6 +138,7 @@
 </dialog>
 
 <style>
+  .gpu-catalog-advice{margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid var(--line)}
   .model-profile{width:min(1040px,calc(100vw - 32px));max-height:90dvh;max-width:none;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);box-shadow:0 20px 80px #0007;overflow:auto;font:inherit}.model-profile::backdrop{background:#061317b8;backdrop-filter:blur(4px)}
   .profile-header{display:flex;align-items:center;gap:14px;padding:24px}.profile-header h2{margin:3px 0 0;font-size:24px}.profile-header small,.muted{color:var(--muted)}.profile-logo{width:48px;height:48px;object-fit:contain;padding:5px;background:white;border:1px solid #ddd;border-radius:9px;box-sizing:border-box;flex-shrink:0}.close-profile{margin-inline-start:auto;display:grid;place-items:center;flex:0 0 40px;width:40px;height:40px;padding:0;line-height:1}.close-profile svg{display:block}.profile-tabs{display:flex;flex-direction:row;align-items:stretch;justify-content:flex-start;margin:0;position:sticky;top:0;inset-inline:auto;z-index:1;background:var(--paper);border-block:1px solid var(--line);padding:0 16px;overflow:auto;gap:8px}.profile-tabs button{white-space:nowrap;border:0;border-bottom:3px solid transparent;border-radius:0;padding:14px 10px}.profile-tabs button.active{border-bottom-color:var(--teal);color:var(--link-ink);background:var(--soft)}button{cursor:pointer;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:7px 12px}button:hover{background:var(--soft)}button:focus-visible,a:focus-visible{outline:2px solid var(--teal);outline-offset:3px}a{color:var(--link-ink)}
   .profile-body{padding:24px;line-height:2;font-size:14px}.profile-body h3{font-size:20px;margin:0 0 12px}.profile-body h4{font-size:16px;margin:4px 0 10px}.introduction{font-size:16px}.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:20px 0}.specs>div{padding:12px 16px;border-bottom:1px solid var(--line)}.specs small{display:block;color:var(--muted)}.use-card,.run-card,.download-card{border:1px solid var(--line);border-radius:10px;padding:18px;margin:16px 0;background:color-mix(in srgb,var(--soft) 35%,var(--paper))}.use-card>small{color:var(--teal)}.profile-body ul{padding-inline-start:24px}.profile-body p{margin:10px 0}.start-actions,.download-actions{display:flex;gap:20px;flex-wrap:wrap}.download-card>header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.authority{font-size:11px;color:var(--link-ink);border:1px solid var(--line);border-radius:20px;padding:1px 10px}.authority.third{color:var(--muted)}.download-meta,.weight-note{font-size:12px;color:var(--muted)}.download-card details{border-top:1px solid var(--line);margin-top:14px;padding-top:10px}.download-card summary{cursor:pointer;color:var(--link-ink)}.file-list{list-style:none;padding:0!important}.file-list li{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;margin:8px 0}.file-list a{overflow-wrap:anywhere}.file-list small{color:var(--muted)}code{font-family:monospace;font-size:12px;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}.run-card .profile-logo{width:32px;height:32px}.run-card>header{display:flex;align-items:center;gap:12px}.run-card h4{margin:0}.code-block{position:relative;border:1px solid var(--line);background:#081317;color:#e5eeee;border-radius:9px;margin:18px 0;overflow:hidden}.code-block button{display:block;margin:8px 8px 0 auto;font-size:11px}.code-block pre{overflow-x:auto;padding:10px 16px 18px;line-height:1.7;margin:0;text-align:left;white-space:pre}.code-block code{font-size:13px}.source-facts>div{margin-bottom:14px}.source-facts dt{color:var(--muted)}.source-facts dd{margin:0;overflow-wrap:anywhere}footer{display:flex;align-items:center;flex-wrap:wrap;gap:20px;border-top:1px solid var(--line);padding:16px 24px;font-size:12px}footer small{color:var(--teal)}

@@ -300,7 +300,8 @@
     "documentedBackends": [
       "vLLM",
       "PyTorch"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:sglang-v0-5-20",
@@ -571,7 +572,8 @@
       "HIP",
       "Vulkan",
       "SYCL"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:tensorrt-llm-v1-2-1",
@@ -2332,7 +2334,8 @@
       "evidenceIds": [
         "evidence:vllm-v0-30-0-release"
       ]
-    }
+    },
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-v0-5-0",
@@ -2404,7 +2407,8 @@
         "evidence:llama-cpp-v0-5-0-rpc",
         "evidence:llama-cpp-v0-5-0-rpc-header"
       ]
-    }
+    },
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11262",
@@ -2462,7 +2466,8 @@
     "evidenceIds": [
       "evidence:llama-cpp-b11262",
       "evidence:llama-cpp-avx512-29545"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:ollama-v0-35-1",
@@ -2519,7 +2524,8 @@
       "evidence:ollama-v0-35-1-release",
       "evidence:ollama-clef-library",
       "evidence:ollama-capability-18708"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11310",
@@ -2577,7 +2583,8 @@
     "evidenceIds": [
       "evidence:llama-cpp-b11310-release",
       "evidence:llama-cpp-b11310-fix"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11307",
@@ -2639,7 +2646,8 @@
       "evidence:llama-cpp-b11307-release",
       "evidence:llama-cpp-b11307-fix",
       "evidence:llama-cpp-dflash-27117"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11371",
@@ -2697,7 +2705,8 @@
     "evidenceIds": [
       "evidence:llama-cpp-b11371-clef",
       "evidence:llama-cpp-v0-6-0-release"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-v0-6-0",
@@ -2777,7 +2786,8 @@
       "evidence:llama-cpp-v0-6-0-systemone",
       "evidence:llama-cpp-v0-6-0-license",
       "evidence:llama-cpp-vulkan-29988"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11424",
@@ -2836,7 +2846,8 @@
     "evidenceIds": [
       "evidence:llama-cpp-b11424-release",
       "evidence:llama-cpp-vulkan-29988"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11454",
@@ -2896,7 +2907,8 @@
       "evidence:llama-cpp-b11454-release",
       "evidence:llama-cpp-k2-horizon-29535",
       "evidence:ifm-k2-horizon-gguf-collection"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11532",
@@ -2962,7 +2974,8 @@
       "evidence:llama-cpp-acc-offset-30135",
       "evidence:llama-cpp-b11532-release",
       "evidence:llama-cpp-modernbert-gelu-30108"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11537",
@@ -3021,7 +3034,8 @@
     "evidenceIds": [
       "evidence:llama-cpp-b11537-release",
       "evidence:llama-cpp-embedding-graph-30160"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11540",
@@ -3080,7 +3094,8 @@
     "evidenceIds": [
       "evidence:llama-cpp-b11540-release",
       "evidence:llama-cpp-sycl-mxfp4-29809"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11552",
@@ -3139,7 +3154,8 @@
     "evidenceIds": [
       "evidence:llama-cpp-b11552-release",
       "evidence:llama-server-pinned-slot-30295"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-v0-7-0",
@@ -3615,7 +3631,8 @@
     "evidenceIds": [
       "evidence:llama-cpp-b11722-release",
       "evidence:llama-cpp-hexagon-30218"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11727",
@@ -3674,7 +3691,8 @@
     "evidenceIds": [
       "evidence:llama-cpp-b11727-release",
       "evidence:llama-cpp-gguf-short-read-30497"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11774",
@@ -3736,7 +3754,8 @@
       "evidence:llama-cpp-b11774-release",
       "evidence:llama-cpp-lfm-30261",
       "evidence:llama-cpp-lfm-30840"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11778",
@@ -3798,7 +3817,8 @@
       "evidence:llama-cpp-b11778-release",
       "evidence:llama-cpp-nemotron-30877",
       "evidence:llama-cpp-nemotron-30877-review"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11160",
@@ -3857,7 +3877,8 @@
     "evidenceIds": [
       "evidence:llama-cpp-b11160-vulkan",
       "evidence:llama-cpp-vulkan-27952"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11182",
@@ -3916,7 +3937,8 @@
     "evidenceIds": [
       "evidence:sep26-release-json",
       "evidence:sep26-commit-json"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11223",
@@ -3975,7 +3997,8 @@
     "evidenceIds": [
       "evidence:llama-cpp-b11223-release",
       "evidence:llama-cpp-rank-28876"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11224",
@@ -4034,7 +4057,8 @@
     "evidenceIds": [
       "evidence:llama-cpp-b11224-release",
       "evidence:llama-cpp-vulkan-28956"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11240",
@@ -4090,7 +4114,8 @@
     "selectionCaveat": "هر شیء {\"content\": [...]} یک embedding می‌سازد؛ آرایهٔ content بدون این پوشش پذیرفته نمی‌شود و API قدیمی حفظ شده است. KV prefix reuse برای embedding/rerank غیرفعال است، پس ظرفیت و سرعت را دوباره بسنجید. مسیر Qwen3-VL-Embedding-2B/8B آزمایشی است و پشتیبانی چندوجهی Reranker را تأیید نمی‌کند.",
     "evidenceIds": [
       "evidence:llama-cpp-b11240-release"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11279",
@@ -4152,7 +4177,8 @@
       "evidence:llama-cpp-b11279-release",
       "evidence:llama-cpp-glm-flash-27773",
       "evidence:llama-cpp-glm-flash-race-29745"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11821",
@@ -4214,7 +4240,8 @@
     ],
     "documentedBackends": [
       "Intel SYCL / XMX"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11822",
@@ -4276,7 +4303,8 @@
     ],
     "documentedBackends": [
       "DFlash / qwen4exp"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11826",
@@ -4338,7 +4366,8 @@
     ],
     "documentedBackends": [
       "mtmd / MiniCPM-OCR 1.0"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11828",
@@ -4400,7 +4429,8 @@
     ],
     "documentedBackends": [
       "llama-server / Realtime API"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11829",
@@ -4462,7 +4492,8 @@
     ],
     "documentedBackends": [
       "llama-server / /v1/rerank"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11835",
@@ -4524,7 +4555,8 @@
     ],
     "documentedBackends": [
       "Intel SYCL / oneDNN"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11838",
@@ -4588,7 +4620,8 @@
     ],
     "documentedBackends": [
       "Windows / ggml timers"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11847",
@@ -4650,7 +4683,8 @@
     ],
     "documentedBackends": [
       "HIP / ROCm / RDNA3 / RDNA4"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:ollama-v0-40-9",
@@ -4894,7 +4928,8 @@
     ],
     "documentedBackends": [
       "RPC/RDMA"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11858",
@@ -4956,7 +4991,8 @@
     ],
     "documentedBackends": [
       "tensor split"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b11870",
@@ -5019,7 +5055,8 @@
     "documentedBackends": [
       "deepseek41",
       "Engram BF16"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:ollama-v0-40-14",
@@ -5109,7 +5146,7 @@
       "MLX"
     ],
     "releaseChannel": "stable",
-    "isLatest": true
+    "isLatest": false
   },
   {
     "id": "software-release:sglang-v0-5-23",
@@ -5269,7 +5306,7 @@
       ]
     },
     "releaseChannel": "stable",
-    "isLatest": true,
+    "isLatest": false,
     "documentedBackends": []
   },
   {
@@ -5864,5 +5901,1373 @@
       "evidence:tables1108-b12195-license"
     ],
     "isLatest": false
+  },
+  {
+    "id": "software-release:vllm-v0-34-0",
+    "productId": "software-product:vllm",
+    "version": "v0.34.0",
+    "releasedOn": "2026-11-16",
+    "lastReviewedOn": "2026-11-18",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "server",
+      "container"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU",
+      "TPU",
+      "NPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown",
+      "note": "اجرای بدون شبکه با وابستگی‌ها و مدل محلی برای این نسخه بررسی نشده است."
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:atlas1118-vllm-v0-34-0-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/vllm-project/vllm/blob/v0.34.0/LICENSE",
+        "evidenceIds": [
+          "evidence:atlas1118-vllm-v0-34-0-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:atlas1118-vllm-v0-34-0-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:atlas1118-vllm-v0-34-0-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:atlas1118-vllm-v0-34-0",
+      "evidence:atlas1118-vllm-v0-34-0-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "نسخهٔ پایدار برای Mistral Large 4، MiniMax-M3.1-Flash و Nemotron Transcribe",
+      "evidenceIds": [
+        "evidence:atlas1118-vllm-v0-34-0"
+      ]
+    },
+    "backendSummary": {
+      "state": "known",
+      "value": "Model Runner V2 تنها مسیر GPU است. در CUDA و ROCm، ظرفیت KV cache به‌طور پیش‌فرض از حافظهٔ آزاد پس از ضبط گراف و warmup تعیین می‌شود.",
+      "evidenceIds": [
+        "evidence:atlas1118-vllm-v0-34-0"
+      ]
+    },
+    "selectionCaveat": "ظرفیت کش به مدل و اجرای warmup وابسته است؛ این تغییر ضریب ثابتی برای افزایش سرعت یا کاهش حافظه ایجاد نمی‌کند.",
+    "documentedNeeds": [
+      "high-throughput"
+    ],
+    "isLatest": true,
+    "releaseChannel": "stable",
+    "documentedBackends": [
+      "CUDA",
+      "ROCm"
+    ]
+  },
+  {
+    "id": "software-release:ollama-v0-40-16",
+    "productId": "software-product:ollama",
+    "version": "v0.40.16",
+    "releasedOn": "2026-11-09",
+    "lastReviewedOn": "2026-11-18",
+    "roles": [
+      "inference-engine-library",
+      "api-server",
+      "model-manager"
+    ],
+    "environments": [
+      "desktop",
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local",
+      "cloud"
+    ],
+    "offlineOperation": {
+      "state": "known",
+      "value": true,
+      "evidenceIds": [
+        "evidence:v03-b5ce2f9cd14541cc7d"
+      ],
+      "note": "وزن‌ها و وابستگی‌ها از پیش محلی باشند؛ مسیرهای ابری، دریافت مدل و ابزارهای شبکه‌ای نیاز به اتصال دارند."
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:atlas1118-ollama-v0-40-16-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ollama/ollama/blob/v0.40.16/LICENSE",
+        "evidenceIds": [
+          "evidence:atlas1118-ollama-v0-40-16-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:atlas1118-ollama-v0-40-16-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:atlas1118-ollama-v0-40-16-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:atlas1118-ollama-v0-40-16",
+      "evidence:atlas1118-ollama-v0-40-16-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "اصلاح Responses API و حافظهٔ Qwen3.8 Flash Next روی Apple Silicon",
+      "evidenceIds": [
+        "evidence:atlas1118-ollama-v0-40-16"
+      ]
+    },
+    "backendSummary": {
+      "state": "known",
+      "value": "مسیر /v1/responses گزینهٔ truncation را رعایت می‌کند و دیگر به‌طور پیش‌فرض ورودی را بی‌صدا کوتاه نمی‌کند. مصرف حافظهٔ Qwen3.8 Flash Next روی Apple Silicon حدود ۲۷ GiB کمتر شده است.",
+      "evidenceIds": [
+        "evidence:atlas1118-ollama-v0-40-16"
+      ]
+    },
+    "selectionCaveat": "کاهش حافظه به همین مدل و مسیر Apple Silicon مربوط است و از برآورد عمومی VRAM کم نمی‌شود.",
+    "releaseChannel": "stable",
+    "isLatest": false,
+    "documentedBackends": [
+      "Ollama runtime",
+      "MLX"
+    ]
+  },
+  {
+    "id": "software-release:llama-cpp-v0-8-0",
+    "productId": "software-product:llama-cpp",
+    "version": "v0.8.0",
+    "releasedOn": "2026-10-28",
+    "lastReviewedOn": "2026-11-18",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "desktop",
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown",
+      "note": "اجرای بدون شبکه با وابستگی‌ها و مدل محلی برای این نسخه بررسی نشده است."
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:atlas1118-llama-cpp-v0-8-0-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ggml-org/llama.cpp/blob/v0.8.0/LICENSE",
+        "evidenceIds": [
+          "evidence:atlas1118-llama-cpp-v0-8-0-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:atlas1118-llama-cpp-v0-8-0-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:atlas1118-llama-cpp-v0-8-0-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:atlas1118-llama-cpp-v0-8-0",
+      "evidence:atlas1118-llama-cpp-v0-8-0-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "نسخهٔ پایدار 0.8.0؛ گسترش mtmd و رابط‌های صوتی",
+      "evidenceIds": [
+        "evidence:atlas1118-llama-cpp-v0-8-0"
+      ]
+    },
+    "backendSummary": {
+      "state": "known",
+      "value": "خانوادهٔ LFM3، رابط صوتی آزمایشی mtmd، مسیرهای /v1/realtime و /tts و کش SLRU برای expertهای مستقر در RAM اضافه شده‌اند.",
+      "evidenceIds": [
+        "evidence:atlas1118-llama-cpp-v0-8-0"
+      ]
+    },
+    "selectionCaveat": "ردیف تاریخی پایدار است؛ اصلاح SOLVE_TRI در b12307 جداگانه ثبت شده است.",
+    "isLatest": false,
+    "releaseChannel": "stable"
+  },
+  {
+    "id": "software-release:llama-cpp-v1-0-0",
+    "productId": "software-product:llama-cpp",
+    "version": "v1.0.0",
+    "releasedOn": "2026-11-13",
+    "lastReviewedOn": "2026-11-18",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "desktop",
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown",
+      "note": "اجرای بدون شبکه با وابستگی‌ها و مدل محلی برای این نسخه بررسی نشده است."
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:atlas1118-llama-cpp-v1-0-0-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ggml-org/llama.cpp/blob/v1.0.0/LICENSE",
+        "evidenceIds": [
+          "evidence:atlas1118-llama-cpp-v1-0-0-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:atlas1118-llama-cpp-v1-0-0-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:atlas1118-llama-cpp-v1-0-0-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:atlas1118-llama-cpp-v1-0-0",
+      "evidence:atlas1118-llama-cpp-v1-0-0-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "نسخهٔ پایدار 1.0.0؛ API تازه، کش MoE و مسیرهای چندوجهی",
+      "evidenceIds": [
+        "evidence:atlas1118-llama-cpp-v1-0-0"
+      ]
+    },
+    "backendSummary": {
+      "state": "known",
+      "value": "API منسوخ حذف و NextN به llama.h منتقل شده است؛ کش KV از نوع FP8، سهم CPU برای کش MoE و پشتیبانی MageVL-Cowork و بینایی Kimi-K3.1 در این نسخه آمده‌اند.",
+      "evidenceIds": [
+        "evidence:atlas1118-llama-cpp-v1-0-0"
+      ]
+    },
+    "selectionCaveat": "برنامه‌های متصل به API قدیمی به سازگارسازی نیاز دارند؛ پشتیبانی معماری، جای تطبیق فایل وزن و projector را نمی‌گیرد.",
+    "isLatest": true,
+    "releaseChannel": "stable"
+  },
+  {
+    "id": "software-release:llama-cpp-b12307",
+    "productId": "software-product:llama-cpp",
+    "version": "b12307",
+    "releasedOn": "2026-11-12",
+    "lastReviewedOn": "2026-11-18",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "desktop",
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown",
+      "note": "اجرای بدون شبکه با وابستگی‌ها و مدل محلی برای این نسخه بررسی نشده است."
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:atlas1118-llama-cpp-b12307-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ggml-org/llama.cpp/blob/b12307/LICENSE",
+        "evidenceIds": [
+          "evidence:atlas1118-llama-cpp-b12307-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:atlas1118-llama-cpp-b12307-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:atlas1118-llama-cpp-b12307-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:atlas1118-llama-cpp-b12307",
+      "evidence:atlas1118-llama-cpp-b12307-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "رفع خواندن خارج از محدوده در Metal SOLVE_TRI",
+      "evidenceIds": [
+        "evidence:atlas1118-llama-cpp-b12307"
+      ]
+    },
+    "backendSummary": {
+      "state": "known",
+      "value": "کرنل SOLVE_TRI در Metal از خواندن خارج از محدوده جلوگیری می‌کند؛ این اصلاح در پیش‌انتشار b12307 ثبت شده است.",
+      "evidenceIds": [
+        "evidence:atlas1118-llama-cpp-b12307"
+      ]
+    },
+    "selectionCaveat": "اصلاح به همین کرنل Metal مربوط است؛ افزایش سرعت عمومی از آن نتیجه نمی‌شود.",
+    "isLatest": false,
+    "releaseChannel": "prerelease"
+  },
+  {
+    "id": "software-release:llama-cpp-b12259",
+    "productId": "software-product:llama-cpp",
+    "version": "b12259",
+    "releasedOn": "2026-11-10",
+    "lastReviewedOn": "2026-11-18",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "desktop",
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown",
+      "note": "اجرای بدون شبکه با وابستگی‌ها و مدل محلی برای این نسخه بررسی نشده است."
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:atlas1118-llama-cpp-b12259-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ggml-org/llama.cpp/blob/b12259/LICENSE",
+        "evidenceIds": [
+          "evidence:atlas1118-llama-cpp-b12259-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:atlas1118-llama-cpp-b12259-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:atlas1118-llama-cpp-b12259-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:atlas1118-llama-cpp-b12259",
+      "evidence:atlas1118-llama-cpp-b12259-license",
+      "evidence:atlas1118-kimi-vision-pr"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "Kimi-K3.1؛ مسیر بینایی در mtmd",
+      "evidenceIds": [
+        "evidence:atlas1118-llama-cpp-b12259"
+      ]
+    },
+    "backendSummary": {
+      "state": "known",
+      "value": "مسیر بینایی Kimi-K3.1 با اصلاح پیش‌پردازش و projector اضافه شده است؛ ردیف b12180 همچنان فقط مسیر متن را نشان می‌دهد.",
+      "evidenceIds": [
+        "evidence:atlas1118-llama-cpp-b12259"
+      ]
+    },
+    "selectionCaveat": "آزمون گزارش‌شده برج بینایی را پوشش می‌دهد؛ اجرای سرتاسری مدل کامل در آن آزمون گزارش نشده است.",
+    "isLatest": false,
+    "releaseChannel": "prerelease"
+  },
+  {
+    "id": "software-release:llama-cpp-b12529",
+    "productId": "software-product:llama-cpp",
+    "version": "b12529",
+    "releasedOn": "2026-11-19",
+    "lastReviewedOn": "2026-11-19",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "desktop",
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown",
+      "note": "اجرای بدون شبکه با وابستگی‌ها و مدل محلی برای این نسخه بررسی نشده است."
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:runtime1119-b12529-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ggml-org/llama.cpp/blob/b12529/LICENSE",
+        "evidenceIds": [
+          "evidence:runtime1119-b12529-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:runtime1119-b12529-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:runtime1119-b12529-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:runtime1119-b12529",
+      "evidence:runtime1119-pr-31913",
+      "evidence:runtime1119-b12529-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "evidenceIds": [
+        "evidence:runtime1119-b12529",
+        "evidence:runtime1119-pr-31913"
+      ],
+      "value": "رفع ماندگاری NaN در وضعیت مدل‌های بازگشتی و ترکیبی"
+    },
+    "backendSummary": {
+      "state": "known",
+      "evidenceIds": [
+        "evidence:runtime1119-b12529",
+        "evidence:runtime1119-pr-31913"
+      ],
+      "value": "از ساخت توسعه‌ای b12529، بازنشانی وضعیت بازگشتی به‌جای ضرب در صفر، مستقیماً صفر می‌نویسد تا NaN باقی نماند. مشکل هنگام اجرای Qwen3.8-Flash-Next روی RPC با کش K/V از نوع q8 دیده شد؛ برای استقرار این خانواده و دیگر مدل‌های بازگشتی یا ترکیبی در llama.cpp، ساخت حاوی این اصلاح را انتخاب کنید. آزمون بازگشتیِ آلودگی کش با NaN نیز اضافه شده است."
+    },
+    "selectionCaveat": "این اصلاح NaN موجود در وضعیت را هنگام بازنشانی پاک می‌کند؛ علت اولیهٔ ایجاد NaN یا کیفیت کلی مدل را تضمین نمی‌کند. ساخت توسعه‌ای است و جای نسخهٔ پایدار را نمی‌گیرد.",
+    "isLatest": false,
+    "releaseChannel": "prerelease"
+  },
+  {
+    "id": "software-release:llama-cpp-b12502",
+    "productId": "software-product:llama-cpp",
+    "version": "b12502",
+    "releasedOn": "2026-11-18",
+    "lastReviewedOn": "2026-11-19",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "desktop",
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown",
+      "note": "اجرای بدون شبکه با وابستگی‌ها و مدل محلی برای این نسخه بررسی نشده است."
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:runtime1119-b12502-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ggml-org/llama.cpp/blob/b12502/LICENSE",
+        "evidenceIds": [
+          "evidence:runtime1119-b12502-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:runtime1119-b12502-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:runtime1119-b12502-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:runtime1119-b12502",
+      "evidence:runtime1119-pr-32504",
+      "evidence:runtime1119-b12502-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "evidenceIds": [
+        "evidence:runtime1119-b12502",
+        "evidence:runtime1119-pr-32504"
+      ],
+      "value": "اصلاح سازگاری CUDA برای MoE کوانتیزه روی Tesla V100"
+    },
+    "backendSummary": {
+      "state": "known",
+      "evidenceIds": [
+        "evidence:runtime1119-b12502",
+        "evidence:runtime1119-pr-32504"
+      ],
+      "value": "از ساخت توسعه‌ای b12502، مسیر CUDA برای MoE کوانتیزه روی Tesla V100 از MMQ استفاده می‌کند. انتخاب قبلی، وجود Tensor Core نوع FP16 و نبود Tensor Core نوع INT8 را درست لحاظ نمی‌کرد. در آزمون نویسنده روی V100 PCIe 32GB با Granite MoE 3B.A800M Q4_0، پردازش پرامپت ۴۰۹۶ توکنی با microbatch=64 از ۱۰۲۱٫۱۱ به ۳۰۱۷٫۱۲ توکن‌برثانیه رسید؛ این عدد سرعت تولید توکن یا امتیاز کلی کارت نیست."
+    },
+    "selectionCaveat": "نتیجهٔ نویسنده فقط مربوط به پردازش پرامپت با مدل، کوانتیزه و microbatch مشخص است؛ آزمون مستقل سایت نیست و به تولید توکن، VRAM یا توان نظری GPU تعمیم داده نمی‌شود. ساخت توسعه‌ای است.",
+    "isLatest": false,
+    "releaseChannel": "prerelease"
+  },
+  {
+    "id": "software-release:llama-cpp-b12531",
+    "productId": "software-product:llama-cpp",
+    "version": "b12531",
+    "releasedOn": "2026-11-19",
+    "lastReviewedOn": "2026-11-19",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "desktop",
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown",
+      "note": "اجرای بدون شبکه با وابستگی‌ها و مدل محلی برای این نسخه بررسی نشده است."
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:runtime1119-b12531-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ggml-org/llama.cpp/blob/b12531/LICENSE",
+        "evidenceIds": [
+          "evidence:runtime1119-b12531-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:runtime1119-b12531-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:runtime1119-b12531-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:runtime1119-b12531",
+      "evidence:runtime1119-pr-32443",
+      "evidence:runtime1119-b12531-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "evidenceIds": [
+        "evidence:runtime1119-b12531",
+        "evidence:runtime1119-pr-32443"
+      ],
+      "value": "VoxCPM2 از ساخت b12531 در مسیر mtmd"
+    },
+    "backendSummary": {
+      "state": "known",
+      "evidenceIds": [
+        "evidence:runtime1119-b12531",
+        "evidence:runtime1119-pr-32443"
+      ],
+      "value": "پشتیبانی VoxCPM2 از ساخت توسعه‌ای b12531 در مسیر چندرسانه‌ای mtmd اضافه شده است. این ردیف پشتیبانی موتور را ثبت می‌کند؛ کیفیت گفتار فارسی، مجوز و مشخصات وزن‌ها باید جداگانه با کارت مدل و فایل‌های ناشر بررسی شوند."
+    },
+    "selectionCaveat": "پشتیبانی mtmd به‌تنهایی شاهد کیفیت فارسی، مجوز وزن‌ها یا حافظهٔ لازم نیست؛ این ساخت توسعه‌ای جای نسخهٔ پایدار را نمی‌گیرد.",
+    "isLatest": false,
+    "releaseChannel": "prerelease"
+  },
+  {
+    "id": "software-release:ollama-v0-40-18",
+    "productId": "software-product:ollama",
+    "version": "v0.40.18",
+    "releasedOn": "2026-11-24",
+    "lastReviewedOn": "2026-11-24",
+    "roles": [
+      "inference-engine-library",
+      "api-server",
+      "model-manager"
+    ],
+    "environments": [
+      "desktop",
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local",
+      "cloud"
+    ],
+    "offlineOperation": {
+      "state": "known",
+      "value": true,
+      "evidenceIds": [
+        "evidence:v03-b5ce2f9cd14541cc7d"
+      ],
+      "note": "وزن‌ها و وابستگی‌ها از پیش محلی باشند؛ مسیرهای ابری، دریافت مدل و ابزارهای شبکه‌ای نیاز به اتصال دارند."
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:ollama-v0-40-2-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ollama/ollama/blob/v0.40.2/LICENSE",
+        "evidenceIds": [
+          "evidence:ollama-v0-40-2-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:ollama-v0-40-2-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:ollama-v0-40-2-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:review1124-ollama-v0-40-18"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "Ollama 0.40.18؛ بهبود Inkling روی Metal و حذف JetPack 5",
+      "evidenceIds": [
+        "evidence:review1124-ollama-v0-40-18"
+      ]
+    },
+    "backendSummary": {
+      "state": "known",
+      "value": "Ollama / MLX",
+      "evidenceIds": [
+        "evidence:review1124-ollama-v0-40-18"
+      ]
+    },
+    "selectionCaveat": "ساخت داخلی llama.cpp به b12651 رسیده است؛ پشتیبانی JetPack 5 حذف شد. بهبود Metal به مدل Inkling مربوط است.",
+    "documentedBackends": [
+      "Ollama runtime",
+      "MLX"
+    ],
+    "releaseChannel": "stable",
+    "isLatest": false
+  },
+  {
+    "id": "software-release:llama-cpp-b12675",
+    "productId": "software-product:llama-cpp",
+    "version": "b12675",
+    "releaseChannel": "prerelease",
+    "releasedOn": "2026-11-24",
+    "lastReviewedOn": "2026-11-24",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "server"
+    ],
+    "operatingSystems": [],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ggml-org/llama.cpp/blob/v0.6.0/LICENSE",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      }
+    },
+    "maintenanceStatus": "active",
+    "targetScenario": {
+      "state": "known",
+      "value": "llama.cpp b12675؛ حفظ کش prompt تا موفقیت بازیابی",
+      "evidenceIds": [
+        "evidence:review1124-llama-cpp-b12675"
+      ]
+    },
+    "backendSummary": {
+      "state": "known",
+      "value": "llama.cpp / CUDA",
+      "evidenceIds": [
+        "evidence:review1124-llama-cpp-b12675"
+      ]
+    },
+    "selectionCaveat": "پیش‌انتشار؛ نسخهٔ پایدار 1.0.0 حفظ شده است. این اصلاح به بازیابی کش مربوط است و نتیجهٔ سرعت عمومی ندارد.",
+    "evidenceIds": [
+      "evidence:review1124-llama-cpp-b12675"
+    ],
+    "isLatest": false,
+    "documentedBackends": [
+      "llama.cpp"
+    ]
+  },
+  {
+    "id": "software-release:ollama-v0-40-19",
+    "productId": "software-product:ollama",
+    "version": "v0.40.19",
+    "releasedOn": "2026-11-26",
+    "lastReviewedOn": "2026-11-28",
+    "roles": [
+      "inference-engine-library",
+      "api-server",
+      "model-manager"
+    ],
+    "environments": [
+      "desktop",
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local",
+      "cloud"
+    ],
+    "offlineOperation": {
+      "state": "known",
+      "value": true,
+      "evidenceIds": [
+        "evidence:v03-b5ce2f9cd14541cc7d"
+      ],
+      "note": "وزن‌ها و وابستگی‌ها از پیش محلی باشند؛ مسیرهای ابری، دریافت مدل و ابزارهای شبکه‌ای نیاز به اتصال دارند."
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:ollama-v0-40-2-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ollama/ollama/blob/v0.40.2/LICENSE",
+        "evidenceIds": [
+          "evidence:ollama-v0-40-2-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:ollama-v0-40-2-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:ollama-v0-40-2-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:review1128-ollama-v0-40-19"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "Ollama 0.40.19؛ تاریخچهٔ کوتاه Inkling و فشرده‌سازی Engram",
+      "evidenceIds": [
+        "evidence:review1128-ollama-v0-40-19"
+      ]
+    },
+    "backendSummary": {
+      "state": "known",
+      "value": "Ollama / MLX",
+      "evidenceIds": [
+        "evidence:review1128-ollama-v0-40-19"
+      ]
+    },
+    "selectionCaveat": "اصلاح‌های runner و ارتقای llama-server؛ بهبودهای مدل‌محور، بدون ضریب عمومی سرعت یا حافظه.",
+    "documentedBackends": [
+      "Ollama runtime",
+      "MLX"
+    ],
+    "releaseChannel": "stable",
+    "isLatest": true
+  },
+  {
+    "id": "software-release:llama-cpp-b12823",
+    "productId": "software-product:llama-cpp",
+    "version": "b12823",
+    "releaseChannel": "prerelease",
+    "releasedOn": "2026-11-28",
+    "lastReviewedOn": "2026-11-28",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "server"
+    ],
+    "operatingSystems": [],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ggml-org/llama.cpp/blob/v0.6.0/LICENSE",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      }
+    },
+    "maintenanceStatus": "active",
+    "targetScenario": {
+      "state": "known",
+      "value": "llama.cpp b12823؛ اصلاح ADD_ID برای بیش از ۶۵٬۵۳۵ توکن",
+      "evidenceIds": [
+        "evidence:review1128-llama-cpp-b12823"
+      ]
+    },
+    "backendSummary": {
+      "state": "known",
+      "value": "llama.cpp",
+      "evidenceIds": [
+        "evidence:review1128-llama-cpp-b12823"
+      ]
+    },
+    "selectionCaveat": "پیش‌انتشار؛ خطای ابعاد grid در CUDA و HIP اصلاح شده است. نسخهٔ پایدار 1.0.0 حفظ می‌شود.",
+    "evidenceIds": [
+      "evidence:review1128-llama-cpp-b12823"
+    ],
+    "isLatest": false,
+    "documentedBackends": [
+      "llama.cpp"
+    ]
+  },
+  {
+    "id": "software-release:llama-cpp-b12819",
+    "productId": "software-product:llama-cpp",
+    "version": "b12819",
+    "releaseChannel": "prerelease",
+    "releasedOn": "2026-11-28",
+    "lastReviewedOn": "2026-11-28",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "server"
+    ],
+    "operatingSystems": [],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ggml-org/llama.cpp/blob/v0.6.0/LICENSE",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      }
+    },
+    "maintenanceStatus": "active",
+    "targetScenario": {
+      "state": "known",
+      "value": "llama.cpp b12819؛ کش نوع دستگاه CUDA",
+      "evidenceIds": [
+        "evidence:review1128-llama-cpp-b12819"
+      ]
+    },
+    "backendSummary": {
+      "state": "known",
+      "value": "llama.cpp",
+      "evidenceIds": [
+        "evidence:review1128-llama-cpp-b12819"
+      ]
+    },
+    "selectionCaveat": "پیش‌انتشار؛ پرس‌وجوی تکراری ویژگی دستگاه در تقسیم tensor کاهش یافته است؛ نتیجهٔ سرعت عمومی ثبت نشده است.",
+    "evidenceIds": [
+      "evidence:review1128-llama-cpp-b12819"
+    ],
+    "isLatest": false,
+    "documentedBackends": [
+      "llama.cpp"
+    ]
+  },
+  {
+    "id": "software-release:llama-cpp-b12818",
+    "productId": "software-product:llama-cpp",
+    "version": "b12818",
+    "releaseChannel": "prerelease",
+    "releasedOn": "2026-11-27",
+    "lastReviewedOn": "2026-11-28",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "server"
+    ],
+    "operatingSystems": [],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ggml-org/llama.cpp/blob/v0.6.0/LICENSE",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      }
+    },
+    "maintenanceStatus": "active",
+    "targetScenario": {
+      "state": "known",
+      "value": "llama.cpp b12818؛ مقیاس‌گذاری FP8 و NVFP4",
+      "evidenceIds": [
+        "evidence:review1128-llama-cpp-b12818"
+      ]
+    },
+    "backendSummary": {
+      "state": "known",
+      "value": "llama.cpp",
+      "evidenceIds": [
+        "evidence:review1128-llama-cpp-b12818"
+      ]
+    },
+    "selectionCaveat": "پیش‌انتشار؛ پشتیبانی scaleهای tensor و activation، تأیید اجرای هر فایل کم‌دقت روی هر GPU نیست.",
+    "evidenceIds": [
+      "evidence:review1128-llama-cpp-b12818"
+    ],
+    "isLatest": false,
+    "documentedBackends": [
+      "llama.cpp"
+    ]
+  },
+  {
+    "id": "software-release:llama-cpp-b12815",
+    "productId": "software-product:llama-cpp",
+    "version": "b12815",
+    "releaseChannel": "prerelease",
+    "releasedOn": "2026-11-27",
+    "lastReviewedOn": "2026-11-28",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "server"
+    ],
+    "operatingSystems": [],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ggml-org/llama.cpp/blob/v0.6.0/LICENSE",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      }
+    },
+    "maintenanceStatus": "active",
+    "targetScenario": {
+      "state": "known",
+      "value": "llama.cpp b12815؛ اصلاح خواندن بیش‌ازحد NVFP4 در CUDA",
+      "evidenceIds": [
+        "evidence:review1128-llama-cpp-b12815"
+      ]
+    },
+    "backendSummary": {
+      "state": "known",
+      "value": "llama.cpp",
+      "evidenceIds": [
+        "evidence:review1128-llama-cpp-b12815"
+      ]
+    },
+    "selectionCaveat": "پیش‌انتشار؛ اصلاح y_scale در MMQ و stream-k؛ شرط سخت‌افزاری NVFP4 همچنان برقرار است.",
+    "evidenceIds": [
+      "evidence:review1128-llama-cpp-b12815"
+    ],
+    "isLatest": false,
+    "documentedBackends": [
+      "llama.cpp"
+    ]
+  },
+  {
+    "id": "software-release:llama-cpp-b12812",
+    "productId": "software-product:llama-cpp",
+    "version": "b12812",
+    "releaseChannel": "prerelease",
+    "releasedOn": "2026-11-27",
+    "lastReviewedOn": "2026-11-28",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "server"
+    ],
+    "operatingSystems": [],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ggml-org/llama.cpp/blob/v0.6.0/LICENSE",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:llama-cpp-v0-6-0-license"
+        ]
+      }
+    },
+    "maintenanceStatus": "active",
+    "targetScenario": {
+      "state": "known",
+      "value": "llama.cpp b12812؛ اصلاح هم‌زمانی fusion در Metal",
+      "evidenceIds": [
+        "evidence:review1128-llama-cpp-b12812"
+      ]
+    },
+    "backendSummary": {
+      "state": "known",
+      "value": "llama.cpp",
+      "evidenceIds": [
+        "evidence:review1128-llama-cpp-b12812"
+      ]
+    },
+    "selectionCaveat": "پیش‌انتشار؛ جلوگیری از مسیریابی نامعین expert با بررسی همهٔ گره‌های fused؛ تأیید CUDA از این اصلاح نتیجه نمی‌شود.",
+    "evidenceIds": [
+      "evidence:review1128-llama-cpp-b12812"
+    ],
+    "isLatest": false,
+    "documentedBackends": [
+      "llama.cpp"
+    ]
   }
 ]

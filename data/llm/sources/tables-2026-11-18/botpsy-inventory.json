@@ -1,0 +1,87 @@
+{
+  "id": "qvac/BotPsy-0.8B",
+  "sha": "24561e9681643eaf807fc28b0875210cb17f89c1",
+  "createdAt": "2026-11-10T03:10:21.000Z",
+  "lastModified": "2026-11-11T06:25:11.000Z",
+  "safetensors": {
+    "parameters": {
+      "BF16": 852985920
+    },
+    "total": 852985920
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "52373fe24473b1aa44333d318f578ae6bf04b49b",
+      "size": 1570
+    },
+    {
+      "rfilename": "ATTRIBUTIONS.md",
+      "blobId": "b97391b7f5c2506d2d57101a0e4e9b123e39b2ab",
+      "size": 120449
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "3b8751e4532ccac636fc61ee673862cea1a8ca7e",
+      "size": 35273
+    },
+    {
+      "rfilename": "chat_template.jinja",
+      "blobId": "f93170cf133aa497f5c3e59982a49227fef3037a",
+      "size": 7791
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "d0cde32242f7a5136a43aa17add8dab0e531e22c",
+      "size": 2701
+    },
+    {
+      "rfilename": "generation_config.json",
+      "blobId": "fb98e5df99c5d7f1440253722a5c26a73ee76c07",
+      "size": 208
+    },
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "a8d39977ee062cce08211dcb8830fc3cc0110ef3",
+      "size": 1706030528,
+      "lfs": {
+        "sha256": "9a52e9fb1552e8592542e3de8104af9040b56c60644f5a9c2c270621a3b0ab48",
+        "size": 1706030528,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "processor_config.json",
+      "blobId": "33818c7f9e991ad735fd240209f4fa73e6c28c50",
+      "size": 1191
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "5520bfd2dd834ce386c1312c410fa71af56db5ad",
+      "size": 19989325,
+      "lfs": {
+        "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+        "size": 19989325,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "474e8f37cf89cb17231803bb0f4e1ef26f47d863",
+      "size": 1088
+    }
+  ],
+  "cardData": {
+    "license": "apache-2.0",
+    "language": [
+      "en"
+    ],
+    "license_name": null,
+    "license_link": "https://huggingface.co/qvac/BotPsy-0.8B/blob/main/LICENSE"
+  }
+}

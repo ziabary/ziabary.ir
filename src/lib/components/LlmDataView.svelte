@@ -58,6 +58,8 @@
   let selectedColumns: string[] | null = null;
   let activeMatrix: Record<string, string> = {};
   let appliedPresentation = '';
+  let catalogRowLimit = 50;
+  let appliedCatalogResult = '';
   $: if (appliedPresentation !== (config.layoutKey ?? config.presentation ?? '')) {
     selectedColumns = null; expanded = []; activeMatrix = {};
     appliedPresentation = config.layoutKey ?? config.presentation ?? '';
@@ -77,6 +79,12 @@
   $: apiProviders = [...new Set(apiModels.map(model => model.provider))].sort();
   $: apiMatches = config.id==='model-catalog' ? apiModels.filter(m=>(!apiProvider || m.provider===apiProvider) && (!query.trim()||`${m.name} ${m.id} ${m.provider} ${m.snapshot}`.toLowerCase().includes(query.trim().toLowerCase()))):[];
   $: visibleRows = sortLlmRows(filteredRows, sortKey, sortDirection);
+  $: catalogResult = `${sortKey}:${sortDirection}:${visibleRows.map(row => row.id).join('|')}`;
+  $: if (catalogResult !== appliedCatalogResult) {
+    catalogRowLimit = 50;
+    appliedCatalogResult = catalogResult;
+  }
+  $: renderedRows = config.id === 'model-catalog' ? visibleRows.slice(0, catalogRowLimit) : visibleRows;
   $: comparedRows = rows.filter((row) => selectedIds.includes(row.id));
   $: activePreset = config.presets?.find((item) => item.id === presetId);
   $: routeState = `${config.id}:${presetId}:${resetKey}`;
@@ -219,6 +227,9 @@
     </div>
   </header>
   {@render controlsContent?.()}
+  {#if config.id === 'model-catalog'}
+    <p class="gpu-advice-note">{t('gpuAdvice.policy')}</p>
+  {/if}
 
   {#if activePreset}
     <p class="preset-note"><b>{t('LlmDataView.0920')}</b> {activePreset.label}</p>
@@ -369,7 +380,7 @@
         </tr>
       </thead>
       <tbody>
-        {#each visibleRows as row (row.id)}
+        {#each renderedRows as row (row.id)}
           <tr class:selected={selectedIds.includes(row.id)} data-row-id={row.id}>
             <td class="pick"><input type="checkbox" checked={selectedIds.includes(row.id)} aria-label={t('LlmDataView.0960', row.label)} on:change={() => toggleCompare(row)} /></td>
             <td class="detail"><button type="button" class:open={expanded.includes(row.id)} aria-expanded={row.modelId && !row.inlineDetails ? undefined : expanded.includes(row.id)} aria-haspopup={row.modelId && !row.inlineDetails ? 'dialog' : undefined} aria-label={t('LlmDataView.0961', row.label)} title={t('LlmDataView.0962')} on:click={() => row.modelId && onOpenModel && !row.inlineDetails ? onOpenModel(row.modelId) : toggleExpanded(row.id)}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></svg></button></td>
@@ -449,6 +460,15 @@
       </tbody>
     </table>
   </div>
+  {#if config.id === 'model-catalog' && visibleRows.length > 50}
+    <div class="catalog-more">
+      <p aria-live="polite">{t('gpuAdvice.rowsShown', numbers.format(renderedRows.length), numbers.format(visibleRows.length))}</p>
+      {#if renderedRows.length < visibleRows.length}
+        <button type="button" on:click={() => catalogRowLimit += 50}>{t('gpuAdvice.showMore')}</button>
+        <button type="button" on:click={() => catalogRowLimit = visibleRows.length}>{t('gpuAdvice.showAll')}</button>
+      {/if}
+    </div>
+  {/if}
   {#if config.compact}<p class="missing-key">{t('LlmDataView.0973')}</p>{/if}
 </section>
 
@@ -501,6 +521,8 @@
 {/snippet}
 
 <style>
+  .catalog-more{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-block:14px;font-size:14px}.catalog-more p{margin:0}.catalog-more button{padding:8px 14px;border:1px solid var(--line);border-radius:6px;background:var(--soft);color:var(--ink);font:inherit;cursor:pointer}
+  .gpu-advice-note{padding:14px 16px;border-inline-start:3px solid var(--teal);background:var(--soft);color:var(--muted);font-size:14px;line-height:1.9}
 .api-models{margin-block:16px;padding:16px;border:1px solid var(--line);border-radius:8px}.api-models article{padding-block:12px;border-top:1px solid var(--line)}.api-models p{font-size:14px;line-height:1.8}.api-models summary{cursor:pointer;font-weight:700}
   .api-provider-filter{display:grid;gap:5px;max-width:260px;margin:14px 0;color:var(--muted);font-size:12px}
   .api-provider-filter select{min-height:38px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);font:inherit}

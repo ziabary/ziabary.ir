@@ -1,0 +1,8 @@
+{
+  "tag_name": "v0.40.19",
+  "html_url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+  "published_at": "2026-11-26T17:52:02Z",
+  "prerelease": false,
+  "draft": false,
+  "body": "## What's Changed\r\n* inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in https://github.com/ollama/ollama/pull/19881\r\n* mlxrunner: compact Engram history buffers by @pdevine in https://github.com/ollama/ollama/pull/19913\r\n* bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19917\r\n\r\n\r\n**Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.18...v0.40.19-rc0"
+}

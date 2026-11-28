@@ -8308,5 +8308,256 @@
       "evidence:tables1108-parse-card",
       "evidence:tables1108-parse-files"
     ]
+  },
+  {
+    "id": "model-use:meituan-longcat-2-5:coding-assistant",
+    "modelVersionId": "model:meituan-longcat-2-5",
+    "applicationId": "coding-assistant",
+    "role": "coding",
+    "summary": "کدنویسی و عامل‌های چندوجهی",
+    "description": "مدل چندوجهی MoE با ۱٫۶ تریلیون پارامتر کل و حدود ۴۸ میلیارد پارامتر فعال؛ برای کدنویسی و کارهای عامل‌محور طولانی عرضه شده است.",
+    "distinguishingFeature": "مسیر مستند W4A4 روی Atlas A2 با شاخهٔ longcat-2.5-npu از SGLang-FluentLLM است.",
+    "conditions": [],
+    "basis": "publisher-summary",
+    "evidenceIds": [
+      "evidence:atlas1118-meituan-longcat-2-5-card",
+      "evidence:atlas1118-longcat-npu"
+    ]
+  },
+  {
+    "id": "model-use:meituan-longcat-2-5:agents-tools",
+    "modelVersionId": "model:meituan-longcat-2-5",
+    "applicationId": "agents-tools",
+    "role": "vision",
+    "summary": "کدنویسی و عامل‌های چندوجهی",
+    "description": "مدل چندوجهی MoE با ۱٫۶ تریلیون پارامتر کل و حدود ۴۸ میلیارد پارامتر فعال؛ برای کدنویسی و کارهای عامل‌محور طولانی عرضه شده است.",
+    "distinguishingFeature": "مسیر مستند W4A4 روی Atlas A2 با شاخهٔ longcat-2.5-npu از SGLang-FluentLLM است.",
+    "conditions": [],
+    "basis": "publisher-summary",
+    "evidenceIds": [
+      "evidence:atlas1118-meituan-longcat-2-5-card",
+      "evidence:atlas1118-longcat-npu"
+    ]
+  },
+  {
+    "id": "model-use:meituan-longcat-2-5:document-vision",
+    "modelVersionId": "model:meituan-longcat-2-5",
+    "applicationId": "document-vision",
+    "role": "vision",
+    "summary": "کدنویسی و عامل‌های چندوجهی",
+    "description": "مدل چندوجهی MoE با ۱٫۶ تریلیون پارامتر کل و حدود ۴۸ میلیارد پارامتر فعال؛ برای کدنویسی و کارهای عامل‌محور طولانی عرضه شده است.",
+    "distinguishingFeature": "مسیر مستند W4A4 روی Atlas A2 با شاخهٔ longcat-2.5-npu از SGLang-FluentLLM است.",
+    "conditions": [],
+    "basis": "publisher-summary",
+    "evidenceIds": [
+      "evidence:atlas1118-meituan-longcat-2-5-card",
+      "evidence:atlas1118-longcat-npu"
+    ]
+  },
+  {
+    "id": "model-use:meituan-longcat-2-5:reasoning-analysis",
+    "modelVersionId": "model:meituan-longcat-2-5",
+    "applicationId": "reasoning-analysis",
+    "role": "vision",
+    "summary": "کدنویسی و عامل‌های چندوجهی",
+    "description": "مدل چندوجهی MoE با ۱٫۶ تریلیون پارامتر کل و حدود ۴۸ میلیارد پارامتر فعال؛ برای کدنویسی و کارهای عامل‌محور طولانی عرضه شده است.",
+    "distinguishingFeature": "مسیر مستند W4A4 روی Atlas A2 با شاخهٔ longcat-2.5-npu از SGLang-FluentLLM است.",
+    "conditions": [],
+    "basis": "publisher-summary",
+    "evidenceIds": [
+      "evidence:atlas1118-meituan-longcat-2-5-card",
+      "evidence:atlas1118-longcat-npu"
+    ]
+  },
+  {
+    "id": "model-use:nvidia-nemotron-3-5-transcribe-30b-a4b:text-work",
+    "modelVersionId": "model:nvidia-nemotron-3-5-transcribe-30b-a4b",
+    "applicationId": "text-work",
+    "role": "structured-output",
+    "summary": "رونویسی ضبط و تفکیک گوینده",
+    "description": "مدل تخصصی رونویسی ضبط و تفکیک گوینده با ۳۴ میلیارد پارامتر کل و حدود ۴٫۳ میلیارد فعال، با احتساب رمزگذار صوت؛ ورودی صوت و متن را به متن تبدیل می‌کند.",
+    "distinguishingFeature": "ضبط تا یک ساعت و زمینهٔ ۶۵٬۵۳۶ توکنی؛ اندازهٔ 30B در نام، کل وزن‌های مدل را نشان نمی‌دهد.",
+    "conditions": [],
+    "basis": "publisher-summary",
+    "evidenceIds": [
+      "evidence:atlas1118-nvidia-nemotron-3-5-transcribe-30b-a4b-card"
+    ]
+  },
+  {
+    "id": "model-use:qvac-botpsy-0-8b:agents-tools",
+    "modelVersionId": "model:qvac-botpsy-0-8b",
+    "applicationId": "agents-tools",
+    "role": "tool-use",
+    "summary": "فراخوانی ابزار در کارهای سبک",
+    "description": "مدل متنی کوچک برای فراخوانی ابزار، بر پایهٔ Qwen3.5-0.8B؛ خروجی ابزار را با قالب Qwen3.5 XML تولید می‌کند.",
+    "distinguishingFeature": "قالب پیش‌فرض غیرتفکری است، اما مدل در حالت enable_thinking=True آموزش و ارزیابی شده است.",
+    "conditions": [],
+    "basis": "publisher-summary",
+    "evidenceIds": [
+      "evidence:atlas1118-qvac-botpsy-0-8b-card"
+    ]
+  },
+  {
+    "id": "model-use:thinkingmachines-inkling-2-mini:coding-assistant",
+    "modelVersionId": "model:thinkingmachines-inkling-2-mini",
+    "applicationId": "coding-assistant",
+    "role": "coding",
+    "summary": "کدنویسی، ابزار و بینایی",
+    "description": "مدل چندوجهی MoE با ۲۶٫۴ میلیارد پارامتر ذخیره‌شده؛ لایه‌های میانی سه بار با وزن مشترک اجرا می‌شوند.",
+    "distinguishingFeature": "۳٫۴ میلیارد پارامتر فعال؛ با تکرار لایه‌ها، محاسبهٔ مؤثر فعال ۵٫۴ میلیارد است. وزن اصلی مخلوط NVFP4 و MXFP8 است، نه BF16.",
+    "conditions": [],
+    "basis": "publisher-summary",
+    "evidenceIds": [
+      "evidence:review1124-thinkingmachines-inkling-2-mini"
+    ]
+  },
+  {
+    "id": "model-use:thinkingmachines-inkling-2-mini:agents-tools",
+    "modelVersionId": "model:thinkingmachines-inkling-2-mini",
+    "applicationId": "agents-tools",
+    "role": "tool-use",
+    "summary": "کدنویسی، ابزار و بینایی",
+    "description": "مدل چندوجهی MoE با ۲۶٫۴ میلیارد پارامتر ذخیره‌شده؛ لایه‌های میانی سه بار با وزن مشترک اجرا می‌شوند.",
+    "distinguishingFeature": "۳٫۴ میلیارد پارامتر فعال؛ با تکرار لایه‌ها، محاسبهٔ مؤثر فعال ۵٫۴ میلیارد است. وزن اصلی مخلوط NVFP4 و MXFP8 است، نه BF16.",
+    "conditions": [],
+    "basis": "publisher-summary",
+    "evidenceIds": [
+      "evidence:review1124-thinkingmachines-inkling-2-mini"
+    ]
+  },
+  {
+    "id": "model-use:thinkingmachines-inkling-2-mini:document-vision",
+    "modelVersionId": "model:thinkingmachines-inkling-2-mini",
+    "applicationId": "document-vision",
+    "role": "vision",
+    "summary": "کدنویسی، ابزار و بینایی",
+    "description": "مدل چندوجهی MoE با ۲۶٫۴ میلیارد پارامتر ذخیره‌شده؛ لایه‌های میانی سه بار با وزن مشترک اجرا می‌شوند.",
+    "distinguishingFeature": "۳٫۴ میلیارد پارامتر فعال؛ با تکرار لایه‌ها، محاسبهٔ مؤثر فعال ۵٫۴ میلیارد است. وزن اصلی مخلوط NVFP4 و MXFP8 است، نه BF16.",
+    "conditions": [],
+    "basis": "publisher-summary",
+    "evidenceIds": [
+      "evidence:review1124-thinkingmachines-inkling-2-mini"
+    ]
+  },
+  {
+    "id": "model-use:thinkingmachines-inkling-2-mini:reasoning-analysis",
+    "modelVersionId": "model:thinkingmachines-inkling-2-mini",
+    "applicationId": "reasoning-analysis",
+    "role": "reasoning",
+    "summary": "کدنویسی، ابزار و بینایی",
+    "description": "مدل چندوجهی MoE با ۲۶٫۴ میلیارد پارامتر ذخیره‌شده؛ لایه‌های میانی سه بار با وزن مشترک اجرا می‌شوند.",
+    "distinguishingFeature": "۳٫۴ میلیارد پارامتر فعال؛ با تکرار لایه‌ها، محاسبهٔ مؤثر فعال ۵٫۴ میلیارد است. وزن اصلی مخلوط NVFP4 و MXFP8 است، نه BF16.",
+    "conditions": [],
+    "basis": "publisher-summary",
+    "evidenceIds": [
+      "evidence:review1124-thinkingmachines-inkling-2-mini"
+    ]
+  },
+  {
+    "id": "model-use:tencent-hy4-flash:coding-assistant",
+    "modelVersionId": "model:tencent-hy4-flash",
+    "applicationId": "coding-assistant",
+    "role": "coding",
+    "summary": "استدلال و عامل‌های چندوجهی",
+    "description": "مدل چندوجهی با ۲۲۰ میلیارد پارامتر کل، شامل حدود ۶۴ میلیارد پارامتر Engram، و حدود ۱۲ میلیارد فعال در هر توکن.",
+    "distinguishingFeature": "نسخهٔ اصلی BF16 و نسخهٔ FP8 جدا هستند؛ نمونه‌های ناشر برای FP8 از تقسیم مدل روی هشت GPU استفاده می‌کنند.",
+    "conditions": [],
+    "basis": "publisher-summary",
+    "evidenceIds": [
+      "evidence:review1124-tencent-hy4-flash"
+    ]
+  },
+  {
+    "id": "model-use:tencent-hy4-flash:agents-tools",
+    "modelVersionId": "model:tencent-hy4-flash",
+    "applicationId": "agents-tools",
+    "role": "tool-use",
+    "summary": "استدلال و عامل‌های چندوجهی",
+    "description": "مدل چندوجهی با ۲۲۰ میلیارد پارامتر کل، شامل حدود ۶۴ میلیارد پارامتر Engram، و حدود ۱۲ میلیارد فعال در هر توکن.",
+    "distinguishingFeature": "نسخهٔ اصلی BF16 و نسخهٔ FP8 جدا هستند؛ نمونه‌های ناشر برای FP8 از تقسیم مدل روی هشت GPU استفاده می‌کنند.",
+    "conditions": [],
+    "basis": "publisher-summary",
+    "evidenceIds": [
+      "evidence:review1124-tencent-hy4-flash"
+    ]
+  },
+  {
+    "id": "model-use:tencent-hy4-flash:document-vision",
+    "modelVersionId": "model:tencent-hy4-flash",
+    "applicationId": "document-vision",
+    "role": "vision",
+    "summary": "استدلال و عامل‌های چندوجهی",
+    "description": "مدل چندوجهی با ۲۲۰ میلیارد پارامتر کل، شامل حدود ۶۴ میلیارد پارامتر Engram، و حدود ۱۲ میلیارد فعال در هر توکن.",
+    "distinguishingFeature": "نسخهٔ اصلی BF16 و نسخهٔ FP8 جدا هستند؛ نمونه‌های ناشر برای FP8 از تقسیم مدل روی هشت GPU استفاده می‌کنند.",
+    "conditions": [],
+    "basis": "publisher-summary",
+    "evidenceIds": [
+      "evidence:review1124-tencent-hy4-flash"
+    ]
+  },
+  {
+    "id": "model-use:tencent-hy4-flash:reasoning-analysis",
+    "modelVersionId": "model:tencent-hy4-flash",
+    "applicationId": "reasoning-analysis",
+    "role": "reasoning",
+    "summary": "استدلال و عامل‌های چندوجهی",
+    "description": "مدل چندوجهی با ۲۲۰ میلیارد پارامتر کل، شامل حدود ۶۴ میلیارد پارامتر Engram، و حدود ۱۲ میلیارد فعال در هر توکن.",
+    "distinguishingFeature": "نسخهٔ اصلی BF16 و نسخهٔ FP8 جدا هستند؛ نمونه‌های ناشر برای FP8 از تقسیم مدل روی هشت GPU استفاده می‌کنند.",
+    "conditions": [],
+    "basis": "publisher-summary",
+    "evidenceIds": [
+      "evidence:review1124-tencent-hy4-flash"
+    ]
+  },
+  {
+    "id": "model-use:tencent-omnievie-4b:enterprise-rag",
+    "modelVersionId": "model:tencent-omnievie-4b",
+    "applicationId": "enterprise-rag",
+    "role": "retrieval",
+    "summary": "بازیابی چندبرداری متن و سند تصویری",
+    "description": "مدل بازیابی چندوجهی و چندبرداری Tencent با ۴٫۵۴ میلیارد پارامتر؛ متن، تصویر و ویدئو را به بردارهای قابل بازیابی تبدیل می‌کند.",
+    "distinguishingFeature": "خروجی کامل ۲۰۴۸بُعدی و حالت فشردهٔ چندبرداری جدا هستند؛ اندازهٔ ایندکس سند، حافظهٔ GPU مدل نیست.",
+    "conditions": [
+      "قالب query/document و مسیر اختصاصی همین بسته را رعایت کنید."
+    ],
+    "basis": "editorial-analysis",
+    "evidenceIds": [
+      "evidence:review1128-tencent-omnievie-4b-card",
+      "evidence:review1128-tencent-omnievie-4b-inventory"
+    ]
+  },
+  {
+    "id": "model-use:tencent-wepocketmodel-1-0-2b:enterprise-rag",
+    "modelVersionId": "model:tencent-wepocketmodel-1-0-2b",
+    "applicationId": "enterprise-rag",
+    "role": "retrieval",
+    "summary": "تولید، embedding و تصمیم روی دستگاه",
+    "description": "مدل چندوجهی 2B Tencent برای تولید متن، embedding و تصمیم ساختاریافته روی دستگاه؛ بستهٔ MLX مستقل با وزن اصلی یکی نیست.",
+    "distinguishingFeature": "سه خانوادهٔ قابلیت در یک مدل؛ بستهٔ MLX شامل runtime اختصاصی Apple Silicon است.",
+    "conditions": [
+      "قالب query/document و مسیر اختصاصی همین بسته را رعایت کنید."
+    ],
+    "basis": "editorial-analysis",
+    "evidenceIds": [
+      "evidence:review1128-tencent-wepocketmodel-1-0-2b-card",
+      "evidence:review1128-tencent-wepocketmodel-1-0-2b-inventory"
+    ]
+  },
+  {
+    "id": "model-use:tencent-wepocketmodel-1-0-4b:enterprise-rag",
+    "modelVersionId": "model:tencent-wepocketmodel-1-0-4b",
+    "applicationId": "enterprise-rag",
+    "role": "retrieval",
+    "summary": "تولید، embedding و تصمیم روی دستگاه",
+    "description": "مدل چندوجهی 4B Tencent برای تولید متن، embedding و تصمیم ساختاریافته روی دستگاه؛ بستهٔ MLX مستقل با وزن اصلی یکی نیست.",
+    "distinguishingFeature": "سه خانوادهٔ قابلیت در یک مدل؛ بستهٔ MLX شامل runtime اختصاصی Apple Silicon است.",
+    "conditions": [
+      "قالب query/document و مسیر اختصاصی همین بسته را رعایت کنید."
+    ],
+    "basis": "editorial-analysis",
+    "evidenceIds": [
+      "evidence:review1128-tencent-wepocketmodel-1-0-4b-card",
+      "evidence:review1128-tencent-wepocketmodel-1-0-4b-inventory"
+    ]
   }
 ]

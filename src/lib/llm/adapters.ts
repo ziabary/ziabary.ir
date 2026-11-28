@@ -1,5 +1,6 @@
 import { createLlmGuide } from './guide';
 import { createLlmPresentation } from './presentation';
+import { createCatalogGpuRecommendations } from './gpu-recommendations';
 import type {
   Datum,
   DeploymentConfiguration,
@@ -19,6 +20,7 @@ export function createLlmAdapters(i18n: LlmI18n) {
 const { t, locale, numberFormat } = i18n;
 const { applications, guideParameterBands } = createLlmGuide(i18n);
 const { llmLabel, sourceDateValue, sourceDateRange } = createLlmPresentation(i18n);
+const gpuRecommendations = createCatalogGpuRecommendations(i18n);
 const numbers = new Intl.NumberFormat(numberFormat, { maximumFractionDigits: 3 });
 const unknown = (reason: 'unknown' | 'not-measured' | 'not-applicable' = 'unknown', note?: string): ViewValue => ({
   state: reason,
@@ -191,10 +193,13 @@ function adaptModelCatalog(repository: LlmGuideRepository): LlmViewRow[] {
     const evidenceIds = [...new Set([...(family?.evidenceIds ?? []), ...model.evidenceIds, ...evaluations.flatMap(item => item.evidenceIds), ...repository.artifacts.filter((artifact) => artifact.modelVersionId === model.id).flatMap((artifact) => artifact.evidenceIds)])];
     const uses = repository.applicationAssessments.filter(item => item.modelVersionId === model.id && !item.artifactId && documentedAssessmentValue(item, repository).state === 'known');
     const modalities = model.dependency ? unknown('not-applicable') : known(`${model.inputModalities.map(llmLabel).join(t('adapters.0184'))} ← ${model.outputModalities.map(value => value === 'embedding' ? t('adapters.0210') : llmLabel(value)).join(t('adapters.0184'))}`, undefined, undefined, undefined, model.evidenceIds);
+    const gpuAdvice = gpuRecommendations.cells(repository, model);
+    evidenceIds.push(...Object.values(gpuAdvice).flatMap(value => value.evidenceIds ?? []).filter(id => !evidenceIds.includes(id as EvidenceId)) as EvidenceId[]);
     return {
       id: model.id, label: model.exactName,
       searchText: [model.id, model.exactName, model.version, model.publisher, family?.name, ...(model.aliases ?? []), ...uses.map(item => item.summary)].join(' '),
       cells: {
+        ...gpuAdvice,
         model: known(model.exactName, model.exactName, undefined, undefined, model.evidenceIds),
         'family-publisher': known(`${family?.name ?? t('adapters.0179')} · ${model.publisher}`, family?.name ?? model.publisher, undefined, undefined, evidenceIds),
         'kind-stage': known(dependency ?? `${model.kind === 'embedding' && isMultimodal(model) ? t('model-kind.multimodal-embedding') : llmLabel(model.kind)}${model.stage !== 'other' ? ' · ' + llmLabel(model.stage) : ''}`, `${model.kind}|${model.stage}`),
@@ -208,6 +213,7 @@ function adaptModelCatalog(repository: LlmGuideRepository): LlmViewRow[] {
         review: known(llmLabel(model.releaseStatus), model.releaseStatus)
       },
       facets: {
+        'gpu-advice': gpuAdvice['gpu-status'],
         family: known(family?.name ?? model.familyId, family?.name ?? model.familyId),
         'model-version': known(`${model.exactName} · ${model.version.slice(0, 12)}`, model.version),
         publisher: known(model.publisher, model.publisher), 'model-kind': modelKindFacet(model),
@@ -225,6 +231,7 @@ function adaptModelCatalog(repository: LlmGuideRepository): LlmViewRow[] {
         'last-reviewed': sourceDateValue(model.lastReviewedOn), 'released-on': sourceDateValue(model.releasedOn, model.evidenceIds)
       },
       details: {
+        ...gpuAdvice,
         'model-id': copyValue(model.id), revision: copyValue(model.version),
         'kind-stage': known(dependency ?? `${llmLabel(model.kind)}${model.stage !== 'other' ? ' · ' + llmLabel(model.stage) : ''}`),
         lineage: list([dependency, model.baseModelId ? t('adapters.0216', model.baseModelId) : undefined, model.distilledFromModelId ? t('adapters.0217', model.distilledFromModelId) : undefined]),
@@ -926,6 +933,24 @@ function validateLlmRepository(repository: LlmGuideRepository) {
       if (!run.href.startsWith('https://') || !run.engine.trim() || !run.label.trim() || !run.evidenceIds.length ||
         (run.instructions !== undefined && !run.instructions.trim()) || run.conditions.some(condition => !condition.trim())) errors.push(`${profile.id} incomplete run path`);
       for (const id of run.evidenceIds) requireRef(errors, profile.id, 'runGuide.evidence', id, sets.evidence);
+    }
+    if (profile.gpuMemory) {
+      const geometry = profile.gpuMemory;
+      if (geometry.revision !== model?.version || !/^[a-f0-9]{40}$/.test(geometry.revision)
+        || ![geometry.contextLimitTokens, geometry.attentionLayers, geometry.kvHeads, geometry.headDim].every(value => Number.isSafeInteger(value) && value > 0)
+        || !Number.isSafeInteger(geometry.recurrentStateBytes) || geometry.recurrentStateBytes < 0
+        || !geometry.evidenceIds.length) errors.push(`${profile.id} invalid GPU cache geometry`);
+      for (const id of geometry.evidenceIds) requireRef(errors, profile.id, 'gpuMemory.evidence', id, sets.evidence);
+    }
+    for (const config of profile.gpuConfigurations ?? []) {
+      if (![config.count, config.contextTokens, config.activeSequences].every(value => Number.isSafeInteger(value) && value > 0)
+        || !config.gpuId || !config.precision || !config.engine || !config.href.startsWith('https://') || !config.evidenceIds.length) errors.push(`${profile.id} invalid publisher GPU configuration`);
+      for (const id of config.evidenceIds) requireRef(errors, profile.id, 'gpuConfiguration.evidence', id, sets.evidence);
+    }
+    if (profile.gpuMemoryRecommendation) {
+      const floor = profile.gpuMemoryRecommendation;
+      if (!Number.isFinite(floor.perDeviceGB) || floor.perDeviceGB <= 0 || !floor.evidenceIds.length) errors.push(`${profile.id} invalid publisher memory recommendation`);
+      for (const id of floor.evidenceIds) requireRef(errors, profile.id, 'gpuMemoryRecommendation.evidence', id, sets.evidence);
     }
   }
   for (const model of repository.models) {

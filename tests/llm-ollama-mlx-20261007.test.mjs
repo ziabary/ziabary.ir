@@ -51,7 +51,7 @@ test('localized version/backend filters and scoped deployment rows expose MLX wi
     assert.doesNotMatch(current.cells['research-condition'].display,/rc0/);
     const config = views.llmViewConfigs.find(v=>v.id==='software-products');
     assert.deepEqual(filters.filterLlmRows(rows,config.filters,{'software-version':'v0.40.2'},'').map(r=>r.id),[id]);
-    assert.equal(filters.filterLlmRows(rows,config.filters,{'software-version':'v0.34.0'},'').length,0);
+    assert.deepEqual(filters.filterLlmRows(rows,config.filters,{'software-version':'v0.34.0'},'').map(r=>r.id), ['software-release:vllm-v0-34-0']);
     assert.ok(filters.filterLlmRows(rows,config.filters,{backend:'MLX'},'').some(r=>r.id===id));
     const routes = researchViews.compatibilityRows(researchRepo);
     assert.equal(new Set(routes.map(r=>r.id)).size,routes.length);

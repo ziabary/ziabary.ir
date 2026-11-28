@@ -1,0 +1,79 @@
+{
+  "architectures": [
+    "KananaVDecideModel"
+  ],
+  "model_type": "kanana_v_decide",
+  "auto_map": {
+    "AutoConfig": "configuration_kanana_v_decide.KananaVDecideConfig",
+    "AutoModel": "modeling_kanana_v_decide.KananaVDecideModel"
+  },
+  "custom_pipelines": {
+    "decision": {
+      "impl": "pipeline_kanana_v_decide.KananaVDecidePipeline",
+      "pt": [
+        "AutoModel"
+      ],
+      "type": "text"
+    }
+  },
+  "dtype": "bfloat16",
+  "text_config": {
+    "model_type": "kanana_v_decide_text",
+    "vocab_size": 128256,
+    "hidden_size": 2560,
+    "intermediate_size": 8192,
+    "num_hidden_layers": 32,
+    "num_attention_heads": 32,
+    "num_key_value_heads": 8,
+    "head_dim": 128,
+    "hidden_act": "silu",
+    "max_position_embeddings": 32768,
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "factor": 40.0,
+      "mrope_interleaved": true,
+      "mrope_section": [
+        24,
+        20,
+        20
+      ],
+      "original_max_position_embeddings": 4096,
+      "rope_theta": 10000,
+      "rope_type": "yarn"
+    },
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "initializer_range": 0.02,
+    "pad_token_id": 128001
+  },
+  "vision_config": {
+    "model_type": "kanana_v_decide_vision",
+    "depth": 27,
+    "hidden_size": 1152,
+    "hidden_act": "gelu_pytorch_tanh",
+    "intermediate_size": 4304,
+    "num_heads": 16,
+    "in_channels": 3,
+    "patch_size": 16,
+    "spatial_merge_size": 2,
+    "temporal_patch_size": 2,
+    "out_hidden_size": 2560,
+    "num_position_embeddings": 2304,
+    "deepstack_visual_indexes": [],
+    "gated_attention": true,
+    "initializer_range": 0.02
+  },
+  "image_token_id": 128020,
+  "video_token_id": 128021,
+  "vision_start_token_id": 128017,
+  "vision_end_token_id": 128018,
+  "tie_word_embeddings": false,
+  "embedding_dimension": 2560,
+  "decision_temperature": 0.056139365295102696,
+  "renderer": "kanana-v-decide",
+  "max_length": 20480,
+  "truncate_inputs": true,
+  "truncate_question_candidates": true,
+  "show_criteria": true,
+  "transformers_version": "5.5.3"
+}

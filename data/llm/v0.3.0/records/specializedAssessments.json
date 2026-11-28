@@ -664,5 +664,24 @@
       "evidence:tables1024-nvidia-nemotron-3-5-rerank-8b-bf16-files",
       "evidence:tables1024-nvidia-nemotron-3-5-rerank-8b-bf16-config"
     ]
+  },
+  {
+    "id": "specialized-assessment:tencent-omnievie-4b",
+    "modelVersionId": "model:tencent-omnievie-4b",
+    "modelRevision": "bb026e67fd4600b737088903df736817a45d2e50",
+    "kind": "embedding",
+    "applicationId": "enterprise-rag",
+    "metricName": "nDCG@10 (planned evaluation; unmeasured)",
+    "metricValue": {
+      "state": "not-measured"
+    },
+    "metricUnit": "score",
+    "workloadId": "workload:tencent-omnievie-4b-retrieval-pending",
+    "limitations": [
+      "خروجی چندبرداری است؛ حافظهٔ ایندکس به تعداد بردار هر سند و حالت فشرده‌سازی وابسته است، نه فقط بُعد ۲۰۴۸. کیفیت فارسی آزموده نشده است."
+    ],
+    "evidenceIds": [
+      "evidence:review1128-tencent-omnievie-4b-card"
+    ]
   }
 ]

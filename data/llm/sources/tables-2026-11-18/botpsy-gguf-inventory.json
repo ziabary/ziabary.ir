@@ -1,0 +1,67 @@
+{
+  "id": "qvac/BotPsy-0.8B-GGUFs",
+  "sha": "17bb36aa29c58fcde8e321aaaad3f2f7372aa655",
+  "createdAt": "2026-11-10T03:10:22.000Z",
+  "lastModified": "2026-11-11T06:25:15.000Z",
+  "safetensors": null,
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "665e4f92bab8e981b279557143ac96cf8b5e8a72",
+      "size": 1700
+    },
+    {
+      "rfilename": "ATTRIBUTIONS.md",
+      "blobId": "b97391b7f5c2506d2d57101a0e4e9b123e39b2ab",
+      "size": 120449
+    },
+    {
+      "rfilename": "LICENSE",
+      "blobId": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "0a6b855bbde816eee211caa599afa98336f2f546",
+      "size": 33362
+    },
+    {
+      "rfilename": "botpsy-0.8b-bf16.gguf",
+      "blobId": "d04496309374b73e794954b28825243ada747f82",
+      "size": 1516744160,
+      "lfs": {
+        "sha256": "a7f6b3b4e5c0c15e8b3caaf7b3814596c6d79251ca047f874d9a682e9a5127e8",
+        "size": 1516744160,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "botpsy-0.8b-q4_k_m-imat.gguf",
+      "blobId": "3d1ed7d5c53574af65b7014a83a3de41cc0947cb",
+      "size": 529296960,
+      "lfs": {
+        "sha256": "482db2dfdbc8ab7db3d3216fd8ef071d7381dd8547aff9933bc03312839d4d83",
+        "size": 529296960,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "botpsy-0.8b-q8_0.gguf",
+      "blobId": "d921ef84cf8c1b1e56fb21fdcb52bf0419391316",
+      "size": 811843040,
+      "lfs": {
+        "sha256": "3ad45ab73cc5a45a200cda373f9cf7262741cc005b6e32b3a6221cb0c28e06be",
+        "size": 811843040,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "cardData": {
+    "license": "apache-2.0",
+    "language": [
+      "en"
+    ],
+    "license_name": null,
+    "license_link": "https://huggingface.co/qvac/BotPsy-0.8B-GGUFs/blob/main/LICENSE"
+  }
+}

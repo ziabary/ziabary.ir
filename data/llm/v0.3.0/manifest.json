@@ -1,6 +1,6 @@
 {
   "version": "0.3.0",
-  "asOf": "2026-11-08",
+  "asOf": "2026-11-28",
   "repository": "repository.json",
   "supplement": "data/llm/v0.2.0/data",
   "sourceArchive": "ziabary-llm-data-upgrade-v0.3.0.zip",
@@ -219,5 +219,34 @@
       "software-release:llama-cpp-b12065"
     ],
     "runtimeTested": false
+  },
+  "update20261118": {
+    "models": [
+      "model:meituan-longcat-2-5",
+      "model:nvidia-nemotron-3-5-transcribe-30b-a4b",
+      "model:qvac-botpsy-0-8b"
+    ],
+    "runtimeReleases": 6,
+    "preservedModel": "model:mistral-large-4-1t-a52b",
+    "sourceDirectory": "../sources/tables-2026-11-18"
+  },
+  "runtime20261119": {
+    "softwareReleases": [
+      "software-release:llama-cpp-b12529",
+      "software-release:llama-cpp-b12502",
+      "software-release:llama-cpp-b12531"
+    ],
+    "runtimeTested": false,
+    "memoryEstimateChanged": false,
+    "hardwareChanged": false,
+    "scope": "Recurrent-state NaN reset; V100 quantized MoE prompt-processing kernel selection; VoxCPM2 mtmd support. Development prereleases; stable selection preserved."
+  },
+  "tables20261128": {
+    "modelsAdded": 3,
+    "softwareReleasesAdded": 6,
+    "sourceDirectory": "../sources/tables-2026-11-28",
+    "nativeCacheGeometries": 60,
+    "runtimeTested": false,
+    "scope": "Per-model GPU advice; text-only KV and GDN state estimates, separate weight-capacity screens and publisher configurations; stable defaults retained."
   }
 }

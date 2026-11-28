@@ -1,12 +1,12 @@
 import serverRecordsContent from '../../data/servers/records.json';
 import serverGpuProfilesContent from '../../data/servers/gpu-profiles.json';
 import serverLastReviewedContent from '../../data/servers/reviewed.json';
-export type ServerVendor = 'Dell' | 'HPE' | 'Lenovo' | 'Supermicro' | 'GIGABYTE' | 'ASUS' | 'ASRock Rack' | 'Fujitsu' | 'QCT' | 'NVIDIA' | 'Microsoft' | 'HP' | 'MSI' | 'Huawei' | 'GMKtec' | 'Minisforum' | 'AMD';
+export type ServerVendor = 'Dell' | 'HPE' | 'Lenovo' | 'Supermicro' | 'GIGABYTE' | 'ASUS' | 'ASRock Rack' | 'Fujitsu' | 'QCT' | 'NVIDIA' | 'Microsoft' | 'HP' | 'MSI' | 'Huawei' | 'GMKtec' | 'Minisforum' | 'AMD' | 'Google Cloud';
 export type ServerStatus = 'current' | 'legacy' | 'announced';
 export type AcceleratorForm = 'pcie-card' | 'integrated';
 export type CardCooling = 'passive' | 'active' | 'liquid';
 export type SystemCooling = 'air' | 'dlc' | 'liquid-air';
-export type GpuTopology = 'direct' | 'switched' | 'baseboard';
+export type GpuTopology = 'direct' | 'switched' | 'baseboard' | 'unknown';
 
 export type ServerGpuProfile = {
   id: string;
@@ -26,6 +26,8 @@ export type ServerRecord = {
   acceleratorForm: AcceleratorForm;
   /** Complete systems include desktops and laptops as well as rack servers. */
   systemType?: string;
+  /** Cloud capacity is an instance/service offering, not a hardware purchase. */
+  deploymentKind?: 'cloud';
   dimensions?: string;
   topologyNote?: string;
   availabilityNote?: string;
