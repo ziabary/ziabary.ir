@@ -28,6 +28,7 @@ npm-debug.log*
 /static/videos/
 /static/images/gallery/
 /static/images/responsive/
+/static/hoomas-partners/
 
 # Large aggregate and typed catalogs are rebuilt from the tracked JSON collections.
 /data/llm/v0.3.0/repository.json
