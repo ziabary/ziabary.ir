@@ -1132,5 +1132,65 @@
     "reasoningBudget": {
       "state": "not-applicable"
     }
+  },
+  {
+    "id": "workload:tencent-yuanbao-reranker-v1-5-0-4b-retrieval-pending",
+    "name": "بازرتبه‌بندی؛ سنجش مستقل ثبت نشده",
+    "applicationId": "enterprise-rag",
+    "inputLength": {
+      "state": "not-measured"
+    },
+    "outputLength": {
+      "state": "not-measured"
+    },
+    "contextLength": {
+      "state": "not-measured"
+    },
+    "batchSize": {
+      "state": "not-measured"
+    },
+    "concurrency": {
+      "state": "not-measured"
+    },
+    "arrivalRate": {
+      "state": "not-measured"
+    },
+    "reasoningMode": {
+      "state": "not-applicable"
+    },
+    "reasoningBudget": {
+      "state": "not-applicable"
+    },
+    "subapplicationId": "reranking"
+  },
+  {
+    "id": "workload:tencent-yuanbao-reranker-v1-5-2b-retrieval-pending",
+    "name": "بازرتبه‌بندی؛ سنجش مستقل ثبت نشده",
+    "applicationId": "enterprise-rag",
+    "inputLength": {
+      "state": "not-measured"
+    },
+    "outputLength": {
+      "state": "not-measured"
+    },
+    "contextLength": {
+      "state": "not-measured"
+    },
+    "batchSize": {
+      "state": "not-measured"
+    },
+    "concurrency": {
+      "state": "not-measured"
+    },
+    "arrivalRate": {
+      "state": "not-measured"
+    },
+    "reasoningMode": {
+      "state": "not-applicable"
+    },
+    "reasoningBudget": {
+      "state": "not-applicable"
+    },
+    "subapplicationId": "reranking"
   }
 ]

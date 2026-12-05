@@ -370,5 +370,20 @@
   "geageagald": "/guides/enterprise-ai-governance/#enterprise-ai-governance-audit-lifecycle-decision",
   "aeagfdtp": "/articles/enterprise-ai-governance-from-decision-to-practice/",
   "geageagfdtp": "/guides/enterprise-ai-governance/#enterprise-ai-governance-from-decision-to-practice",
-  "aaolrp": "/articles/ai-operator-license-reform-promises/"
+  "aaolrp": "/articles/ai-operator-license-reform-promises/",
+  "eglb3": "/en/guides/llm/benchmarks/",
+  "egld": "/en/guides/llm/deployment/",
+  "eglg": "/en/guides/llm/gpu/",
+  "eglm": "/en/guides/llm/models/",
+  "egln": "/en/guides/llm/notes/",
+  "eglb4": "/es/guides/llm/benchmarks/",
+  "egld2": "/es/guides/llm/deployment/",
+  "eglg2": "/es/guides/llm/gpu/",
+  "eglm2": "/es/guides/llm/models/",
+  "egln2": "/es/guides/llm/notes/",
+  "glb2": "/guides/llm/benchmarks/",
+  "gld": "/guides/llm/deployment/",
+  "glg": "/guides/llm/gpu/",
+  "glm": "/guides/llm/models/",
+  "gln": "/guides/llm/notes/"
 }

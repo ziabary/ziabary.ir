@@ -1,5 +1,89 @@
 [
   {
+    "id": "mi450trn",
+    "guide": "gpu-selection",
+    "date": "2026-12-05",
+    "kind": "gpu",
+    "target": "amd-mi450x",
+    "copy": {
+      "fa": {
+        "title": "MI450X و نسل‌های Trainium",
+        "summary": "MI450X با ۲۸۸GB و Trainium3 اضافه شدند؛ Trainium3SR و Trainium4 با وضعیت اعلام‌شده باقی ماندند."
+      },
+      "en": {
+        "title": "MI450X and Trainium generations",
+        "summary": "Added 288 GB MI450X and Trainium3; Trainium3SR and Trainium4 remain announced."
+      },
+      "es": {
+        "title": "MI450X y generaciones Trainium",
+        "summary": "Añadidos MI450X de 288 GB y Trainium3; Trainium3SR y Trainium4 siguen anunciados."
+      }
+    }
+  },
+  {
+    "id": "awsp7ga",
+    "guide": "gpu-selection",
+    "date": "2026-12-05",
+    "kind": "server",
+    "target": "aws-p7-rubin",
+    "copy": {
+      "fa": {
+        "title": "عرضهٔ عمومی Rubin در AWS",
+        "summary": "P7 هشت‌GPU با ۲۵۲GB برای هر GPU و NVL72 با ۲۸۸GB جدا ثبت شدند."
+      },
+      "en": {
+        "title": "Rubin generally available on AWS",
+        "summary": "Recorded eight-GPU P7 at 252 GB per GPU separately from NVL72 at 288 GB."
+      },
+      "es": {
+        "title": "Rubin disponible en AWS",
+        "summary": "P7 de ocho GPU con 252 GB por GPU, separado de NVL72 con 288 GB."
+      }
+    }
+  },
+  {
+    "id": "runtime1205",
+    "guide": "llm",
+    "date": "2026-12-05",
+    "kind": "software",
+    "target": "SGLang",
+    "copy": {
+      "fa": {
+        "title": "SGLang 1.0 و به‌روزرسانی موتورهای اجرا",
+        "summary": "نسخه‌های پایدار ۱۴ ابزار از جمله Ollama 0.40.21، llama.cpp 1.1.1 و LM Studio 0.4.30 ثبت شدند."
+      },
+      "en": {
+        "title": "SGLang 1.0 and runtime updates",
+        "summary": "Updated stable releases for 14 tools including Ollama 0.40.21, llama.cpp 1.1.1 and LM Studio 0.4.30."
+      },
+      "es": {
+        "title": "SGLang 1.0 y actualizaciones de motores",
+        "summary": "Versiones estables de 14 herramientas, incluidas Ollama 0.40.21, llama.cpp 1.1.1 y LM Studio 0.4.30."
+      }
+    }
+  },
+  {
+    "id": "qwen4open",
+    "guide": "llm",
+    "date": "2026-12-05",
+    "kind": "model",
+    "target": "model:qwen-qwen4-35b-a3b",
+    "copy": {
+      "fa": {
+        "title": "Qwen4 و مدل‌های تازهٔ آذر",
+        "summary": "Qwen4، Ergo، Molmo3، Yuanbao v1.5 و DR-Tulu2 با فایل‌ها و مجوزهای مستقل ثبت شدند."
+      },
+      "en": {
+        "title": "Qwen4 and December model additions",
+        "summary": "Qwen4, Ergo, Molmo3, Yuanbao v1.5 and DR-Tulu2 added with separate file inventories and licenses."
+      },
+      "es": {
+        "title": "Qwen4 y nuevos modelos de diciembre",
+        "summary": "Qwen4, Ergo, Molmo3, Yuanbao v1.5 y DR-Tulu2 con inventarios y licencias independientes."
+      }
+    }
+  },
+  {
     "id": "gpufit1128",
     "panel": "infrastructure",
     "guide": "llm",

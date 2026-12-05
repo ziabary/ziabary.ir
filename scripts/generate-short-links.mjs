@@ -15,6 +15,7 @@ try {
     for (const article of articles.filter(article => article.lang === locale)) targets.push(`${base}/articles/${article.slug}/`);
     for (const collection of (locale === 'fa' ? guideCollections : getLocalizedGuideCollections(locale)).filter(item => item.status === 'published')) {
       const path = `${base}/guides/${collection.slug}/`;
+      if(collection.slug==='llm')targets.push(...['models','gpu','deployment','benchmarks','notes'].map(section=>`${path}${section}/`));
       targets.push(path, ...collection.items.map(item => `${path}#${item.id}`));
     }
     for (const presentation of presentations) targets.push(`${base}/slides/${presentation.slug}/`);

@@ -29,6 +29,8 @@ Para consultas documentales principalmente directas y acotadas, conviene compara
 
 <!-- document-routes:start -->
 
+Compare los modelos candidatos para generar respuestas en la [tabla de adecuación a la tarea](/es/guides/llm/models/?view=model-suitability&preset=task-first#model-suitability).
+
 ## Los textos, los documentos escaneados y los datos actualizados necesitan rutas distintas
 
 En un PDF con texto, conserve los títulos, las referencias de página y las versiones del documento al extraer e indexar el contenido. Si importan los gráficos, la disposición o las relaciones entre celdas, compare OCR y recuperación visual con muestras propias. El recuperador visual localiza páginas; la respuesta todavía necesita evidencias que se puedan revisar. Los totales y las existencias actuales deben obtenerse mediante consultas autorizadas y cálculos sobre registros fiables, no a partir de unos pocos fragmentos recuperados.

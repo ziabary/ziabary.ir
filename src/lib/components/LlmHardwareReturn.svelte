@@ -7,7 +7,7 @@
   // Only an internal LLM guide path can be used as a return destination.
   $: params = browser ? $page.url.searchParams : new URLSearchParams();
   $: candidate = params.get('llm-return') ?? '';
-  $: safe = /^\/(?:en\/|es\/)?guides\/llm\/(?:\?[^#]*)?(?:#[^]*)?$/.test(candidate) && candidate.length <= 16000 ? candidate : '';
+  $: safe = /^\/(?:en\/|es\/)?guides\/llm\/(?:models\/|gpu\/|deployment\/|benchmarks\/|notes\/)?(?:\?[^#]*)?(?:#[^]*)?$/.test(candidate) && candidate.length <= 16000 ? candidate : '';
   $: c = gpuScenarioCopy(locale);
   $: selected = gpuRecords.find(g => g.id === params.get('llm-gpu'));
   $: count = [1,2,4,8].includes(Number(params.get('llm-count'))) ? Number(params.get('llm-count')) : 1;

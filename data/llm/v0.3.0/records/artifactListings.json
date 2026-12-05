@@ -43783,5 +43783,907 @@
     "evidenceIds": [
       "evidence:review1128-tencent-wepocketmodel-1-0-4b-mlx"
     ]
+  },
+  {
+    "id": "artifact-listing:qwen-qwen4-35b-a3b-native",
+    "modelVersionId": "model:qwen-qwen4-35b-a3b",
+    "baseModelRepository": "Qwen/Qwen4-35B-A3B",
+    "baseRevision": "849378c8db0d4537b7c6731738147378729d8920",
+    "publisher": "Qwen / Alibaba Cloud",
+    "authority": "official",
+    "format": "safetensors",
+    "precision": "BF16",
+    "variant": "BF16",
+    "repositoryUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "filesUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/849378c8db0d4537b7c6731738147378729d8920",
+    "repositoryRevision": "849378c8db0d4537b7c6731738147378729d8920",
+    "files": [
+      {
+        "path": "model-00001-of-00033.safetensors",
+        "bytes": 3840087952,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00001-of-00033.safetensors"
+      },
+      {
+        "path": "model-00002-of-00033.safetensors",
+        "bytes": 3840087968,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00002-of-00033.safetensors"
+      },
+      {
+        "path": "model-00003-of-00033.safetensors",
+        "bytes": 3840087968,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00003-of-00033.safetensors"
+      },
+      {
+        "path": "model-00004-of-00033.safetensors",
+        "bytes": 3840087968,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00004-of-00033.safetensors"
+      },
+      {
+        "path": "model-00005-of-00033.safetensors",
+        "bytes": 3840087968,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00005-of-00033.safetensors"
+      },
+      {
+        "path": "model-00006-of-00033.safetensors",
+        "bytes": 3840087968,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00006-of-00033.safetensors"
+      },
+      {
+        "path": "model-00007-of-00033.safetensors",
+        "bytes": 3840087968,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00007-of-00033.safetensors"
+      },
+      {
+        "path": "model-00008-of-00033.safetensors",
+        "bytes": 3840087968,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00008-of-00033.safetensors"
+      },
+      {
+        "path": "model-00009-of-00033.safetensors",
+        "bytes": 3840087976,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00009-of-00033.safetensors"
+      },
+      {
+        "path": "model-00010-of-00033.safetensors",
+        "bytes": 3840087976,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00010-of-00033.safetensors"
+      },
+      {
+        "path": "model-00011-of-00033.safetensors",
+        "bytes": 3657863056,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00011-of-00033.safetensors"
+      },
+      {
+        "path": "model-00012-of-00033.safetensors",
+        "bytes": 3758097088,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00012-of-00033.safetensors"
+      },
+      {
+        "path": "model-00013-of-00033.safetensors",
+        "bytes": 3221226048,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00013-of-00033.safetensors"
+      },
+      {
+        "path": "model-00014-of-00033.safetensors",
+        "bytes": 3221226048,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00014-of-00033.safetensors"
+      },
+      {
+        "path": "model-00015-of-00033.safetensors",
+        "bytes": 3221226048,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00015-of-00033.safetensors"
+      },
+      {
+        "path": "model-00016-of-00033.safetensors",
+        "bytes": 3221226048,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00016-of-00033.safetensors"
+      },
+      {
+        "path": "model-00017-of-00033.safetensors",
+        "bytes": 3221291720,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00017-of-00033.safetensors"
+      },
+      {
+        "path": "model-00018-of-00033.safetensors",
+        "bytes": 3221226048,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00018-of-00033.safetensors"
+      },
+      {
+        "path": "model-00019-of-00033.safetensors",
+        "bytes": 3238003400,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00019-of-00033.safetensors"
+      },
+      {
+        "path": "model-00020-of-00033.safetensors",
+        "bytes": 3223389032,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00020-of-00033.safetensors"
+      },
+      {
+        "path": "model-00021-of-00033.safetensors",
+        "bytes": 3225420512,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00021-of-00033.safetensors"
+      },
+      {
+        "path": "model-00022-of-00033.safetensors",
+        "bytes": 3221226048,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00022-of-00033.safetensors"
+      },
+      {
+        "path": "model-00023-of-00033.safetensors",
+        "bytes": 3221242576,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00023-of-00033.safetensors"
+      },
+      {
+        "path": "model-00024-of-00033.safetensors",
+        "bytes": 3221226048,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00024-of-00033.safetensors"
+      },
+      {
+        "path": "model-00025-of-00033.safetensors",
+        "bytes": 3222274752,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00025-of-00033.safetensors"
+      },
+      {
+        "path": "model-00026-of-00033.safetensors",
+        "bytes": 3221226048,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00026-of-00033.safetensors"
+      },
+      {
+        "path": "model-00027-of-00033.safetensors",
+        "bytes": 3292529656,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00027-of-00033.safetensors"
+      },
+      {
+        "path": "model-00028-of-00033.safetensors",
+        "bytes": 3223323344,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00028-of-00033.safetensors"
+      },
+      {
+        "path": "model-00029-of-00033.safetensors",
+        "bytes": 3221291736,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00029-of-00033.safetensors"
+      },
+      {
+        "path": "model-00030-of-00033.safetensors",
+        "bytes": 3221242576,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00030-of-00033.safetensors"
+      },
+      {
+        "path": "model-00031-of-00033.safetensors",
+        "bytes": 3990681344,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00031-of-00033.safetensors"
+      },
+      {
+        "path": "model-00032-of-00033.safetensors",
+        "bytes": 3983571640,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00032-of-00033.safetensors"
+      },
+      {
+        "path": "model-00033-of-00033.safetensors",
+        "bytes": 1775812056,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/resolve/849378c8db0d4537b7c6731738147378729d8920/model-00033-of-00033.safetensors"
+      }
+    ],
+    "totalBytes": 113646722552,
+    "verifiedOn": "2026-12-05",
+    "evidenceIds": [
+      "evidence:review1205-qwen-qwen4-35b-a3b-inventory"
+    ]
+  },
+  {
+    "id": "artifact-listing:qwen-qwen4-35b-a3b-fp8",
+    "modelVersionId": "model:qwen-qwen4-35b-a3b",
+    "baseModelRepository": "Qwen/Qwen4-35B-A3B",
+    "publisher": "Qwen",
+    "authority": "official",
+    "format": "safetensors",
+    "variant": "FP8 / BF16",
+    "precision": "mixed",
+    "repositoryUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+    "filesUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/tree/4d35041fcd017a5608bd83bb65388757919d029c",
+    "repositoryRevision": "4d35041fcd017a5608bd83bb65388757919d029c",
+    "files": [
+      {
+        "path": "model-00001-of-00033.safetensors",
+        "bytes": 1920045114,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00001-of-00033.safetensors"
+      },
+      {
+        "path": "model-00002-of-00033.safetensors",
+        "bytes": 1920044992,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00002-of-00033.safetensors"
+      },
+      {
+        "path": "model-00003-of-00033.safetensors",
+        "bytes": 1920044992,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00003-of-00033.safetensors"
+      },
+      {
+        "path": "model-00004-of-00033.safetensors",
+        "bytes": 1920044992,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00004-of-00033.safetensors"
+      },
+      {
+        "path": "model-00005-of-00033.safetensors",
+        "bytes": 1920044992,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00005-of-00033.safetensors"
+      },
+      {
+        "path": "model-00006-of-00033.safetensors",
+        "bytes": 1920044992,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00006-of-00033.safetensors"
+      },
+      {
+        "path": "model-00007-of-00033.safetensors",
+        "bytes": 1920044992,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00007-of-00033.safetensors"
+      },
+      {
+        "path": "model-00008-of-00033.safetensors",
+        "bytes": 1920044992,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00008-of-00033.safetensors"
+      },
+      {
+        "path": "model-00009-of-00033.safetensors",
+        "bytes": 1920045000,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00009-of-00033.safetensors"
+      },
+      {
+        "path": "model-00010-of-00033.safetensors",
+        "bytes": 1920045000,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00010-of-00033.safetensors"
+      },
+      {
+        "path": "model-00011-of-00033.safetensors",
+        "bytes": 1841239424,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00011-of-00033.safetensors"
+      },
+      {
+        "path": "model-00012-of-00033.safetensors",
+        "bytes": 1880020064,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00012-of-00033.safetensors"
+      },
+      {
+        "path": "model-00013-of-00033.safetensors",
+        "bytes": 1611445048,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00013-of-00033.safetensors"
+      },
+      {
+        "path": "model-00014-of-00033.safetensors",
+        "bytes": 1611445048,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00014-of-00033.safetensors"
+      },
+      {
+        "path": "model-00015-of-00033.safetensors",
+        "bytes": 1611445048,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00015-of-00033.safetensors"
+      },
+      {
+        "path": "model-00016-of-00033.safetensors",
+        "bytes": 1611446584,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00016-of-00033.safetensors"
+      },
+      {
+        "path": "model-00017-of-00033.safetensors",
+        "bytes": 1611513792,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00017-of-00033.safetensors"
+      },
+      {
+        "path": "model-00018-of-00033.safetensors",
+        "bytes": 1611448120,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00018-of-00033.safetensors"
+      },
+      {
+        "path": "model-00019-of-00033.safetensors",
+        "bytes": 1628225560,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00019-of-00033.safetensors"
+      },
+      {
+        "path": "model-00020-of-00033.safetensors",
+        "bytes": 1613611120,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00020-of-00033.safetensors"
+      },
+      {
+        "path": "model-00021-of-00033.safetensors",
+        "bytes": 1615642608,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00021-of-00033.safetensors"
+      },
+      {
+        "path": "model-00022-of-00033.safetensors",
+        "bytes": 1611448120,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00022-of-00033.safetensors"
+      },
+      {
+        "path": "model-00023-of-00033.safetensors",
+        "bytes": 1611464648,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00023-of-00033.safetensors"
+      },
+      {
+        "path": "model-00024-of-00033.safetensors",
+        "bytes": 1611448120,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00024-of-00033.safetensors"
+      },
+      {
+        "path": "model-00025-of-00033.safetensors",
+        "bytes": 1612496832,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00025-of-00033.safetensors"
+      },
+      {
+        "path": "model-00026-of-00033.safetensors",
+        "bytes": 1611448120,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00026-of-00033.safetensors"
+      },
+      {
+        "path": "model-00027-of-00033.safetensors",
+        "bytes": 1682752024,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00027-of-00033.safetensors"
+      },
+      {
+        "path": "model-00028-of-00033.safetensors",
+        "bytes": 1613545432,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00028-of-00033.safetensors"
+      },
+      {
+        "path": "model-00029-of-00033.safetensors",
+        "bytes": 1611513808,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00029-of-00033.safetensors"
+      },
+      {
+        "path": "model-00030-of-00033.safetensors",
+        "bytes": 1611464648,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00030-of-00033.safetensors"
+      },
+      {
+        "path": "model-00031-of-00033.safetensors",
+        "bytes": 2380878184,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00031-of-00033.safetensors"
+      },
+      {
+        "path": "model-00032-of-00033.safetensors",
+        "bytes": 3983573400,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00032-of-00033.safetensors"
+      },
+      {
+        "path": "model-00033-of-00033.safetensors",
+        "bytes": 1775814456,
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8/resolve/4d35041fcd017a5608bd83bb65388757919d029c/model-00033-of-00033.safetensors"
+      }
+    ],
+    "totalBytes": 60165780266,
+    "verifiedOn": "2026-12-05",
+    "evidenceIds": [
+      "evidence:review1205-qwen4-fp8"
+    ]
+  },
+  {
+    "id": "artifact-listing:amazon-ergo-native",
+    "modelVersionId": "model:amazon-ergo",
+    "baseModelRepository": "Amazon-FMR/Ergo",
+    "baseRevision": "6c3135eb42c8ef2ae46eb693e1a503f57432ff26",
+    "publisher": "Amazon FMR",
+    "authority": "official",
+    "format": "safetensors",
+    "precision": "MXFP4",
+    "variant": "MXFP4",
+    "repositoryUrl": "https://huggingface.co/Amazon-FMR/Ergo",
+    "filesUrl": "https://huggingface.co/Amazon-FMR/Ergo/tree/6c3135eb42c8ef2ae46eb693e1a503f57432ff26",
+    "repositoryRevision": "6c3135eb42c8ef2ae46eb693e1a503f57432ff26",
+    "files": [
+      {
+        "path": "model-00001-of-00065.safetensors",
+        "bytes": 12885983240,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00001-of-00065.safetensors"
+      },
+      {
+        "path": "model-00002-of-00065.safetensors",
+        "bytes": 1376977928,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00002-of-00065.safetensors"
+      },
+      {
+        "path": "model-00003-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00003-of-00065.safetensors"
+      },
+      {
+        "path": "model-00004-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00004-of-00065.safetensors"
+      },
+      {
+        "path": "model-00005-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00005-of-00065.safetensors"
+      },
+      {
+        "path": "model-00006-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00006-of-00065.safetensors"
+      },
+      {
+        "path": "model-00007-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00007-of-00065.safetensors"
+      },
+      {
+        "path": "model-00008-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00008-of-00065.safetensors"
+      },
+      {
+        "path": "model-00009-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00009-of-00065.safetensors"
+      },
+      {
+        "path": "model-00010-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00010-of-00065.safetensors"
+      },
+      {
+        "path": "model-00011-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00011-of-00065.safetensors"
+      },
+      {
+        "path": "model-00012-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00012-of-00065.safetensors"
+      },
+      {
+        "path": "model-00013-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00013-of-00065.safetensors"
+      },
+      {
+        "path": "model-00014-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00014-of-00065.safetensors"
+      },
+      {
+        "path": "model-00015-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00015-of-00065.safetensors"
+      },
+      {
+        "path": "model-00016-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00016-of-00065.safetensors"
+      },
+      {
+        "path": "model-00017-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00017-of-00065.safetensors"
+      },
+      {
+        "path": "model-00018-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00018-of-00065.safetensors"
+      },
+      {
+        "path": "model-00019-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00019-of-00065.safetensors"
+      },
+      {
+        "path": "model-00020-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00020-of-00065.safetensors"
+      },
+      {
+        "path": "model-00021-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00021-of-00065.safetensors"
+      },
+      {
+        "path": "model-00022-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00022-of-00065.safetensors"
+      },
+      {
+        "path": "model-00023-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00023-of-00065.safetensors"
+      },
+      {
+        "path": "model-00024-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00024-of-00065.safetensors"
+      },
+      {
+        "path": "model-00025-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00025-of-00065.safetensors"
+      },
+      {
+        "path": "model-00026-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00026-of-00065.safetensors"
+      },
+      {
+        "path": "model-00027-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00027-of-00065.safetensors"
+      },
+      {
+        "path": "model-00028-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00028-of-00065.safetensors"
+      },
+      {
+        "path": "model-00029-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00029-of-00065.safetensors"
+      },
+      {
+        "path": "model-00030-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00030-of-00065.safetensors"
+      },
+      {
+        "path": "model-00031-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00031-of-00065.safetensors"
+      },
+      {
+        "path": "model-00032-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00032-of-00065.safetensors"
+      },
+      {
+        "path": "model-00033-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00033-of-00065.safetensors"
+      },
+      {
+        "path": "model-00034-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00034-of-00065.safetensors"
+      },
+      {
+        "path": "model-00035-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00035-of-00065.safetensors"
+      },
+      {
+        "path": "model-00036-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00036-of-00065.safetensors"
+      },
+      {
+        "path": "model-00037-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00037-of-00065.safetensors"
+      },
+      {
+        "path": "model-00038-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00038-of-00065.safetensors"
+      },
+      {
+        "path": "model-00039-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00039-of-00065.safetensors"
+      },
+      {
+        "path": "model-00040-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00040-of-00065.safetensors"
+      },
+      {
+        "path": "model-00041-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00041-of-00065.safetensors"
+      },
+      {
+        "path": "model-00042-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00042-of-00065.safetensors"
+      },
+      {
+        "path": "model-00043-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00043-of-00065.safetensors"
+      },
+      {
+        "path": "model-00044-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00044-of-00065.safetensors"
+      },
+      {
+        "path": "model-00045-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00045-of-00065.safetensors"
+      },
+      {
+        "path": "model-00046-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00046-of-00065.safetensors"
+      },
+      {
+        "path": "model-00047-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00047-of-00065.safetensors"
+      },
+      {
+        "path": "model-00048-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00048-of-00065.safetensors"
+      },
+      {
+        "path": "model-00049-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00049-of-00065.safetensors"
+      },
+      {
+        "path": "model-00050-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00050-of-00065.safetensors"
+      },
+      {
+        "path": "model-00051-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00051-of-00065.safetensors"
+      },
+      {
+        "path": "model-00052-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00052-of-00065.safetensors"
+      },
+      {
+        "path": "model-00053-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00053-of-00065.safetensors"
+      },
+      {
+        "path": "model-00054-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00054-of-00065.safetensors"
+      },
+      {
+        "path": "model-00055-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00055-of-00065.safetensors"
+      },
+      {
+        "path": "model-00056-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00056-of-00065.safetensors"
+      },
+      {
+        "path": "model-00057-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00057-of-00065.safetensors"
+      },
+      {
+        "path": "model-00058-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00058-of-00065.safetensors"
+      },
+      {
+        "path": "model-00059-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00059-of-00065.safetensors"
+      },
+      {
+        "path": "model-00060-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00060-of-00065.safetensors"
+      },
+      {
+        "path": "model-00061-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00061-of-00065.safetensors"
+      },
+      {
+        "path": "model-00062-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00062-of-00065.safetensors"
+      },
+      {
+        "path": "model-00063-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00063-of-00065.safetensors"
+      },
+      {
+        "path": "model-00064-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00064-of-00065.safetensors"
+      },
+      {
+        "path": "model-00065-of-00065.safetensors",
+        "bytes": 9711093768,
+        "url": "https://huggingface.co/Amazon-FMR/Ergo/resolve/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/model-00065-of-00065.safetensors"
+      }
+    ],
+    "totalBytes": 626061868552,
+    "verifiedOn": "2026-12-05",
+    "evidenceIds": [
+      "evidence:review1205-amazon-ergo-inventory"
+    ]
+  },
+  {
+    "id": "artifact-listing:allenai-molmo3-4b-native",
+    "modelVersionId": "model:allenai-molmo3-4b",
+    "baseModelRepository": "allenai/Molmo3-4B",
+    "baseRevision": "59552be9728184f8ed4a852100119619032ee864",
+    "publisher": "Ai2",
+    "authority": "official",
+    "format": "safetensors",
+    "precision": "FP32",
+    "variant": "FP32",
+    "repositoryUrl": "https://huggingface.co/allenai/Molmo3-4B",
+    "filesUrl": "https://huggingface.co/allenai/Molmo3-4B/tree/59552be9728184f8ed4a852100119619032ee864",
+    "repositoryRevision": "59552be9728184f8ed4a852100119619032ee864",
+    "files": [
+      {
+        "path": "model-00001-of-00004.safetensors",
+        "bytes": 4914077856,
+        "url": "https://huggingface.co/allenai/Molmo3-4B/resolve/59552be9728184f8ed4a852100119619032ee864/model-00001-of-00004.safetensors"
+      },
+      {
+        "path": "model-00002-of-00004.safetensors",
+        "bytes": 4844690440,
+        "url": "https://huggingface.co/allenai/Molmo3-4B/resolve/59552be9728184f8ed4a852100119619032ee864/model-00002-of-00004.safetensors"
+      },
+      {
+        "path": "model-00003-of-00004.safetensors",
+        "bytes": 4844690432,
+        "url": "https://huggingface.co/allenai/Molmo3-4B/resolve/59552be9728184f8ed4a852100119619032ee864/model-00003-of-00004.safetensors"
+      },
+      {
+        "path": "model-00004-of-00004.safetensors",
+        "bytes": 4901359104,
+        "url": "https://huggingface.co/allenai/Molmo3-4B/resolve/59552be9728184f8ed4a852100119619032ee864/model-00004-of-00004.safetensors"
+      }
+    ],
+    "totalBytes": 19504817832,
+    "verifiedOn": "2026-12-05",
+    "evidenceIds": [
+      "evidence:review1205-allenai-molmo3-4b-inventory"
+    ]
+  },
+  {
+    "id": "artifact-listing:allenai-molmo3-8b-native",
+    "modelVersionId": "model:allenai-molmo3-8b",
+    "baseModelRepository": "allenai/Molmo3-8B",
+    "baseRevision": "c142d44cd6a01715a847701b4e6c6c40a5476590",
+    "publisher": "Ai2",
+    "authority": "official",
+    "format": "safetensors",
+    "precision": "FP32",
+    "variant": "FP32",
+    "repositoryUrl": "https://huggingface.co/allenai/Molmo3-8B",
+    "filesUrl": "https://huggingface.co/allenai/Molmo3-8B/tree/c142d44cd6a01715a847701b4e6c6c40a5476590",
+    "repositoryRevision": "c142d44cd6a01715a847701b4e6c6c40a5476590",
+    "files": [
+      {
+        "path": "model-00001-of-00008.safetensors",
+        "bytes": 4887663176,
+        "url": "https://huggingface.co/allenai/Molmo3-8B/resolve/c142d44cd6a01715a847701b4e6c6c40a5476590/model-00001-of-00008.safetensors"
+      },
+      {
+        "path": "model-00002-of-00008.safetensors",
+        "bytes": 4630720032,
+        "url": "https://huggingface.co/allenai/Molmo3-8B/resolve/c142d44cd6a01715a847701b4e6c6c40a5476590/model-00002-of-00008.safetensors"
+      },
+      {
+        "path": "model-00003-of-00008.safetensors",
+        "bytes": 4630720024,
+        "url": "https://huggingface.co/allenai/Molmo3-8B/resolve/c142d44cd6a01715a847701b4e6c6c40a5476590/model-00003-of-00008.safetensors"
+      },
+      {
+        "path": "model-00004-of-00008.safetensors",
+        "bytes": 4630720032,
+        "url": "https://huggingface.co/allenai/Molmo3-8B/resolve/c142d44cd6a01715a847701b4e6c6c40a5476590/model-00004-of-00008.safetensors"
+      },
+      {
+        "path": "model-00005-of-00008.safetensors",
+        "bytes": 4630720024,
+        "url": "https://huggingface.co/allenai/Molmo3-8B/resolve/c142d44cd6a01715a847701b4e6c6c40a5476590/model-00005-of-00008.safetensors"
+      },
+      {
+        "path": "model-00006-of-00008.safetensors",
+        "bytes": 4630720008,
+        "url": "https://huggingface.co/allenai/Molmo3-8B/resolve/c142d44cd6a01715a847701b4e6c6c40a5476590/model-00006-of-00008.safetensors"
+      },
+      {
+        "path": "model-00007-of-00008.safetensors",
+        "bytes": 2718031040,
+        "url": "https://huggingface.co/allenai/Molmo3-8B/resolve/c142d44cd6a01715a847701b4e6c6c40a5476590/model-00007-of-00008.safetensors"
+      },
+      {
+        "path": "model-00008-of-00008.safetensors",
+        "bytes": 4021508560,
+        "url": "https://huggingface.co/allenai/Molmo3-8B/resolve/c142d44cd6a01715a847701b4e6c6c40a5476590/model-00008-of-00008.safetensors"
+      }
+    ],
+    "totalBytes": 34780802896,
+    "verifiedOn": "2026-12-05",
+    "evidenceIds": [
+      "evidence:review1205-allenai-molmo3-8b-inventory"
+    ]
+  },
+  {
+    "id": "artifact-listing:tencent-yuanbao-reranker-v1-5-0-4b-native",
+    "modelVersionId": "model:tencent-yuanbao-reranker-v1-5-0-4b",
+    "baseModelRepository": "tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B",
+    "baseRevision": "2eea5fed9e74a1a80dd58ddb675b30cf270dfadc",
+    "publisher": "Tencent",
+    "authority": "official",
+    "format": "safetensors",
+    "precision": "BF16",
+    "variant": "BF16",
+    "repositoryUrl": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B",
+    "filesUrl": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B/tree/2eea5fed9e74a1a80dd58ddb675b30cf270dfadc",
+    "repositoryRevision": "2eea5fed9e74a1a80dd58ddb675b30cf270dfadc",
+    "files": [
+      {
+        "path": "model.safetensors",
+        "bytes": 820333656,
+        "url": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B/resolve/2eea5fed9e74a1a80dd58ddb675b30cf270dfadc/model.safetensors"
+      }
+    ],
+    "totalBytes": 820333656,
+    "verifiedOn": "2026-12-05",
+    "evidenceIds": [
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-inventory"
+    ]
+  },
+  {
+    "id": "artifact-listing:tencent-yuanbao-reranker-v1-5-2b-native",
+    "modelVersionId": "model:tencent-yuanbao-reranker-v1-5-2b",
+    "baseModelRepository": "tencent/Tencent-Yuanbao-Reranker-v1.5-2B",
+    "baseRevision": "424f968518e5e0a8db14eae0fc6f2088e65c2283",
+    "publisher": "Tencent",
+    "authority": "official",
+    "format": "safetensors",
+    "precision": "BF16",
+    "variant": "BF16",
+    "repositoryUrl": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B",
+    "filesUrl": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B/tree/424f968518e5e0a8db14eae0fc6f2088e65c2283",
+    "repositoryRevision": "424f968518e5e0a8db14eae0fc6f2088e65c2283",
+    "files": [
+      {
+        "path": "model.safetensors",
+        "bytes": 4740456304,
+        "url": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B/resolve/424f968518e5e0a8db14eae0fc6f2088e65c2283/model.safetensors"
+      }
+    ],
+    "totalBytes": 4740456304,
+    "verifiedOn": "2026-12-05",
+    "evidenceIds": [
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-inventory"
+    ]
+  },
+  {
+    "id": "artifact-listing:allenai-dr-tulu2-4b-native",
+    "modelVersionId": "model:allenai-dr-tulu2-4b",
+    "baseModelRepository": "allenai/DR-Tulu2-4B",
+    "baseRevision": "bde87918a2252548660c1ed7cdb46bc87fc341d9",
+    "publisher": "Ai2",
+    "authority": "official",
+    "format": "safetensors",
+    "precision": "BF16 / FP32",
+    "variant": "BF16 / FP32",
+    "repositoryUrl": "https://huggingface.co/allenai/DR-Tulu2-4B",
+    "filesUrl": "https://huggingface.co/allenai/DR-Tulu2-4B/tree/bde87918a2252548660c1ed7cdb46bc87fc341d9",
+    "repositoryRevision": "bde87918a2252548660c1ed7cdb46bc87fc341d9",
+    "files": [
+      {
+        "path": "model-00001-of-00002.safetensors",
+        "bytes": 4973338264,
+        "url": "https://huggingface.co/allenai/DR-Tulu2-4B/resolve/bde87918a2252548660c1ed7cdb46bc87fc341d9/model-00001-of-00002.safetensors"
+      },
+      {
+        "path": "model-00002-of-00002.safetensors",
+        "bytes": 4105289216,
+        "url": "https://huggingface.co/allenai/DR-Tulu2-4B/resolve/bde87918a2252548660c1ed7cdb46bc87fc341d9/model-00002-of-00002.safetensors"
+      }
+    ],
+    "totalBytes": 9078627480,
+    "verifiedOn": "2026-12-05",
+    "evidenceIds": [
+      "evidence:review1205-allenai-dr-tulu2-4b-inventory"
+    ]
   }
 ]

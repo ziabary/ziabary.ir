@@ -7,6 +7,14 @@ import type { ViewValue } from './views';
 
 export const catalogGpuWorkload = referenceScenario;
 export const comfortableGpuMargin = (capacityBytes: number) => Math.max(2 * 2 ** 30, capacityBytes * .2);
+/** Prefer an original supported format when both it and Q8 fit comfortably.
+ * This preserves precision, not a measured task-quality ranking. */
+export const gpuPrecisionPriority = (plan: CatalogGpuPlan) => /bf16|fp16|fp32|float|native/i.test(plan.artifact.quantization) ? 0 : plan.artifact.quantization === 'Q8_0' ? 1 : 2;
+export function preferredGpuPlan(plans: CatalogGpuPlan[]) {
+  return [...plans].filter(p=>p.basis==='memory-estimate'&&p.status!=='insufficient')
+    .sort((a,b)=>(a.status==='comfortable'?0:1)-(b.status==='comfortable'?0:1)
+      || gpuPrecisionPriority(a)-gpuPrecisionPriority(b) || a.bytes.required-b.bytes.required)[0];
+}
 export type GpuAdviceBasis = 'memory-estimate' | 'weight-capacity' | 'publisher' | 'service' | 'dependent' | 'validation' | 'platform' | 'inventory' | 'format' | 'capacity';
 type CatalogArtifact = Pick<MemoryArtifact, 'id' | 'quantization' | 'repository' | 'repositoryRevision' | 'sourceIds' | 'weightFileBytes'>;
 export interface CatalogGpuPlan {
@@ -137,14 +145,18 @@ export function createCatalogGpuRecommendations(i18n: LlmI18n) {
   const order = (a: CatalogGpuPlan, b: CatalogGpuPlan) => a.count - b.count
     || a.gpu.memoryGB - b.gpu.memoryGB || (a.gpu.powerW ?? Infinity) - (b.gpu.powerW ?? Infinity)
     || a.gpu.id.localeCompare(b.gpu.id) || a.artifact.id.localeCompare(b.artifact.id);
-  const precisionOrder = (p: CatalogGpuPlan) => p.artifact.quantization === 'Q8_0' ? 0 : /bf16|fp16|fp32|float/i.test(p.artifact.quantization) ? 1 : 2;
-  function recommendations(repository: LlmGuideRepository, model: ModelVersion, scenario?: GpuScenario) {
-    const candidates = plans(repository, model, { ...(scenario ?? referenceScenario), gpu: '' }, scenario ? [scenario.count] : undefined).filter(p => p.status !== 'insufficient');
+  // Keep the established purchase-card search; prefer native precision when
+  // it also fits comfortably on that same chosen device.
+  const precisionOrder = (p:CatalogGpuPlan) => p.artifact.quantization==='Q8_0'?0:/bf16|fp16|fp32|float|native/i.test(p.artifact.quantization)?1:2;
+  function recommendations(repository: LlmGuideRepository, model: ModelVersion, scenario?: GpuScenario, searchAllCounts=false) {
+    const candidates = plans(repository, model, { ...(scenario ?? referenceScenario), gpu: '' }, scenario && !searchAllCounts ? [scenario.count] : undefined).filter(p => p.status !== 'insufficient');
     const publisherFloor = profile(repository, model)?.gpuMemoryRecommendation?.perDeviceGB ?? 0;
     const minimum = [...candidates].sort(order)[0];
-    const preferred = candidates.filter(p => p.gpu.status === 'current' && p.gpu.memoryGB >= publisherFloor
+    const firstPreferred = candidates.filter(p => p.gpu.status === 'current' && p.gpu.memoryGB >= publisherFloor
       && p.status === 'comfortable')
       .sort((a, b) => a.count - b.count || precisionOrder(a) - precisionOrder(b) || order(a, b))[0];
+    const sameDevice=firstPreferred?candidates.filter(p=>p.gpu.id===firstPreferred.gpu.id&&p.count===firstPreferred.count&&p.status==='comfortable'):[];
+    const preferred=preferredGpuPlan(sameDevice)??firstPreferred;
     return { minimum, preferred };
   }
 

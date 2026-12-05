@@ -1819,5 +1819,32 @@
       "fp8": "not-supported",
       "matrixCoreCount": "not-published"
     }
+  },
+  "amd-mi450x": {
+    "generalCoreCount": 256,
+    "generalCoreLabel": "WGP",
+    "matrixCoreCount": null,
+    "matrixCoreLabel": "Matrix Core",
+    "fp4": {
+      "dense": 40300
+    },
+    "fp8": {
+      "dense": 20100
+    },
+    "fp16": {
+      "dense": 5000,
+      "sparse": 10100
+    },
+    "bf16": {
+      "dense": 5000,
+      "sparse": 10100
+    },
+    "int8": {
+      "dense": 5000,
+      "sparse": 10100
+    },
+    "fp32": 315,
+    "fp64": 5,
+    "computeFootnote": "FP4 از نوع OCP MXFP4 و FP8 از نوع OCP است؛ مقادیر هر GPU از جدول رسمی SKU هستند. شمار Stream Processor یا Matrix Core اعلام نشده است."
   }
 }

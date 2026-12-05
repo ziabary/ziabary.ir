@@ -11643,5 +11643,140 @@
   },
   "repository.specializedAssessments/specialized-assessment:tencent-omnievie-4b": {
     "limitations/0": "review1128.e1d75a351046bc"
+  },
+  "repository.softwareReleases/software-release:ollama-v0-40-21": {
+    "targetScenario/value": "review1205.7a87891545c8fe",
+    "selectionCaveat": "review1205.f35b84de78dbf1"
+  },
+  "repository.softwareReleases/software-release:sglang-v1-0-0": {
+    "targetScenario/value": "review1205.5996856cb731f4",
+    "selectionCaveat": "review1205.ab6c287cb23a98"
+  },
+  "repository.softwareReleases/software-release:llama-cpp-v1-1-1": {
+    "targetScenario/value": "review1205.89ecd745ed16be",
+    "selectionCaveat": "review1205.976abdc4c3c8bb"
+  },
+  "repository.softwareReleases/software-release:tensorrt-llm-v1-3-0": {
+    "targetScenario/value": "review1205.622826b4ed3177",
+    "selectionCaveat": "review1205.ad203b1de3a0cb"
+  },
+  "repository.softwareReleases/software-release:triton-v2-75-0": {
+    "targetScenario/value": "review1205.00e88a7c7a63c8",
+    "selectionCaveat": "review1205.34382aa5d3f6e6"
+  },
+  "repository.softwareReleases/software-release:tei-v1-10-1": {
+    "targetScenario/value": "review1205.24e573dcfbf6ba",
+    "selectionCaveat": "review1205.851d581387bcb3"
+  },
+  "repository.softwareReleases/software-release:airllm-v4-0-1": {
+    "targetScenario/value": "review1205.4651c0537c6cd9",
+    "selectionCaveat": "review1205.b2b5d2d706e536"
+  },
+  "repository.softwareReleases/software-release:transformers-v5-26-0": {
+    "targetScenario/value": "review1205.f0898c52835f3d",
+    "selectionCaveat": "review1205.dc332194a66379"
+  },
+  "repository.softwareReleases/software-release:litellm-v1-112-2": {
+    "license/restrictions/0": "record.0151",
+    "targetScenario/value": "review1205.09a4a4d743377f",
+    "selectionCaveat": "review1205.f9a75eab856066"
+  },
+  "repository.softwareReleases/software-release:open-webui-v0-13-5": {
+    "license/commercialUse/note": "record.0155",
+    "license/restrictions/0": "record.0156",
+    "targetScenario/value": "review1205.4c2ec8912ab9f6",
+    "selectionCaveat": "review1205.b51086cf1ba3e4"
+  },
+  "repository.softwareReleases/software-release:ktransformers-v0-7-2": {
+    "targetScenario/value": "review1205.6fd083bf0aad60",
+    "selectionCaveat": "review1205.37b9deb9892ced"
+  },
+  "repository.softwareReleases/software-release:sentence-transformers-v6-3-0": {
+    "targetScenario/value": "review1205.0357d2291c252b",
+    "selectionCaveat": "review1205.b7141de9451f1b"
+  },
+  "repository.softwareReleases/software-release:mlx-lm-v0-32-2": {
+    "selectionCaveat": "review1205.d04c9d4a361c8c",
+    "targetScenario/value": "review1205.d3e704504917d8"
+  },
+  "repository.modelProfiles/model-profile:qwen-qwen4-35b-a3b": {
+    "introduction": "review1205.b7ac6cc2259a02",
+    "roleSummary": "review1205.c68c085aea42df",
+    "languageSummary": "review1205.cbb6d574a00d95",
+    "runGuides/0/conditions/0": "review1205.b73ba43b2e75fa",
+    "runGuides/1/conditions/0": "review1205.dbd4a7a93d7fa5"
+  },
+  "repository.models/model:qwen-qwen4-35b-a3b": {
+    "parameterCounts/0/label": "review1205.b777beba011324",
+    "parameterCounts/1/label": "review1205.b333c0956439f9"
+  },
+  "repository.modelProfiles/model-profile:amazon-ergo": {
+    "introduction": "review1205.669ed3b38cf7e8",
+    "roleSummary": "review1205.67aca693134108",
+    "languageSummary": "review1205.cab47383c3cea6",
+    "runGuides/0/conditions/0": "review1205.c2dc83b18b816c",
+    "runGuides/1/conditions/0": "review1205.00bf399a53fd36"
+  },
+  "repository.models/model:amazon-ergo": {
+    "license/restrictions/0": "review1205.70cc1651c6b959"
+  },
+  "repository.modelProfiles/model-profile:allenai-molmo3-4b": {
+    "introduction": "review1205.04baed48265ae0",
+    "roleSummary": "review1205.ac8ae5dff3ec10",
+    "languageSummary": "review1205.0c074fe9ca59ab",
+    "runGuides/0/conditions/0": "review1205.28aabf8124c5d9"
+  },
+  "repository.modelProfiles/model-profile:allenai-molmo3-8b": {
+    "introduction": "review1205.e6d6d9c66d4d43",
+    "roleSummary": "review1205.51cbe96cf4c12b",
+    "languageSummary": "review1205.92d0b0f0dc4ac7",
+    "runGuides/0/conditions/0": "review1205.034737b10c548c"
+  },
+  "repository.modelProfiles/model-profile:tencent-yuanbao-reranker-v1-5-0-4b": {
+    "introduction": "review1205.23c14847f95b74",
+    "roleSummary": "review1205.98435535b370ec",
+    "languageSummary": "review1205.3ddc6a9c953790",
+    "runGuides/0/conditions/0": "review1205.1a836973ac5398"
+  },
+  "repository.modelUseGuidance/model-use:tencent-yuanbao-reranker-v1-5-0-4b:enterprise-rag": {
+    "summary": "review1205.a71994a9a01e48",
+    "distinguishingFeature": "review1205.723cd8dbd7209b",
+    "description": "review1205.353c5c21f4ec3f",
+    "conditions/0": "review1205.dc21f95987ad97"
+  },
+  "repository.modelProfiles/model-profile:tencent-yuanbao-reranker-v1-5-2b": {
+    "introduction": "review1205.5c076da52c4cfa",
+    "roleSummary": "review1205.058ea375b70a9c",
+    "languageSummary": "review1205.04728da5547597",
+    "runGuides/0/conditions/0": "review1205.0a5374a99dac5d"
+  },
+  "repository.modelUseGuidance/model-use:tencent-yuanbao-reranker-v1-5-2b:enterprise-rag": {
+    "summary": "review1205.4a1757bdef2944",
+    "distinguishingFeature": "review1205.bcc4e78af24403",
+    "description": "review1205.229d045194f409",
+    "conditions/0": "review1205.b55f969151798d"
+  },
+  "repository.modelProfiles/model-profile:allenai-dr-tulu2-4b": {
+    "introduction": "review1205.1c95e2d831e29a",
+    "roleSummary": "review1205.6ba2dfd543f350",
+    "languageSummary": "review1205.d2824044d5b7a4",
+    "runGuides/0/conditions/0": "review1205.5b99922f7021cb"
+  },
+  "repository.softwareReleases/software-release:lm-studio-0-4-30-build-2": {
+    "license/commercialUse/note": "record.0163",
+    "targetScenario/value": "review1205.006241ad9a120c",
+    "selectionCaveat": "review1205.d1145ad5a0027f"
+  },
+  "repository.workloads/workload:tencent-yuanbao-reranker-v1-5-0-4b-retrieval-pending": {
+    "name": "review1205.14b170a3b8c365"
+  },
+  "repository.specializedAssessments/specialized-assessment:tencent-yuanbao-reranker-v1-5-0-4b": {
+    "limitations/0": "review1205.39d7da3f4aeba9"
+  },
+  "repository.workloads/workload:tencent-yuanbao-reranker-v1-5-2b-retrieval-pending": {
+    "name": "review1205.bce88860bbc660"
+  },
+  "repository.specializedAssessments/specialized-assessment:tencent-yuanbao-reranker-v1-5-2b": {
+    "limitations/0": "review1205.73417fbe4f3301"
   }
 }

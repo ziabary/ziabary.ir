@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { llmWorkspaceHref } from '$lib/llm/navigation';
+  import { workspaceCopy } from '$lib/llm/workspace-copy';
   import LlmGpuScenarioControls from './LlmGpuScenarioControls.svelte';
   import { catalogGpus, createCatalogGpuRecommendations } from '$lib/llm/gpu-recommendations';
   import { readGpuScenario, gpuScenarioUrl, type GpuScenario } from '$lib/llm/gpu-scenario';
@@ -47,6 +49,8 @@
   export let evidence: Evidence[] = [];
   export let onOpenModel: ((id: string, panel?: string) => void) | undefined = undefined;
 
+  export let compactGpuSummary=false;
+  const workspace = workspaceCopy(locale);
   export let repository: LlmGuideRepository | undefined = undefined;
   const gpuAdvice = createCatalogGpuRecommendations(i18n);
   const gpuCopy = gpuScenarioCopy(locale);
@@ -54,7 +58,7 @@
   let gpuPicker: HTMLDivElement;
   $: gpuScenario = readGpuScenario(browser ? $page.url.searchParams : new URLSearchParams(), catalogGpus);
   $: chosenGpu = catalogGpus.find(g => g.id === gpuScenario.gpu);
-  $: gpuMatches = new Map<string, ReturnType<typeof gpuAdvice.selectedGpu>>(repository && config.id === 'model-catalog' && chosenGpu
+  $: gpuMatches = new Map<string, ReturnType<typeof gpuAdvice.selectedGpu>>(repository && config.id === 'model-catalog' && chosenGpu && !compactGpuSummary
     ? repository.models.map(model => [model.id, gpuAdvice.selectedGpu(repository!, model, gpuScenario)] as const) : []);
   $: gpuCompareHref = `${locale === 'fa' ? '' : '/' + locale}/guides/gpu-selection/?llm-return=${encodeURIComponent(browser ? $page.url.pathname + $page.url.search : $page.url.pathname)}#gpu-comparison-table`;
   async function changeGpu(changes: Partial<GpuScenario>) {
@@ -83,7 +87,7 @@
     selectedColumns = null; expanded = []; activeMatrix = {};
     appliedPresentation = config.layoutKey ?? config.presentation ?? '';
   }
-  $: automaticColumns = defaultLlmColumns(config, rows);
+  $: automaticColumns = defaultLlmColumns(config, rows).filter(column=>!compactGpuSummary||!['minimum-gpu','preferred-gpu'].includes(column.key));
   $: availableColumns = [...config.defaultColumns, ...(config.optionalColumns ?? []), ...(config.matrixColumns ?? []).map(column => ({ key: column.id, label: column.label }))];
   $: activeColumnKeys = selectedColumns ?? [...automaticColumns.map(column => column.key), ...(config.matrixColumns ?? []).map(column => column.id)];
   $: displayedColumns = [...config.defaultColumns, ...(config.optionalColumns ?? [])].filter(column => activeColumnKeys.includes(column.key));
@@ -93,8 +97,8 @@
   $: effectiveFilters = populateLlmFilterOptions(rows, config.filters, selections, query);
   $: mainFilters = effectiveFilters.filter((filter) => filter.level === 'main');
   $: advancedFilters = effectiveFilters.filter((filter) => filter.level === 'advanced');
-  $: activeCount = activeFilterCount(selections) + (query.trim() ? 1 : 0) + (chosenGpu && config.id === 'model-catalog' ? 1 : 0);
-  $: filteredRows = filterLlmRows(rows, effectiveFilters, selections, query).filter(row => (!onlySelected || selectedIds.includes(row.id)) && (!chosenGpu || config.id !== 'model-catalog' || gpuMatches.get(row.modelId ?? row.id)?.matches));
+  $: activeCount = activeFilterCount(selections) + (query.trim() ? 1 : 0) + (chosenGpu && config.id === 'model-catalog' && !compactGpuSummary ? 1 : 0);
+  $: filteredRows = filterLlmRows(rows, effectiveFilters, selections, query).filter(row => (!onlySelected || selectedIds.includes(row.id)) && (compactGpuSummary || !chosenGpu || config.id !== 'model-catalog' || gpuMatches.get(row.modelId ?? row.id)?.matches));
   $: apiProviders = [...new Set(apiModels.map(model => model.provider))].sort();
   $: apiMatches = config.id==='model-catalog' ? apiModels.filter(m=>(!apiProvider || m.provider===apiProvider) && (!query.trim()||`${m.name} ${m.id} ${m.provider} ${m.snapshot}`.toLowerCase().includes(query.trim().toLowerCase()))):[];
   $: visibleRows = sortLlmRows(filteredRows, sortKey, sortDirection);
@@ -138,7 +142,7 @@
     const value = encodeTableSelection({ q: query, filters: selections, ids: selectedIds, onlySelected, columns: selectedColumns, sort: sortKey, direction: sortDirection, mode: comparisonMode, axis: comparisonAxis });
     const url = new URL($page.url); const key = `s_${config.id}`;
     if (value) url.searchParams.set(key, value); else url.searchParams.delete(key);
-    if (url.href !== $page.url.href) { appliedSelectionUrl = value; await goto(url, { noScroll: true, keepFocus: true }); }
+    if (url.href !== $page.url.href) { appliedSelectionUrl = value; await goto(url, { noScroll: true, keepFocus: true, replaceState: true }); }
   }
   function trackSelection(node: HTMLElement) {
     let timer: ReturnType<typeof setTimeout>;
@@ -246,7 +250,7 @@
     </div>
   </header>
   {@render controlsContent?.()}
-  {#if config.id === 'model-catalog'}
+  {#if config.id === 'model-catalog' && !compactGpuSummary}
     <aside class="gpu-discovery" aria-label={gpuCopy('title')}>
       <h3>{gpuCopy('title')}</h3><p>{gpuCopy('intro')}</p>
       <div class="gpu-actions"><button type="button" aria-expanded={gpuPickerOpen} on:click={revealGpuPicker}>{chosenGpu ? gpuCopy('change') : gpuCopy('choose')}</button><a href={gpuCompareHref}>{gpuCopy('compare')}</a></div>
@@ -417,6 +421,7 @@
                   {#if llmBrand(row.brandId ?? row.modelId ?? row.label)}<img src={llmBrand(row.brandId ?? row.modelId ?? row.label)} alt="" width="34" height="34" loading="lazy" />{/if}
                   {#if row.modelId && onOpenModel}<button class="profile-link" type="button" aria-haspopup="dialog" on:click={() => onOpenModel?.(row.modelId!)}><bdi>{row.label}</bdi><small>{t('LlmDataView.0963')}</small></button>{:else}<LlmValue value={cell(row, column.key) ?? row.details[column.key]} compact={config.compact} />{/if}
                 </div>
+                {#if compactGpuSummary && row.modelId}<a class="tool-model-link" href={llmWorkspaceHref($page.url,'gpu',{model:row.modelId,'gpu-mode':'model',panel:null,view:null})}>{workspace('inspectGpu')}</a>{/if}
                 {#if chosenGpu && config.id === 'model-catalog'}
                   <div class="gpu-row-versions"><b>{gpuMatches.get(row.modelId ?? row.id)?.executable.length ? gpuCopy('estimate') : t('gpuAdvice.basis.publisher')}</b>
                     {#each gpuMatches.get(row.modelId ?? row.id)?.configurations.filter(p => p.basis === 'memory-estimate') ?? [] as plan}<small><bdi>{plan.artifact.quantization}</bdi> · {plan.status === 'insufficient' ? gpuCopy('out') : gpuCopy(plan.status)} · <bdi>{new Intl.NumberFormat(numberFormat,{maximumFractionDigits:2}).format(plan.perDeviceGiB)} GiB</bdi> · <bdi>{plan.engine}</bdi></small>{/each}
@@ -555,6 +560,8 @@
 {/snippet}
 
 <style>
+.tool-model-link{display:block;margin-top:8px;font-size:14px;color:var(--link-ink);text-decoration:underline}
+
   .gpu-discovery,.gpu-empty{padding:18px;border:1px solid var(--line);border-inline-start:3px solid var(--teal);border-radius:9px;background:var(--soft);font-size:14px;line-height:1.9;margin:16px 0}.gpu-discovery h3{font-size:19px;margin:0}.gpu-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.gpu-discovery button,.gpu-empty button,.gpu-row-versions button{font:inherit;font-size:14px;padding:8px 12px;background:var(--paper);color:var(--link-ink);border:1px solid var(--line);border-radius:7px;cursor:pointer}.gpu-actions a{color:var(--link-ink)}.gpu-reference{display:block;max-width:210px;white-space:normal;font-size:12px;line-height:1.8;color:var(--muted)}.gpu-row-versions{display:grid;gap:7px;max-width:340px;white-space:normal;margin:12px 0;font-size:14px}.gpu-row-versions small{font-size:14px}.active-gpu-filter{padding-top:12px}.gpu-discovery button:focus-visible,.gpu-empty button:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
 
   .catalog-more{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-block:14px;font-size:14px}.catalog-more p{margin:0}.catalog-more button{padding:8px 14px;border:1px solid var(--line);border-radius:6px;background:var(--soft);color:var(--ink);font:inherit;cursor:pointer}

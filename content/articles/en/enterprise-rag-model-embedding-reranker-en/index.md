@@ -29,6 +29,8 @@ For predominantly direct, bounded document questions, compare a 3–4B instructi
 
 <!-- document-routes:start -->
 
+Compare candidate answer models in the [model fit table](/en/guides/llm/models/?view=model-suitability&preset=task-first#model-suitability).
+
 ## Text documents, scans and live records need different paths
 
 For a text PDF, retain headings, page references and document versions during extraction and indexing. When charts, layout or table relationships matter, compare OCR and visual retrieval on your own document samples. A visual retriever finds relevant pages; the answering step still needs inspectable evidence. Totals and current inventory should come from authorized queries and calculations over authoritative records, rather than a few retrieved passages.

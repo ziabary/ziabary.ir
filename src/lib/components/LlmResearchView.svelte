@@ -4,10 +4,13 @@
   const { t, locale, direction, numberFormat } = i18n;
   const { research, faNumber, researchModel } = createLlmResearch(i18n);
   const { defaultResearchControls, researchView, performanceGroups, performanceMetrics } = createLlmResearchViews(i18n);
+  import { readGpuScenario } from '$lib/llm/gpu-scenario';
+  import { catalogGpus } from '$lib/llm/gpu-recommendations';
   import { page } from '$app/stores';
   import { goto } from '$app/navigation';
   import { tick } from 'svelte';
   import { readResearchSelection } from '$lib/llm/selection';
+  import { selectedDeploymentModel } from '$lib/llm/model-selection';
   import { browser } from '$app/environment';
   import LlmDataView from './LlmDataView.svelte';
   import type { LlmGuideRepository } from '$lib/llm/schema';
@@ -19,8 +22,9 @@ import { createLlmResearchViews } from '$lib/llm/research-views';
   export let id: LlmViewId;
   export let anchorId: string | undefined = undefined;
   export let presetId = '';
+  export let sharedModelSelection=false;
   export let onOpenModel: (id: string, panel?: string) => void;
-  let context = 8192, active = 1;
+  let context = 4096, active = 1;
   let method: ResearchControls['method'] = 'gpu';
   let hardwareIds = [...defaultResearchControls.hardwareIds];
   let ram = [...defaultResearchControls.ram];
@@ -29,7 +33,7 @@ import { createLlmResearchViews } from '$lib/llm/research-views';
   let model = '', cardCount = '';
   let previousRouteModel = '';
   $: routeParams = browser ? $page.url.searchParams : new URLSearchParams();
-  $: routeModel = (routeParams.get('view') ?? 'hardware-feasibility') === id ? routeParams.get('research-model') ?? '' : '';
+  $: routeModel = sharedModelSelection?selectedDeploymentModel(routeParams):(routeParams.get('view') ?? 'hardware-feasibility') === id ? routeParams.get('research-model') ?? (id==='deployment-compatibility'?routeParams.get('model')??'':'') : '';
   $: if (routeModel !== previousRouteModel) {
     model = routeModel; previousRouteModel = routeModel;
     if (id === 'benchmarks' && routeModel) {
@@ -52,11 +56,17 @@ import { createLlmResearchViews } from '$lib/llm/research-views';
       : id === 'benchmarks' ? research.performance.filter(item => item.publicationGroup === group).flatMap(item => item.modelRepository ? [item.modelRepository] : []) : repository.modelProfiles.filter(profile => profile.runGuides.length).flatMap(profile => repository.models.find(model => model.id === profile.modelVersionId)?.aliases?.slice(0,1) ?? []);
     return [...new Map(names.flatMap(name => { const model = researchModel(repository, name); return model ? [[model.id, model.exactName] as const] : []; }))];
   })();
+  let appliedScenarioKey='';
+  $: sharedScenario=readGpuScenario(routeParams,catalogGpus);
+  $: sharedScenarioKey=[routeParams.get('llm-context')??'',routeParams.get('llm-active')??''].join(':');
+  $: if(id==='hardware-feasibility'&&sharedScenarioKey!==appliedScenarioKey){if(routeParams.has('llm-context')||routeParams.has('llm-active')){context=sharedScenario.context;active=sharedScenario.active;}appliedScenarioKey=sharedScenarioKey;}
   let appliedResearchUrl = '';
   $: researchUrl = routeParams.get(`r_${id}`) ?? '';
   $: if (researchUrl !== appliedResearchUrl) {
-    const saved = readResearchSelection(researchUrl, defaultResearchControls, { hardware: research.hardware.map(item => item.id), ram: research.cpuProfiles.map(item => item.installedRamGiB), groups: Object.keys(performanceGroups), metrics: Object.keys(performanceMetrics), models: repository.models.map(item => item.id) });
+    const saved = readResearchSelection(researchUrl, {...defaultResearchControls,context:id==='hardware-feasibility'?4096:defaultResearchControls.context}, { hardware: research.hardware.map(item => item.id), ram: research.cpuProfiles.map(item => item.installedRamGiB), groups: Object.keys(performanceGroups), metrics: Object.keys(performanceMetrics), models: repository.models.map(item => item.id) });
     ({ context, active, method, hardwareIds, ram, group, metric, deploymentMode, model } = saved);
+    if(sharedModelSelection)model=routeModel;
+    if(id==='hardware-feasibility'){context=sharedScenario.context;active=sharedScenario.active;}
     cardCount = ''; appliedResearchUrl = researchUrl;
   }
   function trackControls(node: HTMLElement) {
@@ -65,7 +75,8 @@ import { createLlmResearchViews } from '$lib/llm/research-views';
       const url = new URL($page.url); const value = JSON.stringify(controls);
       if (value === url.searchParams.get(`r_${id}`)) return;
       url.searchParams.set(`r_${id}`, value); appliedResearchUrl = value;
-      await goto(url, { noScroll: true, keepFocus: true });
+      if(id==='hardware-feasibility'){url.searchParams.set('llm-context',String(context));url.searchParams.set('llm-active',String(active));}
+      await goto(url, { noScroll: true, keepFocus: true, replaceState: true });
     };
     node.addEventListener('change', save);
     return { destroy() { node.removeEventListener('change', save); } };
@@ -89,9 +100,9 @@ import { createLlmResearchViews } from '$lib/llm/research-views';
         <label class="wide">{t('LlmResearchView.1217')}<select value={group} on:change={event => changeGroup(event.currentTarget.value)}>{#each Object.entries(performanceGroups) as [key, value]}<option value={key}>{value.label}</option>{/each}</select></label>
         <label>{t('LlmResearchView.1218')}<select bind:value={metric}>{#each metrics as [key, value]}<option value={key}>{value.label}</option>{/each}</select></label>
       {:else if id === 'deployment-compatibility'}
-        <label>{t('LlmResearchView.1219')}<select bind:value={deploymentMode} on:change={() => model = ''}><option value="routes">{t('LlmResearchView.1220')}</option><option value="kernels">{t('LlmResearchView.1221')}</option></select></label>
+        <label>{t('LlmResearchView.1219')}<select bind:value={deploymentMode} on:change={() => {if(!sharedModelSelection)model='';}}><option value="routes">{t('LlmResearchView.1220')}</option><option value="kernels">{t('LlmResearchView.1221')}</option></select></label>
       {/if}
-      {#if (id !== 'deployment-compatibility' || deploymentMode === 'routes') && availableModels.length}
+      {#if !sharedModelSelection && (id !== 'deployment-compatibility' || deploymentMode === 'routes') && availableModels.length}
         <label>{t('LlmResearchView.1222')}<select bind:value={model}><option value="">{t('LlmResearchView.1223')}</option>{#each availableModels as [key, name]}<option value={key}>{name}</option>{/each}</select></label>
       {/if}
     </div>

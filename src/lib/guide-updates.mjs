@@ -51,18 +51,18 @@ export function guideUpdateHref(item, locale) {
   if (item.kind === 'api') {
     params.set('view','model-catalog');
     params.set('s_model-catalog',JSON.stringify({q:item.target}));
-    return `${path}?${params}#model-catalog`;
+    return `${path}models/?${params}#model-catalog`;
   }
   if (item.kind === 'model') {
     params.set('view','model-catalog');
     params.set('s_model-catalog',JSON.stringify({ids:[item.target],onlySelected:true}));
     params.set('model',item.target);
     if (item.panel === 'infrastructure') params.set('panel',item.panel);
-    return `${path}?${params}#model-catalog`;
+    return `${path}${item.panel === 'infrastructure' ? 'gpu' : 'models'}/?${params}${item.panel === 'infrastructure' ? '&gpu-mode=model' : '#model-catalog'}`;
   }
   params.set('view','software-products');
   params.set('s_software-products',JSON.stringify({q:item.target}));
-  return `${path}?${params}#serving-software`;
+  return `${path}deployment/?${params}#software-products`;
 }
 
 /** Mark only after continuous exposure in a foreground tab. Keep the row visible.

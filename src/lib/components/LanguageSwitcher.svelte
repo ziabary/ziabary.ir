@@ -6,7 +6,7 @@
   export let pathname: string;
   let control: HTMLDetailsElement;
   $: previewEquivalents = browser ? previewEquivalentPages(pathname, $page.url.searchParams, $page.url.hash) : [];
-  $: equivalents = (previewEquivalents.length ? previewEquivalents : equivalentPages(pathname)).filter(item => item.locale !== locale);
+  $: equivalents = (previewEquivalents.length ? previewEquivalents : equivalentPages(pathname)).filter(item => item.locale !== locale).map(item=>browser&&/^\/(?:en\/|es\/)?guides\/llm\//.test(pathname)&&!previewEquivalents.length?{...item,href:item.href+$page.url.search+$page.url.hash}:item);
   $: destinations = otherLanguageSections(pathname, locale);
   $: currentHeading = locale === 'fa' ? 'همین مطلب به زبان دیگر' : locale === 'en' ? 'This page in another language' : 'Esta página en otro idioma';
   $: sectionHeading = locale === 'fa' ? 'مطالب به زبان‌های دیگر' : locale === 'en' ? 'Explore other languages' : 'Explorar otros idiomas';

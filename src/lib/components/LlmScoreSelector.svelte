@@ -3,6 +3,7 @@
  $: routeParams = browser ? $page.url.searchParams : new URLSearchParams();
  import { evaluationMetricLabel } from '$lib/llm/evaluation-display';
  import { page } from '$app/stores';import { goto } from '$app/navigation';
+ import { llmWorkspacePath } from '$lib/llm/navigation';
  import { getLlmI18n } from '$lib/llm/i18n/context';import { createLlmGuide } from '$lib/llm/guide';
  import { benchmarkScope, metricCutoff, readScoreScope } from '$lib/llm/score-scope';
  import type { PublishedEvaluation } from '$lib/llm/schema';
@@ -14,7 +15,7 @@
  $: tests=[...new Set(eligible.map(benchmarkScope))].sort();
  $: metrics=[...new Set(eligible.filter(r=>!scope.benchmark||benchmarkScope(r)===scope.benchmark).map(r=>r.metric))].sort();
  async function set(key:keyof typeof scope,value:string){const next={...scope,[key]:value};if(key==='task'){next.benchmark='';next.metric='';next.cutoff='';}if(key==='benchmark'){next.metric='';next.cutoff='';}if(key==='metric')next.cutoff=metricCutoff(value);const url=new URL($page.url);url.searchParams.set('score',JSON.stringify(next));await goto(url,{noScroll:true,keepFocus:true});}
- $: qualityLink=(()=>{const u=new URL($page.url);u.searchParams.set('quality',JSON.stringify({task:scope.task,benchmark:scope.benchmark,language:scope.language,metric:scope.metric,ids:[]}));u.searchParams.set('benchmark-view','quality');u.searchParams.delete('research-model');u.hash='quality-title';return u.pathname+u.search+u.hash;})();
+ $: qualityLink=(()=>{const u=new URL($page.url);u.pathname=llmWorkspacePath(locale,'benchmarks');u.searchParams.set('quality',JSON.stringify({task:scope.task,benchmark:scope.benchmark,language:scope.language,metric:scope.metric,ids:[]}));u.searchParams.set('benchmark-view','quality');for(const key of ['research-model','model','panel','view'])u.searchParams.delete(key);u.hash='quality-title';return u.pathname+u.search+u.hash;})();
 </script>
 <details class="score-scope"><summary>{c.title}: <bdi>{scope.benchmark||c.all} · {scope.metric?evaluationMetricLabel(scope.metric,locale):c.all} · {scope.language||c.all}</bdi></summary>
  <div class="scope-filters">

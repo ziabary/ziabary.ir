@@ -2,7 +2,7 @@ import net from 'node:net';
 import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 
-const target = await fetch('http://127.0.0.1:9334/json/new?about:blank', { method: 'PUT' }).then((response) => response.json());
+const target = await fetch(`http://127.0.0.1:${process.env.REVIEW_BROWSER_PORT ?? '9334'}/json/new?about:blank`, { method: 'PUT' }).then((response) => response.json());
 const endpoint = new URL(target.webSocketDebuggerUrl);
 const socket = net.createConnection({ host: endpoint.hostname, port: Number(endpoint.port) });
 let buffer = Buffer.alloc(0);

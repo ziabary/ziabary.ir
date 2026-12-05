@@ -390,7 +390,8 @@
       "SGLang",
       "PyTorch",
       "JAX"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:sglang-v0-5-19",
@@ -480,7 +481,8 @@
       "SGLang",
       "PyTorch",
       "JAX"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-v0-4-1",
@@ -658,7 +660,8 @@
     ],
     "documentedNeeds": [
       "high-throughput"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:triton-v2-73-0",
@@ -751,7 +754,8 @@
       "OpenVINO",
       "Python"
     ],
-    "releaseChannel": "stable"
+    "releaseChannel": "stable",
+    "isLatest": false
   },
   {
     "id": "software-release:triton-v2-72-0",
@@ -842,7 +846,8 @@
       "PyTorch",
       "OpenVINO",
       "Python"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:tei-v1-9-4",
@@ -938,7 +943,8 @@
     "documentedNeeds": [
       "high-throughput"
     ],
-    "releaseChannel": "stable"
+    "releaseChannel": "stable",
+    "isLatest": false
   },
   {
     "id": "software-release:tei-v1-9-3",
@@ -1032,7 +1038,8 @@
     ],
     "documentedNeeds": [
       "high-throughput"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:airllm-v4-0-0",
@@ -1115,7 +1122,8 @@
       "Transformers",
       "PyTorch",
       "MLX"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:transformers-v5-18-0",
@@ -1208,7 +1216,8 @@
     "documentedBackends": [
       "PyTorch"
     ],
-    "releaseChannel": "stable"
+    "releaseChannel": "stable",
+    "isLatest": false
   },
   {
     "id": "software-release:transformers-v5-17-0",
@@ -1299,7 +1308,8 @@
     "selectionCaveat": "نوع وظیفه، حافظه و قابلیت سرویس به کلاس مدل و backend وابسته‌اند.",
     "documentedBackends": [
       "PyTorch"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:litellm-v1-103-1",
@@ -1390,7 +1400,8 @@
       "Ollama API",
       "provider APIs"
     ],
-    "releaseChannel": "stable"
+    "releaseChannel": "stable",
+    "isLatest": false
   },
   {
     "id": "software-release:litellm-v1-101-0",
@@ -1479,7 +1490,8 @@
       "OpenAI-compatible API",
       "Ollama API",
       "provider APIs"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:open-webui-v0-11-4",
@@ -1574,7 +1586,8 @@
       "Ollama API",
       "OpenAI-compatible API"
     ],
-    "releaseChannel": "stable"
+    "releaseChannel": "stable",
+    "isLatest": false
   },
   {
     "id": "software-release:open-webui-v0-11-3",
@@ -1667,7 +1680,8 @@
     "documentedBackends": [
       "Ollama API",
       "OpenAI-compatible API"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:tgi-v3-3-7",
@@ -1753,7 +1767,8 @@
     "documentedBackends": [
       "TGI",
       "PyTorch"
-    ]
+    ],
+    "isLatest": true
   },
   {
     "id": "software-release:lm-studio-0-4-24-build-1",
@@ -1840,7 +1855,8 @@
     "documentedBackends": [
       "llama.cpp",
       "MLX"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:ktransformers-v0-7-1",
@@ -1922,7 +1938,8 @@
       "evidence:audit-20260916-ktransformers-release",
       "evidence:audit-20260916-ktransformers-docs",
       "evidence:audit-20260916-ktransformers-license"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:sentence-transformers-v6-1-0",
@@ -2007,7 +2024,8 @@
       "evidence:audit-20260916-sentence-transformers-license",
       "evidence:software-sentence-transformers-v6-1-0-release"
     ],
-    "releaseChannel": "stable"
+    "releaseChannel": "stable",
+    "isLatest": false
   },
   {
     "id": "software-release:sentence-transformers-v6-0-1",
@@ -2090,7 +2108,8 @@
       "evidence:audit-20260916-sentence-transformers-release",
       "evidence:audit-20260916-sentence-transformers-docs",
       "evidence:audit-20260916-sentence-transformers-license"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:flagembedding-v1-4-2",
@@ -2171,7 +2190,8 @@
       "evidence:audit-20260916-flagembedding-release",
       "evidence:audit-20260916-flagembedding-docs",
       "evidence:audit-20260916-flagembedding-license"
-    ]
+    ],
+    "isLatest": true
   },
   {
     "id": "software-release:mlx-lm-v0-31-3",
@@ -2262,7 +2282,8 @@
     },
     "documentedBackends": [
       "MLX"
-    ]
+    ],
+    "isLatest": false
   },
   {
     "id": "software-release:vllm-v0-30-0",
@@ -5233,7 +5254,7 @@
       "TorchTPU"
     ],
     "releaseChannel": "stable",
-    "isLatest": true
+    "isLatest": false
   },
   {
     "id": "software-release:vllm-v0-32-0",
@@ -6240,7 +6261,7 @@
       ]
     },
     "selectionCaveat": "برنامه‌های متصل به API قدیمی به سازگارسازی نیاز دارند؛ پشتیبانی معماری، جای تطبیق فایل وزن و projector را نمی‌گیرد.",
-    "isLatest": true,
+    "isLatest": false,
     "releaseChannel": "stable"
   },
   {
@@ -6908,7 +6929,7 @@
       "MLX"
     ],
     "releaseChannel": "stable",
-    "isLatest": true
+    "isLatest": false
   },
   {
     "id": "software-release:llama-cpp-b12823",
@@ -7269,5 +7290,1062 @@
     "documentedBackends": [
       "llama.cpp"
     ]
+  },
+  {
+    "id": "software-release:ollama-v0-40-21",
+    "productId": "software-product:ollama",
+    "version": "v0.40.21",
+    "releasedOn": "2026-12-04",
+    "lastReviewedOn": "2026-12-05",
+    "roles": [
+      "inference-engine-library",
+      "api-server",
+      "model-manager"
+    ],
+    "environments": [
+      "desktop",
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local",
+      "cloud"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:review1205-ollama-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ollama/ollama/blob/v0.40.21/LICENSE",
+        "evidenceIds": [
+          "evidence:review1205-ollama-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-ollama-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1205-ollama-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:review1205-ollama-release",
+      "evidence:review1205-ollama-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "Qwen4 و llama.cpp b12973",
+      "evidenceIds": [
+        "evidence:review1205-ollama-release"
+      ]
+    },
+    "backendSummary": {
+      "state": "unknown"
+    },
+    "selectionCaveat": "تغییرات این نسخه ثبت شده‌اند؛ سازگاری هر مدل و سخت‌افزار باید با راهنمای همان نسخه تطبیق داده شود.",
+    "releaseChannel": "stable",
+    "isLatest": true
+  },
+  {
+    "id": "software-release:sglang-v1-0-0",
+    "productId": "software-product:sglang",
+    "version": "v1.0.0",
+    "releasedOn": "2026-12-04",
+    "lastReviewedOn": "2026-12-05",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "server",
+      "container"
+    ],
+    "operatingSystems": [
+      "Linux"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU",
+      "TPU",
+      "NPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1205-sglang-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/sgl-project/sglang/blob/v1.0.0/LICENSE",
+        "evidenceIds": [
+          "evidence:review1205-sglang-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-sglang-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1205-sglang-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:review1205-sglang-release",
+      "evidence:review1205-sglang-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "گذار به 1.0؛ حذف گزینه‌های منسوخ و کلید مستقل مدیریت",
+      "evidenceIds": [
+        "evidence:review1205-sglang-release"
+      ]
+    },
+    "backendSummary": {
+      "state": "unknown"
+    },
+    "selectionCaveat": "تغییرات این نسخه ثبت شده‌اند؛ سازگاری هر مدل و سخت‌افزار باید با راهنمای همان نسخه تطبیق داده شود.",
+    "documentedNeeds": [
+      "high-throughput"
+    ],
+    "releaseChannel": "stable",
+    "isLatest": true
+  },
+  {
+    "id": "software-release:llama-cpp-v1-1-1",
+    "productId": "software-product:llama-cpp",
+    "version": "v1.1.1",
+    "releaseChannel": "stable",
+    "releasedOn": "2026-12-04",
+    "lastReviewedOn": "2026-12-05",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "server"
+    ],
+    "operatingSystems": [],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:review1205-llama-cpp-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ggml-org/llama.cpp/blob/v1.1.1/LICENSE",
+        "evidenceIds": [
+          "evidence:review1205-llama-cpp-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-llama-cpp-license"
+        ]
+      },
+      "evidenceIds": [
+        "evidence:review1205-llama-cpp-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "targetScenario": {
+      "state": "known",
+      "value": "Qwen4، Ergo و تغییر API مدل‌های تصمیم",
+      "evidenceIds": [
+        "evidence:review1205-llama-cpp-release"
+      ]
+    },
+    "backendSummary": {
+      "state": "unknown"
+    },
+    "selectionCaveat": "تغییرات این نسخه ثبت شده‌اند؛ سازگاری هر مدل و سخت‌افزار باید با راهنمای همان نسخه تطبیق داده شود.",
+    "evidenceIds": [
+      "evidence:review1205-llama-cpp-release",
+      "evidence:review1205-llama-cpp-license"
+    ],
+    "isLatest": true
+  },
+  {
+    "id": "software-release:tensorrt-llm-v1-3-0",
+    "productId": "software-product:tensorrt-llm",
+    "version": "v1.3.0",
+    "releasedOn": "2026-11-20",
+    "lastReviewedOn": "2026-12-05",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "server",
+      "container"
+    ],
+    "operatingSystems": [
+      "Linux"
+    ],
+    "hardwareKinds": [
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1205-tensorrt-llm-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/NVIDIA/TensorRT-LLM/blob/v1.3.0/LICENSE",
+        "evidenceIds": [
+          "evidence:review1205-tensorrt-llm-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-tensorrt-llm-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1205-tensorrt-llm-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:review1205-tensorrt-llm-release",
+      "evidence:review1205-tensorrt-llm-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "پشتیبانی Rubin در وضعیت پیش‌نمایش",
+      "evidenceIds": [
+        "evidence:review1205-tensorrt-llm-release"
+      ]
+    },
+    "backendSummary": {
+      "state": "unknown"
+    },
+    "selectionCaveat": "تغییرات این نسخه ثبت شده‌اند؛ سازگاری هر مدل و سخت‌افزار باید با راهنمای همان نسخه تطبیق داده شود.",
+    "documentedNeeds": [
+      "high-throughput"
+    ],
+    "releaseChannel": "stable",
+    "isLatest": true
+  },
+  {
+    "id": "software-release:triton-v2-75-0",
+    "productId": "software-product:triton",
+    "version": "v2.75.0",
+    "releasedOn": "2026-11-17",
+    "lastReviewedOn": "2026-12-05",
+    "roles": [
+      "api-server",
+      "deployment-manager"
+    ],
+    "environments": [
+      "server",
+      "container"
+    ],
+    "operatingSystems": [
+      "Linux"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "BSD-3-Clause",
+        "evidenceIds": [
+          "evidence:software-triton-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/triton-inference-server/server/blob/v2.72.0/LICENSE",
+        "evidenceIds": [
+          "evidence:software-triton-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:software-triton-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:software-triton-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:review1205-triton-release"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "اصلاح batcher و gRPC؛ بدون کانتینر TensorRT-LLM Backend",
+      "evidenceIds": [
+        "evidence:review1205-triton-release"
+      ]
+    },
+    "backendSummary": {
+      "state": "unknown"
+    },
+    "selectionCaveat": "تغییرات این نسخه ثبت شده‌اند؛ سازگاری هر مدل و سخت‌افزار باید با راهنمای همان نسخه تطبیق داده شود.",
+    "documentedNeeds": [
+      "high-throughput"
+    ],
+    "releaseChannel": "stable",
+    "isLatest": true
+  },
+  {
+    "id": "software-release:tei-v1-10-1",
+    "productId": "software-product:tei",
+    "version": "v1.10.1",
+    "releasedOn": "2026-12-02",
+    "lastReviewedOn": "2026-12-05",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "server",
+      "container",
+      "offline-air-gapped"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1205-tei-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/huggingface/text-embeddings-inference/blob/v1.10.1/LICENSE",
+        "evidenceIds": [
+          "evidence:review1205-tei-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-tei-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1205-tei-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:review1205-tei-release",
+      "evidence:review1205-tei-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "اصلاح pooling و Transformers v5؛ تصویر HPU 1.10.1 منتشر نشده",
+      "evidenceIds": [
+        "evidence:review1205-tei-release"
+      ]
+    },
+    "backendSummary": {
+      "state": "unknown"
+    },
+    "selectionCaveat": "تغییرات این نسخه ثبت شده‌اند؛ سازگاری هر مدل و سخت‌افزار باید با راهنمای همان نسخه تطبیق داده شود.",
+    "documentedNeeds": [
+      "high-throughput"
+    ],
+    "releaseChannel": "stable",
+    "isLatest": true
+  },
+  {
+    "id": "software-release:airllm-v4-0-1",
+    "productId": "software-product:airllm",
+    "version": "v4.0.1",
+    "releasedOn": "2026-11-23",
+    "lastReviewedOn": "2026-12-05",
+    "roles": [
+      "inference-engine-library"
+    ],
+    "environments": [
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1205-airllm-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/lyogavin/airllm/blob/v4.0.1/LICENSE",
+        "evidenceIds": [
+          "evidence:review1205-airllm-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-airllm-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1205-airllm-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:review1205-airllm-release",
+      "evidence:review1205-airllm-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "اصلاح برآورد فضای دیسک و فشرده‌سازی ماتریس‌ها",
+      "evidenceIds": [
+        "evidence:review1205-airllm-release"
+      ]
+    },
+    "backendSummary": {
+      "state": "unknown"
+    },
+    "selectionCaveat": "تغییرات این نسخه ثبت شده‌اند؛ سازگاری هر مدل و سخت‌افزار باید با راهنمای همان نسخه تطبیق داده شود.",
+    "releaseChannel": "stable",
+    "isLatest": true
+  },
+  {
+    "id": "software-release:transformers-v5-26-0",
+    "productId": "software-product:transformers",
+    "version": "v5.26.0",
+    "releasedOn": "2026-12-04",
+    "lastReviewedOn": "2026-12-05",
+    "roles": [
+      "inference-engine-library",
+      "api-server"
+    ],
+    "environments": [
+      "desktop",
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1205-transformers-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/huggingface/transformers/blob/v5.26.0/LICENSE",
+        "evidenceIds": [
+          "evidence:review1205-transformers-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-transformers-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1205-transformers-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:review1205-transformers-release",
+      "evidence:review1205-transformers-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "معماری‌های Qwen4 و Molmo3",
+      "evidenceIds": [
+        "evidence:review1205-transformers-release"
+      ]
+    },
+    "backendSummary": {
+      "state": "unknown"
+    },
+    "selectionCaveat": "تغییرات این نسخه ثبت شده‌اند؛ سازگاری هر مدل و سخت‌افزار باید با راهنمای همان نسخه تطبیق داده شود.",
+    "releaseChannel": "stable",
+    "isLatest": true
+  },
+  {
+    "id": "software-release:litellm-v1-112-2",
+    "productId": "software-product:litellm",
+    "version": "v1.112.2",
+    "releasedOn": "2026-12-04",
+    "lastReviewedOn": "2026-12-05",
+    "roles": [
+      "gateway",
+      "api-server"
+    ],
+    "environments": [
+      "server",
+      "container",
+      "cloud-service"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU"
+    ],
+    "localOrCloud": [
+      "local",
+      "cloud"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:review1205-litellm-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/BerriAI/litellm/blob/v1.112.2/LICENSE",
+        "evidenceIds": [
+          "evidence:review1205-litellm-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-litellm-license"
+        ]
+      },
+      "restrictions": [
+        "MIT مربوط به بخش عمومی مخزن است؛ enterprise/ مجوز جدا دارد. قابلیت تجاری خودکار به هسته نسبت داده نمی‌شود."
+      ],
+      "evidenceIds": [
+        "evidence:review1205-litellm-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:review1205-litellm-release",
+      "evidence:review1205-litellm-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "اصلاح احراز هویت؛ تنظیم GEMINI_API_BASE برای مسیر agents",
+      "evidenceIds": [
+        "evidence:review1205-litellm-release"
+      ]
+    },
+    "backendSummary": {
+      "state": "unknown"
+    },
+    "selectionCaveat": "تغییرات این نسخه ثبت شده‌اند؛ سازگاری هر مدل و سخت‌افزار باید با راهنمای همان نسخه تطبیق داده شود.",
+    "releaseChannel": "stable",
+    "isLatest": true
+  },
+  {
+    "id": "software-release:open-webui-v0-13-5",
+    "productId": "software-product:open-webui",
+    "version": "v0.13.5",
+    "releasedOn": "2026-11-25",
+    "lastReviewedOn": "2026-12-05",
+    "roles": [
+      "user-interface"
+    ],
+    "environments": [
+      "server",
+      "container",
+      "kubernetes",
+      "offline-air-gapped"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU"
+    ],
+    "localOrCloud": [
+      "local",
+      "hybrid"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Open WebUI License",
+        "evidenceIds": [
+          "evidence:review1205-open-webui-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/open-webui/open-webui/blob/v0.13.5/LICENSE",
+        "evidenceIds": [
+          "evidence:review1205-open-webui-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "restricted",
+        "evidenceIds": [
+          "evidence:review1205-open-webui-license"
+        ],
+        "note": "شرایط برند و استثناهای متن مجوز اعمال می‌شود."
+      },
+      "restrictions": [
+        "شرط حفظ برند و استثناهای آن در LICENSE؛ این نسخه نباید MIT یا BSD بدون شرط معرفی شود."
+      ],
+      "evidenceIds": [
+        "evidence:review1205-open-webui-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:review1205-open-webui-release",
+      "evidence:review1205-open-webui-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "فضای پروژه، دستورهای پروژه و انتخاب خودکار مدل",
+      "evidenceIds": [
+        "evidence:review1205-open-webui-release"
+      ]
+    },
+    "backendSummary": {
+      "state": "unknown"
+    },
+    "selectionCaveat": "تغییرات این نسخه ثبت شده‌اند؛ سازگاری هر مدل و سخت‌افزار باید با راهنمای همان نسخه تطبیق داده شود.",
+    "releaseChannel": "stable",
+    "isLatest": true
+  },
+  {
+    "id": "software-release:ktransformers-v0-7-2",
+    "productId": "software-product:ktransformers",
+    "version": "v0.7.2",
+    "releasedOn": "2026-10-15",
+    "lastReviewedOn": "2026-12-05",
+    "roles": [
+      "inference-engine-library"
+    ],
+    "environments": [
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1205-ktransformers-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/kvcache-ai/ktransformers/blob/v0.7.2/LICENSE",
+        "evidenceIds": [
+          "evidence:review1205-ktransformers-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-ktransformers-license"
+        ]
+      },
+      "evidenceIds": [
+        "evidence:review1205-ktransformers-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "targetScenario": {
+      "state": "known",
+      "value": "LoRA برای DeepSeek-V4-Flash؛ expertهای MXFP4 روی CPU",
+      "evidenceIds": [
+        "evidence:review1205-ktransformers-release"
+      ]
+    },
+    "backendSummary": {
+      "state": "unknown"
+    },
+    "selectionCaveat": "تغییرات این نسخه ثبت شده‌اند؛ سازگاری هر مدل و سخت‌افزار باید با راهنمای همان نسخه تطبیق داده شود.",
+    "evidenceIds": [
+      "evidence:review1205-ktransformers-release",
+      "evidence:review1205-ktransformers-license"
+    ],
+    "releaseChannel": "stable",
+    "isLatest": true
+  },
+  {
+    "id": "software-release:sentence-transformers-v6-3-0",
+    "productId": "software-product:sentence-transformers",
+    "version": "v6.3.0",
+    "releasedOn": "2026-11-11",
+    "lastReviewedOn": "2026-12-05",
+    "roles": [
+      "inference-engine-library"
+    ],
+    "environments": [
+      "workstation",
+      "server"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1205-sentence-transformers-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/huggingface/sentence-transformers/blob/v6.3.0/LICENSE",
+        "evidenceIds": [
+          "evidence:review1205-sentence-transformers-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-sentence-transformers-license"
+        ]
+      },
+      "evidenceIds": [
+        "evidence:review1205-sentence-transformers-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "targetScenario": {
+      "state": "known",
+      "value": "آموزش pooling چندبرداری و اجرای AWS Neuron",
+      "evidenceIds": [
+        "evidence:review1205-sentence-transformers-release"
+      ]
+    },
+    "backendSummary": {
+      "state": "unknown"
+    },
+    "selectionCaveat": "تغییرات این نسخه ثبت شده‌اند؛ سازگاری هر مدل و سخت‌افزار باید با راهنمای همان نسخه تطبیق داده شود.",
+    "evidenceIds": [
+      "evidence:review1205-sentence-transformers-release",
+      "evidence:review1205-sentence-transformers-license"
+    ],
+    "releaseChannel": "stable",
+    "isLatest": true
+  },
+  {
+    "id": "software-release:mlx-lm-v0-32-2",
+    "productId": "software-product:mlx-lm",
+    "version": "v0.32.2",
+    "lastReviewedOn": "2026-12-05",
+    "roles": [
+      "inference-engine-library"
+    ],
+    "environments": [
+      "desktop",
+      "workstation"
+    ],
+    "operatingSystems": [
+      "macOS"
+    ],
+    "hardwareKinds": [
+      "Apple silicon"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "MIT",
+        "evidenceIds": [
+          "evidence:review1205-mlx-lm-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://github.com/ml-explore/mlx-lm/blob/v0.32.2/LICENSE",
+        "evidenceIds": [
+          "evidence:review1205-mlx-lm-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-mlx-lm-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1205-mlx-lm-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "selectionCaveat": "تغییرات این نسخه ثبت شده‌اند؛ سازگاری هر مدل و سخت‌افزار باید با راهنمای همان نسخه تطبیق داده شود.",
+    "documentedNeeds": [
+      "text generation",
+      "streaming",
+      "quantization",
+      "prompt caching",
+      "low-rank and full fine-tuning",
+      "distributed inference"
+    ],
+    "evidenceIds": [
+      "evidence:review1205-mlx-lm-release",
+      "evidence:review1205-mlx-lm-license"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "اصلاح attention مدل MiMo و ماسک SMM",
+      "evidenceIds": [
+        "evidence:review1205-mlx-lm-release"
+      ]
+    },
+    "backendSummary": {
+      "state": "unknown"
+    },
+    "releasedOn": "2026-10-16",
+    "releaseChannel": "stable",
+    "isLatest": true
+  },
+  {
+    "id": "software-release:lm-studio-0-4-30-build-2",
+    "productId": "software-product:lm-studio",
+    "version": "0.4.30 Build 2",
+    "releasedOn": "2026-12-05",
+    "lastReviewedOn": "2026-12-05",
+    "roles": [
+      "user-interface",
+      "model-manager",
+      "api-server"
+    ],
+    "environments": [
+      "desktop",
+      "workstation"
+    ],
+    "operatingSystems": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "hardwareKinds": [
+      "CPU",
+      "GPU"
+    ],
+    "localOrCloud": [
+      "local"
+    ],
+    "offlineOperation": {
+      "state": "unknown"
+    },
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "LM Studio Terms of Use",
+        "evidenceIds": [
+          "evidence:software-lm-studio-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://lmstudio.ai/terms",
+        "evidenceIds": [
+          "evidence:software-lm-studio-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "unknown",
+        "note": "شرایط هسته، خدمات پولی و ارائه به اشخاص ثالث باید جدا بررسی شوند."
+      },
+      "evidenceIds": [
+        "evidence:software-lm-studio-license"
+      ]
+    },
+    "maintenanceStatus": "active",
+    "evidenceIds": [
+      "evidence:review1205-lm-studio-release"
+    ],
+    "targetScenario": {
+      "state": "known",
+      "value": "برآورد حافظهٔ GGUF با جدول‌های lazy-read و تنظیمات Qwen4",
+      "evidenceIds": [
+        "evidence:review1205-lm-studio-release"
+      ]
+    },
+    "backendSummary": {
+      "state": "unknown"
+    },
+    "selectionCaveat": "نسخهٔ برنامه و موتورهای افزونه جدا هستند؛ تنظیمات Splash به مدل و macOS وابسته‌اند.",
+    "documentedBackends": [
+      "llama.cpp",
+      "MLX"
+    ],
+    "releaseChannel": "stable",
+    "isLatest": true
   }
 ]

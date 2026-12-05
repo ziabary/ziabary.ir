@@ -1,3 +1,4 @@
+import llmReadingContent from '../../../content/guides/llm-reading.json';
 import { llmDataset, llmDatasetUpdatedOn } from '../../../data/llm/generated/repository.v1';
 import type {
   ApplicationTaxon,
@@ -272,39 +273,8 @@ const existingContentLinks: ExistingContentLink[] = [
     href: '/articles/targoman-transformer-update/', roles: ['planned-article']
   }
 ];
-const viewRelatedContent: Record<string, Array<{ contentId: string; anchorId?: string }>> = {
-  'model-catalog': [
-    { contentId: 'int8-or-fp8-real-gpu-support', anchorId: "حافظه-وزن-ها-تمام-حافظه-مورد-نیاز-نیست" }
-  ],
-  'model-suitability': [
-    { contentId: 'rag-cag-kag-fine-tuning-instruction-tuning' }
-  ],
-  'hardware-feasibility': [
-    { contentId: 'int8-or-fp8-real-gpu-support', anchorId: "حافظه-وزن-ها-تمام-حافظه-مورد-نیاز-نیست" },
-    { contentId: 'pcie-gpu-server-selection', anchorId: "cpu-ram-ذخیره-سازی-و-شبکه-را-از-روی-جریان-داده-انتخاب-کنید" }
-  ],
-  'software-products': [
-    { contentId: 'gpu-inference-latency-throughput', anchorId: "چه-ظرفیتی-واقعا-قابل-فروش-یا-استفاده-است" }
-  ],
-  'deployment-compatibility': [
-    { contentId: 'int8-or-fp8-real-gpu-support', anchorId: "از-مشخصات-کارت-تا-کرنل-قابل-اجرا" },
-    { contentId: 'gpu-server-platform-components', anchorId: "ذخیره-سازی" }
-  ],
-  benchmarks: [
-    { contentId: 'gpu-inference-latency-throughput', anchorId: "وقتی-می-گوییم-سریع-چه-چیزی-را-اندازه-می-گیریم" },
-    { contentId: 'int8-or-fp8-real-gpu-support', anchorId: "تغییر-قالب-و-ارزیابی-کیفیت" }
-  ],
-  'specialized-models': []
-};
-const viewReadingArticles: Record<string, string[]> = {
-  'model-catalog': ['right-model-size-for-the-task', 'four-bit-model-quantization'],
-  'model-suitability': ['right-model-size-for-the-task', 'enterprise-rag-model-embedding-reranker', 'code-completion-assistant-and-agent', 'evaluating-language-models-for-persian'],
-  'hardware-feasibility': ['llms-on-rtx-4090-24gb-vs-48gb', 'four-bit-model-quantization', 'airllm-layer-wise-inference', 'what-does-100-concurrent-users-mean-for-an-ai-assistant'],
-  'software-products': ['ollama-vllm-sglang-or-llama-cpp', 'single-user-to-enterprise-llm-serving', 'true-llm-cost-buy-rent-or-api'],
-  'deployment-compatibility': ['four-bit-model-quantization', 'airllm-layer-wise-inference', 'ollama-vllm-sglang-or-llama-cpp'],
-  benchmarks: ['evaluating-language-models-for-persian', 'single-user-to-enterprise-llm-serving', 'ollama-vllm-sglang-or-llama-cpp'],
-  'specialized-models': ['enterprise-rag-model-embedding-reranker', 'right-model-size-for-the-task', 'evaluating-language-models-for-persian']
-};
+const viewRelatedContent: Record<string, Array<{contentId:string;anchorId?:string}>> = llmReadingContent.related;
+const viewReadingArticles: Record<string,string[]> = llmReadingContent.reading;
 const llmArticleSlugs = llmEditionSlugs(locale);
 const llmRepository: LlmGuideRepository = llmDataset;
 return { llmGuideCollection, llmDatasetUpdatedOn, applications, modelFamilyCandidates, guideParameterBands, engineCandidates, softwareProductCandidates, executionMethodCandidates, parallelismCandidates, existingContentLinks, viewRelatedContent, viewReadingArticles, llmArticleSlugs, llmRepository };

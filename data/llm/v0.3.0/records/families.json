@@ -412,5 +412,37 @@
     "evidenceIds": [
       "evidence:review1128-tencent-wepocketmodel-1-0-2b-card"
     ]
+  },
+  {
+    "id": "family:amazon-ergo",
+    "name": "amazon-ergo",
+    "publisher": "Amazon FMR",
+    "evidenceIds": [
+      "evidence:review1205-amazon-ergo-card"
+    ]
+  },
+  {
+    "id": "family:molmo",
+    "name": "molmo",
+    "publisher": "Ai2",
+    "evidenceIds": [
+      "evidence:review1205-allenai-molmo3-4b-card"
+    ]
+  },
+  {
+    "id": "family:tencent-yuanbao",
+    "name": "tencent-yuanbao",
+    "publisher": "Tencent",
+    "evidenceIds": [
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-card"
+    ]
+  },
+  {
+    "id": "family:tulu",
+    "name": "tulu",
+    "publisher": "Ai2",
+    "evidenceIds": [
+      "evidence:review1205-allenai-dr-tulu2-4b-card"
+    ]
   }
 ]

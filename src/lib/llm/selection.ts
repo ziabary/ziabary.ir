@@ -1,3 +1,4 @@
+import { llmDestinationForView, llmWorkspaceHref } from './navigation';
 import type { LlmViewConfig, LlmViewRow } from './views';
 import type { FilterSelections, SortDirection } from './filtering';
 import type { ResearchControls } from './research-views';
@@ -39,6 +40,8 @@ export function readTableSelection(value: string | null, config: LlmViewConfig, 
 
 /** Keep the current edition and shared selection while navigating guide sections. */
 export function llmSelectionHref(current: URL, changes: Record<string, string | null>, hash: string) {
+  const view = changes.view;
+  if (view && llmDestinationForView[view]) return llmWorkspaceHref(current,llmDestinationForView[view],changes,hash);
   const url = new URL(current);
   for (const [key, value] of Object.entries(changes)) {
     if (value === null) url.searchParams.delete(key); else url.searchParams.set(key, value);

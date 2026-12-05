@@ -11,17 +11,20 @@
   import { llmTopicSlug, llmBase } from '$lib/llm/editions';
   import { hasLlmPreview } from '$lib/draft-preview.mjs';
   import { createLlmResearch } from '$lib/llm/research';
+  import { llmWorkspaceHref } from '$lib/llm/navigation';
+  import { findNamedGpu } from '$lib/llm/gpu-scenario';
+  import { catalogGpus } from '$lib/llm/gpu-recommendations';
   import { llmSelectionHref } from '$lib/llm/selection';
   import type { LlmGuideRepository, ModelVersion } from '$lib/llm/schema';
   import { QUICK_QUESTIONS, wizardAnswerErrors, wizardOptions, numericRules, wizardComplete, buildWizardResult, wizardMemory, wizardQuestions, visibleQuestion, changeWizard, cleanWizard, positive, localized, articleTopics, wizardTableHref, WIZARD_VERSION, type WizardAnswers, type AnswerStatus, type MemoryEstimate } from '$lib/llm/wizard';
   export let repository: LlmGuideRepository;
-  export let onOpenModel: (id:string,panel?:string)=>void;
+  export let onOpenModel: (id:string,panel?:string,selection?:Record<string,string|null>)=>void;
   const i18n=getLlmI18n(),{locale,numberFormat}=i18n,c=contactCopy[locale];
   const L=(fa:string,en:string,es:string)=>localized([fa,en,es],locale);
   const n=new Intl.NumberFormat(numberFormat,{maximumFractionDigits:2});
   const {research,calculateMemory}=createLlmResearch(i18n);
   const stages=L('کار شما|ورودی و خروجی|حجم استفاده|محل اجرا|بودجه و نگهداری|معیار موفقیت','Your task|Inputs and outputs|Usage|Deployment|Budget and maintenance|Success criteria','Su tarea|Entradas y salidas|Uso|Despliegue|Presupuesto y mantenimiento|Criterios de éxito').split('|');
-  let detailed=false;
+  let detailed=false,questionIndex=0;
   let answers:WizardAnswers={},statuses:Record<string,AnswerStatus>={},step=0,ready=false,finished=false,opened=false;
   let dialog:HTMLDialogElement,heading:HTMLHeadingElement,resultHeading:HTMLHeadingElement,reopenButton:HTMLButtonElement;
   let briefArea:HTMLTextAreaElement;
@@ -44,7 +47,9 @@
   let startElement:HTMLElement;
   $: displayedStages=detailed?stages:[stages[0],stages[1],stages[3]];
   const quickStep=(id:string)=>['task','writingTask','codingMode','sourceLanguage','sourceLanguages','outputLanguage','outputLanguages'].includes(id)?0:['sources','archiveRole','format','mediaType','inputSize','mode'].includes(id)?1:2;
-  $: currentQuestions=wizardQuestions.filter(q=>(detailed?q.step===step:QUICK_QUESTIONS.includes(q.id)&&quickStep(q.id)===step)&&visibleQuestion(q,answers,locale)&&(answers.task||q.id==='task'));
+  $: stageQuestions=wizardQuestions.filter(q=>(detailed?q.step===step:QUICK_QUESTIONS.includes(q.id)&&quickStep(q.id)===step)&&visibleQuestion(q,answers,locale)&&(answers.task||q.id==='task'));
+  $: if(stageQuestions.length&&questionIndex>=stageQuestions.length)questionIndex=stageQuestions.length-1;
+  $: currentQuestions=stageQuestions.slice(questionIndex,questionIndex+1);
   $: canContinue=!!answers.task&&Object.keys(inputErrors).length===0;
   $: result=buildWizardResult(repository,answers,locale,modelMemory,statuses);
   $: articleLinks=result.articles.map(articleLink).filter((x):x is NonNullable<typeof x>=>!!x);
@@ -64,10 +69,10 @@
     [answers.mode==='batch'?L('شکل خروجی','Output format','Formato de salida'):L('زمان پاسخ کامل','Full answer target','Objetivo de respuesta completa'),value(answers.mode==='batch'?'output':'fullResponse')]
   ];
   $: brief=[L('طرح شروع بر اساس پاسخ‌های شما','Starting plan based on your answers','Plan inicial según sus respuestas'),...answerRows.map(x=>`${x.title}: ${x.value} [${statusLabel(x.status)}]`),...result.candidates.map(x=>`${x.model.exactName} (${x.model.id}; ${x.model.version}) — ${x.reason} ${x.runtimeReason??''}\n${x.runtimeUrl??''}\n${x.source}`),...result.apiCandidates.map(x=>`${x.name} · ${x.provider} · ${x.snapshot} · ${x.endpoint}\n${x.reason} ${x.limit}\n${x.sourceUrl}`),...result.specialists.map(x=>`${x.model.exactName} — ${x.reason}`),result.deployment,result.costPlan,...result.testPlan,...result.decisions.map(d=>[d.conclusion,...d.because,...d.assumptions].join(' ')),...result.memoryScenarios.map(s=>s.assumptions+' '+s.memory.budgetGiB+' GiB'),...result.unknowns,`${L('نسخهٔ قواعد','Decision rules','Reglas')}: ${result.version}; ${L('بازبینی عرضه‌های جدید','New-release review','Revisión de nuevas versiones')}: ${result.catalogReviewed}`].join('\n\n');
-  $: if(ready) saveProgress(answers,statuses,step,finished,detailed);
-  function saveProgress(currentAnswers:WizardAnswers,currentStatuses:Record<string,AnswerStatus>,currentStep:number,currentFinished:boolean,currentDetailed=false){
+  $: if(ready) saveProgress(answers,statuses,step,finished,detailed,questionIndex);
+  function saveProgress(currentAnswers:WizardAnswers,currentStatuses:Record<string,AnswerStatus>,currentStep:number,currentFinished:boolean,currentDetailed=false,currentQuestion=0){
     try {
-      if(Object.keys(currentAnswers).length) localStorage.setItem(storageKey,JSON.stringify({version:WIZARD_VERSION,answers:currentAnswers,statuses:currentStatuses,step:currentStep,finished:currentFinished,detailed:currentDetailed}));
+      if(Object.keys(currentAnswers).length) localStorage.setItem(storageKey,JSON.stringify({version:WIZARD_VERSION,answers:currentAnswers,statuses:currentStatuses,step:currentStep,finished:currentFinished,detailed:currentDetailed,questionIndex:currentQuestion}));
       else localStorage.removeItem(storageKey);
       storageUnavailable=false;
       // Retire the old session copy only after the persistent write/removal succeeds.
@@ -83,6 +88,7 @@
       answers=cleanWizard(saved.answers,locale);
       statuses=Object.fromEntries(Object.entries(saved.statuses??{}).filter(([key,v])=>wizardQuestions.some(q=>q.id===key)&&['declared','estimate','measured','unknown'].includes(String(v)))) as Record<string,AnswerStatus>;
       step=Math.max(0,Math.min(detailed?5:2,Number(saved.step)||0));
+      questionIndex=Math.max(0,Math.min(50,Number(saved.questionIndex)||0));
       finished=saved.finished===true&&(answers.task==='unknown'||wizardComplete(answers,locale));
       if(saved.finished&&!finished&&answers.task!=='unknown')step=wizardQuestions.find(q=>visibleQuestion(q,answers,locale)&&!answers[q.id])?.step??0;
     } else {
@@ -123,7 +129,15 @@
     answers=cleanWizard({...answers,...numericDrafts},locale);finished=false;copyStatus='';statuses={...statuses,[id]:'estimate'};
   }
   function multi(id:string,value:string){const old=(answers[id]??'').split('|').filter(v=>v&&v!=='unknown');const next=old.includes(value)?old.filter(v=>v!==value):[...old,value];if(id==='success'&&next.length>3)return;choose(id,next.join('|'));}
-  async function move(next:number){step=next;await tick();heading?.focus();heading?.scrollIntoView({block:'start',behavior:'smooth'});}
+  async function move(next:number){step=next;questionIndex=0;await tick();heading?.focus();heading?.scrollIntoView({block:'start',behavior:'smooth'});}
+  async function nextQuestion(){
+    if(questionIndex<stageQuestions.length-1){questionIndex+=1;await tick();startElement?.querySelector<HTMLInputElement>('.question input')?.focus();}
+    else await move(step+1);
+  }
+  async function previousQuestion(){
+    if(questionIndex>0){questionIndex-=1;await tick();startElement?.querySelector<HTMLInputElement>('.question input')?.focus();}
+    else if(step>0)await move(step-1);
+  }
   async function showResult(){
     const missing=wizardQuestions.find(q=>visibleQuestion(q,answers,locale)&&inputErrors[q.id]);
     if(!answers.task)return;
@@ -134,7 +148,18 @@
   async function reset(){closeResult();detailed=false;answers={};numericDrafts={};statuses={};finished=false;helpOpen={};copyStatus='';saveProgress({}, {}, 0, false);await move(0);startElement?.scrollIntoView({block:'start',behavior:'smooth'});}
   function modelMemory(model:ModelVersion,a:WizardAnswers):MemoryEstimate|undefined {return wizardMemory(model,a,research.artifacts,calculateMemory);}
 
-  function memoryHref(model:ModelVersion){const mem=modelMemory(model,answers);return llmSelectionHref($page.url,{view:'hardware-feasibility','research-model':model.id,preset:null,'r_hardware-feasibility':JSON.stringify({method:answers.hardware==='cpu'?'cpu':'gpu',...(mem?{context:mem.context,active:mem.active}:{}),model:model.id})},'hardware-feasibility');}
+  function memoryHref(model:ModelVersion){
+    const mem=modelMemory(model,answers);
+    const selectedGpu=findNamedGpu(answers.gpuName??'',catalogGpus);
+    return llmWorkspaceHref($page.url,'gpu',{model:model.id,panel:null,view:null,'gpu-mode':'model',
+      ...(mem?{'llm-context':String(mem.context),'llm-active':String(mem.active),'llm-quant':mem.quantization}:{}),
+      ...(selectedGpu?{'llm-gpu':selectedGpu.id}:{})});
+  }
+  function openCandidate(model:ModelVersion,panel='overview'){
+    const selectionUrl=new URL(memoryHref(model),$page.url);
+    const selection=Object.fromEntries([...selectionUrl.searchParams].filter(([key])=>key.startsWith('llm-')));
+    closeResult();onOpenModel(model.id,panel,selection);
+  }
   function gpuHref(){const estimates=result.candidates.flatMap(c=>c.memory?[c.memory.budgetGiB]:[]);return `${llmBase(locale)}/guides/gpu-selection/${estimates.length?'?gpu-min-memory='+Math.ceil(Math.max(...estimates)):''}#gpu-comparison-table`;}
   function runtimeLicense(engine:string|undefined){
     const product=repository.softwareProducts.find(p=>p.name.toLowerCase()===engine?.toLowerCase());
@@ -177,9 +202,9 @@
     {/each}
     </div>
     <nav class="step-actions" aria-label={L('حرکت بین مراحل','Move between stages','Cambiar de etapa')}>
-      {#if step>0}<button on:click={()=>move(step-1)}>{c.back}</button>{/if}
+      {#if step>0||questionIndex>0}<button on:click={previousQuestion}>{c.back}</button>{/if}
       <button class="primary" disabled={!canContinue} on:click={showResult}>{L('مشاهدهٔ پیشنهاد اولیه','View initial plan','Ver propuesta inicial')}</button>
-      {#if step<(detailed?5:2)}<button disabled={!canContinue} on:click={()=>move(step+1)}>{c.next}</button>{/if}
+      {#if step<(detailed?5:2)||questionIndex<stageQuestions.length-1}<button disabled={!canContinue} on:click={nextQuestion}>{c.next}</button>{/if}
       {#if !detailed&&answers.task}<button on:click={refine}>{L('دقیق‌ترکردن پیشنهاد','Refine the plan','Afinar la propuesta')}</button>{/if}
       {#if answers.task}<button class="text-button" on:click={reset}>{c.reset}</button>{/if}
     </nav>
@@ -195,7 +220,7 @@
     {#if result.discovery}<p>{L('خلاصه‌کردن نامه، استخراج مبلغ فاکتور یا یافتن بند آیین‌نامه را انتخاب کنید. خروجی درست را با کسی مشخص کنید که همان کار را انجام می‌دهد؛ سپس به پرسش اول برگردید.','Choose a letter summary, invoice amount extraction or policy lookup. Define a correct output with the person doing the work, then return to the first question.','Elija resumir cartas, extraer importes o consultar normas. Defina la respuesta correcta con quien realiza la tarea y vuelva a la primera pregunta.')}</p>{/if}
     {#if !result.discovery}<section class="explanation"><h3>{L('پیشنهاد شروع','Where to start','Por dónde empezar')}</h3><p>{result.rationale}</p>{#each result.decisions.filter(d=>d.status==='not-feasible') as blocker}<p class="feedback">{blocker.conclusion}</p>{/each}</section>{/if}
     <details class="basis"><summary>{L('اطلاعاتی که وارد کرده‌اید','Your supplied information','Información que ha proporcionado')}</summary><dl>{#each answerRows as item}<div><dt>{item.title}</dt><dd>{item.value} · {statusLabel(item.status)}</dd></div>{/each}</dl><button on:click={()=>{closeResult();finished=false;move(0);}}>{c.edit}</button></details>
-    {#if result.candidates.length}<section class="result-row"><header><span class="row-number">{n.format(1)}</span><h3>{answers.task==='coding'?L('مدل کدنویسی','Coding model','Modelo de código'):answers.writingTask==='translation'?L('مدل ترجمه','Translation model','Modelo de traducción'):L('مدل پاسخ‌گو','Answer model','Modelo de respuesta')}</h3><p>{L('گزینه‌های آزمون','Candidates to test','Candidatos para probar')}</p></header><div class="row-content"><div class="candidate-grid">{#each result.candidates as candidate,i}<article class="candidate" data-model={candidate.model.id}><small>{i===0?L('شروع مقایسه','Start here','Punto de partida'):L('گزینهٔ مقایسه','Compare with','Compare con')}</small><h4><bdi>{candidate.model.exactName}</bdi></h4><p>{candidate.reason}</p>{#if candidate.difference}<p>{candidate.difference}</p>{/if}{#if candidate.taskReport}<p><a href={candidate.taskReport.href} target="_blank" rel="noopener"><bdi>{candidate.taskReport.label}</bdi> ↗</a></p>{/if}{#if candidate.runtimeReason}<p class="limitation">{candidate.runtimeReason}</p>{/if}{#if candidate.limit}<p class="limitation">{candidate.limit}</p>{/if}<a href={candidate.source} target="_blank" rel="noopener">{L('منبع و نسخهٔ مدل','Model source and revision','Fuente y versión del modelo')} ↗</a>{#if locale!=='fa'&&candidate.license!=='permissive'}<p class="limitation">{candidate.license==='noncommercial'?L('','Research candidate; the recorded terms prohibit commercial use.','Candidato de investigación; los términos registrados prohíben el uso comercial.'):L('','Check model terms for your chosen use before deployment.','Revise los términos para el uso elegido antes de desplegar.')}{#if candidate.model.license.url.state==='known'} <a href={candidate.model.license.url.value}>{candidate.model.license.name.state==='known'?candidate.model.license.name.value:L('','Model terms','Términos del modelo')}</a>{/if}</p>{/if}</article>{/each}</div><p class="small">{L('حجم فایل وزن، حافظهٔ کامل اجرا نیست؛ حافظهٔ بار و زمان پاسخ در مرحلهٔ پایلوت سنجیده می‌شوند.','Weight files do not represent total runtime memory; workload memory and latency are measured in the pilot.','Los pesos no son toda la memoria de ejecución; memoria de carga y latencia se miden en el piloto.')}</p><a class="table-result" href={tableHref} on:click={closeResult}>{L('مقایسهٔ همین مدل‌ها در جدول','Compare these exact models in the table','Comparar estos modelos en la tabla')} ←</a></div></section>{:else if !result.discovery&&answers.deployment!=='api'}<p>{L('طول متن و حافظهٔ آزاد را بررسی کنید. اگر این مشخصات درست‌اند، کوتاه‌کردن ورودی یا فراهم‌کردن حافظهٔ بیشتر می‌تواند گزینه‌های دیگری در اختیار شما بگذارد.','Review input, memory and task constraints. With fixed existing hardware, candidates exceeding the memory estimate are omitted; a third model is not forced.','Revise entrada, memoria y tarea. Con hardware fijo se omiten candidatos que superan la estimación; no se fuerza un tercer modelo.')}</p>{/if}
+    {#if result.candidates.length}<section class="result-row"><header><span class="row-number">{n.format(1)}</span><h3>{answers.task==='coding'?L('مدل کدنویسی','Coding model','Modelo de código'):answers.writingTask==='translation'?L('مدل ترجمه','Translation model','Modelo de traducción'):L('مدل پاسخ‌گو','Answer model','Modelo de respuesta')}</h3><p>{L('گزینه‌های آزمون','Candidates to test','Candidatos para probar')}</p></header><div class="row-content"><div class="candidate-grid">{#each result.candidates as candidate,i}<article class="candidate" data-model={candidate.model.id}><small>{i===0?L('شروع مقایسه','Start here','Punto de partida'):L('گزینهٔ مقایسه','Compare with','Compare con')}</small><h4><bdi>{candidate.model.exactName}</bdi></h4><div class="candidate-actions"><button type="button" on:click={()=>openCandidate(candidate.model)}>{L('پروندهٔ مدل','Model profile','Ficha del modelo')}</button><a href={memoryHref(candidate.model)} on:click={closeResult}>{L('بررسی روی GPU','Check on GPU','Comprobar en GPU')}</a></div><p>{candidate.reason}</p>{#if candidate.difference}<p>{candidate.difference}</p>{/if}{#if candidate.taskReport}<p><a href={candidate.taskReport.href} target="_blank" rel="noopener"><bdi>{candidate.taskReport.label}</bdi> ↗</a></p>{/if}{#if candidate.runtimeReason}<p class="limitation">{candidate.runtimeReason}</p>{/if}{#if candidate.limit}<p class="limitation">{candidate.limit}</p>{/if}<a href={candidate.source} target="_blank" rel="noopener">{L('منبع و نسخهٔ مدل','Model source and revision','Fuente y versión del modelo')} ↗</a>{#if locale!=='fa'&&candidate.license!=='permissive'}<p class="limitation">{candidate.license==='noncommercial'?L('','Research candidate; the recorded terms prohibit commercial use.','Candidato de investigación; los términos registrados prohíben el uso comercial.'):L('','Check model terms for your chosen use before deployment.','Revise los términos para el uso elegido antes de desplegar.')}{#if candidate.model.license.url.state==='known'} <a href={candidate.model.license.url.value}>{candidate.model.license.name.state==='known'?candidate.model.license.name.value:L('','Model terms','Términos del modelo')}</a>{/if}</p>{/if}</article>{/each}</div><p class="small">{L('حجم فایل وزن، حافظهٔ کامل اجرا نیست؛ حافظهٔ بار و زمان پاسخ در مرحلهٔ پایلوت سنجیده می‌شوند.','Weight files do not represent total runtime memory; workload memory and latency are measured in the pilot.','Los pesos no son toda la memoria de ejecución; memoria de carga y latencia se miden en el piloto.')}</p><a class="table-result" href={tableHref} on:click={closeResult}>{L('مقایسهٔ همین مدل‌ها در جدول','Compare these exact models in the table','Comparar estos modelos en la tabla')} ←</a></div></section>{:else if !result.discovery&&answers.deployment!=='api'}<p>{L('طول متن و حافظهٔ آزاد را بررسی کنید. اگر این مشخصات درست‌اند، کوتاه‌کردن ورودی یا فراهم‌کردن حافظهٔ بیشتر می‌تواند گزینه‌های دیگری در اختیار شما بگذارد.','Review input, memory and task constraints. With fixed existing hardware, candidates exceeding the memory estimate are omitted; a third model is not forced.','Revise entrada, memoria y tarea. Con hardware fijo se omiten candidatos que superan la estimación; no se fuerza un tercer modelo.')}</p>{/if}
     {#if result.apiCandidates.length}<section class="result-row"><header><h3>{L('خدمت API','API service','Servicio API')}</h3><p>{answers.deployment==='compare'?L('مقایسه با اجرای محلی','Compare with self-hosting','Comparar con ejecución local'):L('نسخه و ارائه‌دهندهٔ مشخص','Identified provider and revision','Proveedor y versión identificados')}</p></header><div class="row-content"><div class="candidate-grid">{#each result.apiCandidates as service}<article class="candidate" data-api-model={service.id}><h4><bdi>{service.name}</bdi></h4><p><bdi>{service.provider} · {service.snapshot}</bdi></p><p>{service.reason}</p><p class="limitation">{service.limit}</p><p><bdi>{service.regions.join(' / ')}</bdi></p><a href={service.sourceUrl} target="_blank" rel="noopener">{L('قرارداد و راهنمای اتصال','Contract and integration guide','Contrato y guía de conexión')} ↗</a></article>{/each}</div></div></section>{/if}
     {#if result.specialists.length}<section class="result-row"><header><span class="row-number">{n.format(2)}</span><h3>{L('پیدا کردن سند','Finding documents','Encontrar documentos')}</h3></header><div class="row-content"><div class="candidate-grid specialists">{#each result.specialists as item}<article class="candidate"><small>{item.model.kind==='reranker'?L('بازچینش نتایج','Reranking','Reordenación'):'Embedding'}</small><h4><bdi>{item.model.exactName}</bdi></h4><p>{item.reason}</p></article>{/each}</div><a href={retrievalHref} on:click={closeResult}>{L('مقایسهٔ همین ابزارهای جست‌وجو در جدول','Compare these retrieval models in the table','Comparar estos modelos de búsqueda en la tabla')} ←</a></div></section>{/if}
     {#if !result.discovery}
@@ -218,13 +243,15 @@
       <section class="explanation"><h3>{L('برای دقیق‌ترشدن پیشنهاد','To refine the plan','Para afinar la propuesta')}</h3>{#if result.unknowns.length}<ul>{#each result.unknowns as text}<li>{text}</li>{/each}</ul>{/if}<button on:click={refine}>{L('دقیق‌ترکردن پیشنهاد','Refine the plan','Afinar la propuesta')}</button></section>
     {/if}
     <section class="further-reading"><h3>{L('برای تصمیم بعدی، این‌ها را بخوانید','Read next','Para la siguiente decisión')}</h3><div>{#each articleLinks as link}<a href={link.href} target="_blank" rel="noopener">{link.title} ↗</a>{/each}</div></section>
-    <div class="handoffs"><details class="technical-plan"><summary>{c.technical}</summary><p>{L('برای مقایسهٔ مدل‌های بالا، نسخهٔ فایل‌ها و تنظیمات هر اجرا را ثبت کنید.','Test the same candidates above with recorded versions and settings.','Pruebe los mismos candidatos con versiones y ajustes registrados.')}</p>{#each result.candidates as candidate}{@const run=repository.modelProfiles.find(p=>p.modelVersionId===candidate.model.id)?.runGuides.find(g=>g.engine===candidate.runtime&&(candidate.runtimeBackend==='MLX'?g.hardwareTarget==='apple-silicon':!g.hardwareTarget))}<article><h4><bdi>{candidate.model.exactName}</bdi></h4><button on:click={()=>{closeResult();onOpenModel(candidate.model.id,'quality');}}>{c.profile}</button>{#if run}<a href={candidate.runtimeUrl??run.href} target="_blank" rel="noopener">{c.run}: <bdi>{run.engineLabel??run.engine}</bdi></a>{/if}{#if candidate.artifactUrl}<a href={candidate.artifactUrl} target="_blank" rel="noopener">{L('فایل‌های نسخهٔ پیشنهادی','Suggested weight files','Archivos de pesos propuestos')} ↗</a>{/if}{#if locale!=='fa'&&runtimeLicense(candidate.runtime)}{@const runtime=runtimeLicense(candidate.runtime)!}<p>{c.runtimeLicense}: <a href={runtime.url}>{runtime.name}</a></p>{/if}{#if candidate.memory}<p>{L('سناریوی حافظه:','Memory scenario:','Escenario de memoria:')} <bdi>{n.format(candidate.memory.context)} tokens × {n.format(candidate.memory.active)}</bdi> · {L('این برآورد برای پردازش هم‌زمان درخواست‌ها روی یک دستگاه است.','All requests active on one device; this does not predict speed or queues.','Todas las solicitudes activas en un equipo; no predice velocidad ni colas.')}</p><a href={memoryHref(candidate.model)} on:click={closeResult}>{c.memory}: <bdi>{n.format(candidate.memory.budgetGiB)} GiB</bdi></a>{/if}</article>{/each}{#if locale!=='fa'}<p>{c.licenseScope}</p>{#if answers.deployment==='api'}<p>{c.serviceTerms}</p>{/if}{/if}<ul>{#each result.testPlan as text}<li>{text}</li>{/each}</ul><details><summary>{L('تمام پاسخ‌ها و مبنای آن‌ها','All answers and their provenance','Todas las respuestas y su origen')}</summary><dl>{#each answerRows as item}<dt>{item.title}</dt><dd>{item.value} · {statusLabel(item.status)}</dd>{/each}</dl></details><p class="small">{result.version} · {result.catalogReviewed}</p></details>
+    <div class="handoffs"><details class="technical-plan"><summary>{c.technical}</summary><p>{L('برای مقایسهٔ مدل‌های بالا، نسخهٔ فایل‌ها و تنظیمات هر اجرا را ثبت کنید.','Test the same candidates above with recorded versions and settings.','Pruebe los mismos candidatos con versiones y ajustes registrados.')}</p>{#each result.candidates as candidate}{@const run=repository.modelProfiles.find(p=>p.modelVersionId===candidate.model.id)?.runGuides.find(g=>g.engine===candidate.runtime&&(candidate.runtimeBackend==='MLX'?g.hardwareTarget==='apple-silicon':!g.hardwareTarget))}<article><h4><bdi>{candidate.model.exactName}</bdi></h4><button on:click={()=>openCandidate(candidate.model,'quality')}>{c.profile}</button>{#if run}<a href={candidate.runtimeUrl??run.href} target="_blank" rel="noopener">{c.run}: <bdi>{run.engineLabel??run.engine}</bdi></a>{/if}{#if candidate.artifactUrl}<a href={candidate.artifactUrl} target="_blank" rel="noopener">{L('فایل‌های نسخهٔ پیشنهادی','Suggested weight files','Archivos de pesos propuestos')} ↗</a>{/if}{#if locale!=='fa'&&runtimeLicense(candidate.runtime)}{@const runtime=runtimeLicense(candidate.runtime)!}<p>{c.runtimeLicense}: <a href={runtime.url}>{runtime.name}</a></p>{/if}{#if candidate.memory}<p>{L('سناریوی حافظه:','Memory scenario:','Escenario de memoria:')} <bdi>{n.format(candidate.memory.context)} tokens × {n.format(candidate.memory.active)}</bdi> · {L('این برآورد برای پردازش هم‌زمان درخواست‌ها روی یک دستگاه است.','All requests active on one device; this does not predict speed or queues.','Todas las solicitudes activas en un equipo; no predice velocidad ni colas.')}</p><a href={memoryHref(candidate.model)} on:click={closeResult}>{c.memory}: <bdi>{n.format(candidate.memory.budgetGiB)} GiB</bdi></a>{/if}</article>{/each}{#if locale!=='fa'}<p>{c.licenseScope}</p>{#if answers.deployment==='api'}<p>{c.serviceTerms}</p>{/if}{/if}<ul>{#each result.testPlan as text}<li>{text}</li>{/each}</ul><details><summary>{L('تمام پاسخ‌ها و مبنای آن‌ها','All answers and their provenance','Todas las respuestas y su origen')}</summary><dl>{#each answerRows as item}<dt>{item.title}</dt><dd>{item.value} · {statusLabel(item.status)}</dd>{/each}</dl></details><p class="small">{result.version} · {result.catalogReviewed}</p></details>
     <details class="brief"><summary>{L('برای پیمانکار','For the contractor','Para el proveedor')}</summary><p>{L('از پیمانکار بخواهید هزینهٔ آزمایش مدل‌های بالا را با همین بودجه و انتظار شما پیشنهاد بدهد. هزینهٔ راه‌اندازی و پشتیبانی ماهانه، مسئول نگهداری و نتیجهٔ آزمون با تعداد درخواست موردنظر، جدا مشخص شوند.','Quote a pilot using these same models, budgets and criteria. Separate setup, operations and support, and specify maintenance ownership and load-test acceptance.','Presupueste un piloto con estos modelos, presupuestos y criterios. Separe instalación, operación y soporte; indique mantenimiento y aceptación de carga.')}</p><textarea readonly rows="10" bind:this={briefArea} value={brief} aria-label={c.brief}></textarea><button on:click={copyBrief}>{c.copy}</button><span role="status">{copyStatus}</span></details></div>
     <ContactReveal {locale} placement="wizard" />
     </div>
   </dialog>
 </section>
 <style>
+.candidate-actions{display:flex;gap:8px 14px;flex-wrap:wrap;margin:10px 0;font-size:14px}.candidate-actions button{font-size:14px}
+
 .basis>summary{padding:16px}.basis>button{margin:12px}.decision-link{border-bottom:1px solid var(--line);padding-block:12px}.decision-link strong{font-size:14px;color:var(--muted)}
   .input-error{color:var(--text);border-inline-start:3px solid #d48b35;padding-inline-start:.75rem;}
   input[aria-invalid="true"]{border-color:#d48b35;}

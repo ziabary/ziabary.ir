@@ -1,5 +1,149 @@
 [
   {
+    "id": "aws-trainium4",
+    "vendor": "AWS",
+    "model": "Trainium4",
+    "status": "announced",
+    "gpuClass": "frontier",
+    "architecture": "AWS Trainium4",
+    "year": 2027,
+    "memoryGB": null,
+    "memoryType": "اعلام نشده",
+    "bandwidthTBs": null,
+    "powerW": null,
+    "formFactor": "AWS managed system",
+    "hostInterface": "AWS managed platform",
+    "cooling": "مدیریت‌شده در AWS",
+    "compute": "مشخصات مستقل هر تراشه در این بازبینی ثبت نشده است.",
+    "interconnect": "جزئیات نهایی اعلام نشده",
+    "partitioning": "در سطح EC2 instance و UltraServer",
+    "software": "AWS Neuron SDK / PyTorch / JAX / Hugging Face",
+    "workloads": [
+      "آموزش مدل‌های بزرگ",
+      "استنتاج سازمانی"
+    ],
+    "bestFit": "نسل بعدی Trainium؛ عرضهٔ برنامه‌ریزی‌شده در نیمهٔ دوم ۲۰۲۷.",
+    "caution": "هدف‌های نسبی ۱۰ برابر محاسبه و ۵ برابر پهنای‌باند، مشخصات مطلق یا نتیجهٔ مستقل آزمون نیستند.",
+    "serverReady": false,
+    "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+    "sourceLabel": "Amazon — Trainium3SR / Trainium4 (2026-12-01)",
+    "productKind": "ابر",
+    "sourceTier": "سازنده",
+    "dataDisclosure": {
+      "memoryGB": "not-published",
+      "bandwidthTBs": "not-published",
+      "powerW": "not-published"
+    },
+    "extraSpecs": []
+  },
+  {
+    "id": "aws-trainium3sr",
+    "vendor": "AWS",
+    "model": "Trainium3SR",
+    "status": "announced",
+    "gpuClass": "frontier",
+    "architecture": "AWS Trainium3SR",
+    "year": 2026,
+    "memoryGB": null,
+    "memoryType": "SRAM",
+    "bandwidthTBs": null,
+    "powerW": null,
+    "formFactor": "AWS managed system",
+    "hostInterface": "AWS managed platform",
+    "cooling": "مدیریت‌شده در AWS",
+    "compute": "مشخصات مستقل هر تراشه در این بازبینی ثبت نشده است.",
+    "interconnect": "EFA / Trainium3",
+    "partitioning": "در سطح EC2 instance و UltraServer",
+    "software": "AWS Neuron SDK / PyTorch / JAX / Hugging Face",
+    "workloads": [
+      "آموزش مدل‌های بزرگ",
+      "استنتاج سازمانی"
+    ],
+    "bestFit": "سامانهٔ decode مبتنی بر SRAM؛ پیش‌پردازش prompt روی Trainium3 انجام می‌شود.",
+    "caution": "معرفی سامانه، عرضهٔ عمومی مستقل را ثابت نمی‌کند؛ نرخ Turbo مدل Ergo به پیکربندی خاص وابسته است.",
+    "serverReady": false,
+    "sourceUrl": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+    "sourceLabel": "Amazon — Trainium3SR / Trainium4 (2026-12-01)",
+    "productKind": "ابر",
+    "sourceTier": "سازنده",
+    "dataDisclosure": {
+      "memoryGB": "not-published",
+      "bandwidthTBs": "not-published",
+      "powerW": "not-published"
+    },
+    "extraSpecs": []
+  },
+  {
+    "id": "aws-trainium3",
+    "vendor": "AWS",
+    "model": "Trainium3",
+    "status": "current",
+    "gpuClass": "frontier",
+    "architecture": "AWS Trainium3",
+    "year": 2025,
+    "memoryGB": 144,
+    "memoryType": "HBM3e",
+    "bandwidthTBs": 4.9,
+    "powerW": null,
+    "formFactor": "EC2 Trn3 UltraServer",
+    "hostInterface": "EC2 Trn3",
+    "cooling": "مدیریت‌شده در AWS",
+    "compute": "تا ۳۶۲ PFLOPS از نوع MXFP8 در UltraServer با ۱۴۴ تراشه؛ این مقدار کل سامانه است.",
+    "interconnect": "NeuronLink-v4 / NeuronSwitch-v1; 2 TB/s per chip",
+    "partitioning": "در سطح EC2 instance و UltraServer",
+    "software": "AWS Neuron SDK / PyTorch / JAX / Hugging Face",
+    "workloads": [
+      "آموزش مدل‌های بزرگ",
+      "استنتاج سازمانی"
+    ],
+    "bestFit": "آموزش و استنتاج با Neuron روی Trn3؛ حداکثر ۱۴۴ تراشه در UltraServer.",
+    "caution": "۱۴۴GB و ۴٫۹TB/s برای هر تراشه‌اند؛ ۲۰٫۷TB و ۷۰۶TB/s مجموع UltraServer هستند.",
+    "serverReady": true,
+    "sourceUrl": "https://aws.amazon.com/ec2/instance-types/trn3/",
+    "sourceLabel": "Amazon EC2 Trn3 / Trainium3",
+    "productKind": "ابر",
+    "sourceTier": "سازنده",
+    "dataDisclosure": {
+      "powerW": "not-applicable"
+    },
+    "extraSpecs": []
+  },
+  {
+    "id": "amd-mi450x",
+    "vendor": "AMD",
+    "model": "Instinct MI450X",
+    "status": "system-only",
+    "gpuClass": "frontier",
+    "architecture": "CDNA 5",
+    "year": 2026,
+    "memoryGB": 288,
+    "memoryType": "HBM4",
+    "bandwidthTBs": 23.3,
+    "powerW": null,
+    "formFactor": "EAM / Helios",
+    "hostInterface": "سیستم Helios",
+    "cooling": "مایع در سطح سیستم",
+    "compute": "تا ۴۰٫۳ PFLOPS از نوع OCP MXFP4 و ۵ PFLOPS متراکم BF16/FP16 در هر GPU.",
+    "interconnect": "UALoE دوطرفه ۳٫۶ TB/s برای scale-up؛ UALink دوطرفه ۶۰۰ GB/s برای scale-out",
+    "partitioning": "SR-IOV؛ وابسته به پلتفرم و پشتهٔ نرم‌افزار",
+    "software": "ROCm",
+    "workloads": [
+      "آموزش مدل‌های بزرگ",
+      "استنتاج سازمانی",
+      "HPC"
+    ],
+    "bestFit": "گزینهٔ HBM4 با ظرفیت ۲۸۸GB برای سامانهٔ Helios.",
+    "caution": "با MI455X دارای ۴۳۲GB اشتباه نشود؛ ظرفیت کمتر با پهنای‌باند ۲۳٫۳TB/s. عرضه در سامانهٔ Helios است.",
+    "serverReady": true,
+    "sourceUrl": "https://www.amd.com/en/products/accelerators/instinct/mi400/mi450x.html",
+    "sourceLabel": "AMD Instinct MI450X",
+    "productKind": "ماژول",
+    "sourceTier": "سازنده",
+    "dataDisclosure": {
+      "powerW": "not-published"
+    }
+  },
+  {
     "id": "nvidia-rubin-hpc",
     "vendor": "NVIDIA",
     "model": "Rubin HPC",
@@ -1258,7 +1402,7 @@
       "HPC"
     ],
     "bestFit": "آموزش و استنتاج در سامانه‌های HGX Rubin NVL8 و Vera Rubin NVL72.",
-    "caution": "Vera Rubin NVL72 از ۲۷ اکتبر در OCI عرضهٔ عمومی دارد؛ پیکربندی هشت‌GPU HGX در OCI هنوز در برنامهٔ عرضه است.",
+    "caution": "Rubin در OCI و از ۱ دسامبر در AWS P7 عرضه شده است؛ P7-Rubin از ۲۵۲GB در هر GPU و P7-VeraRubin از ۲۸۸GB استفاده می‌کند.",
     "serverReady": true,
     "sourceUrl": "https://www.nvidia.com/en-us/data-center/hgx/",
     "sourceLabel": "NVIDIA HGX Platform",
@@ -1278,6 +1422,12 @@
         "group": "حافظه",
         "label": "HGX NVL8 specification scope",
         "value": "در صفحهٔ فعلی HGX، مشخصات کل NVL8 برابر ۲TB HBM4 و ۱۳۰TB/s است؛ جدول تک‌GPU همان صفحه ۲۸۸GB و ۲۲TB/s درج می‌کند. اعداد تک‌GPU را برای ظرفیت سامانه ضرب نکنید؛ پیکربندی OEM را جداگانه بررسی کنید.",
+        "basis": "رسمی"
+      },
+      {
+        "group": "عرضه و منبع",
+        "label": "AWS P7",
+        "value": "عرضهٔ عمومی AWS P7 از ۱ دسامبر ۲۰۲۶؛ ظرفیت و منطقه وابسته به نوع سرویس است.",
         "basis": "رسمی"
       }
     ]

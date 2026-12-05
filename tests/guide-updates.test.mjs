@@ -62,7 +62,7 @@ test('each translated announcement keeps its unique short ID and links to a real
       assert.ok(item.copy[locale].title && item.copy[locale].summary);
       if(locale!=='fa')assert.doesNotMatch(JSON.stringify(item.copy[locale]),/[\u0600-\u06ff]/);
       const url=new URL(guideUpdateHref(item,locale),'https://ziabary.ir');
-      assert.equal(url.pathname,`${locale==='fa'?'':'/'+locale}/guides/${item.guide}/`);
+      assert.equal(url.pathname,`${locale==='fa'?'':'/'+locale}/guides/${item.guide}/${item.guide==='llm'?(item.kind==='software'?'deployment':item.panel==='infrastructure'?'gpu':'models')+'/':''}`);
       if(item.kind==='model'){
         assert.equal(url.searchParams.get('model'),item.target);
         assert.deepEqual(JSON.parse(url.searchParams.get('s_model-catalog')),{ids:[item.target],onlySelected:true});

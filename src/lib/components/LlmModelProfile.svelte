@@ -12,7 +12,11 @@
   import LlmValue from './LlmValue.svelte';
   import LlmEvidence from './LlmEvidence.svelte';
   import LlmPublishedEvaluations from './LlmPublishedEvaluations.svelte';
-  import LlmGpuPlanner from './LlmGpuPlanner.svelte';
+  import { page } from '$app/stores';
+  import { llmWorkspaceHref } from '$lib/llm/navigation';
+  import { workspaceCopy } from '$lib/llm/workspace-copy';
+  const workspace=workspaceCopy(locale);
+  import LlmGpuProfileSummary from './LlmGpuProfileSummary.svelte';
   import LlmModelResearch from './LlmModelResearch.svelte';
   export let repository: LlmGuideRepository;
   export let modelId = '';
@@ -42,18 +46,19 @@
     if (profile && dialog && !dialog.open) dialog.showModal();
     dialog?.querySelector<HTMLElement>('.profile-title')?.focus();
   }
+  function closeProfile(){dialog?.close();onClose();}
   async function copy(value: string, label: string) {
     try { await navigator.clipboard.writeText(value); copyStatus = t('LlmModelProfile.1062', label); }
     catch { copyStatus = t('LlmModelProfile.1063'); }
   }
 </script>
 
-<dialog bind:this={dialog} class="model-profile" dir={direction} aria-labelledby="profile-title" on:cancel={(event) => { event.preventDefault(); onClose(); }}>
+<dialog bind:this={dialog} class="model-profile" dir={direction} aria-labelledby="profile-title" on:cancel={(event) => { event.preventDefault(); closeProfile(); }}>
   {#if profile && model && row}
     <header class="profile-header">
       {#if llmBrand(modelId)}<img class="profile-logo" src={llmBrand(modelId)} alt="" width="48" height="48" />{/if}
       <div><small>{t('LlmModelProfile.1064')} {model.publisher}</small><h2 id="profile-title" class="profile-title" tabindex="-1"><bdi>{model.exactName}</bdi></h2></div>
-      <button class="close-profile" type="button" on:click={onClose} aria-label={t('LlmModelProfile.1065')}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg></button>
+      <button class="close-profile" type="button" on:click={closeProfile} aria-label={t('LlmModelProfile.1065')}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg></button>
     </header>
     <nav class="profile-tabs" aria-label={t('LlmModelProfile.1066')}>
       {#each sections as section}<button type="button" class:active={selectedPanel === section.id} aria-current={selectedPanel === section.id ? 'page' : undefined} on:click={() => onPanel(section.id)}>{section.label}</button>{/each}
@@ -114,7 +119,7 @@
         {/each}
         {#if runs.shared.length}<aside class="run-notes" aria-label={t('LlmModelProfile.1097')}>{#each runs.shared as note}<p><small><bdi>{note.engines.join(t('LlmModelProfile.1098'))}</bdi></small>{note.text}</p>{/each}</aside>{/if}
       {:else if selectedPanel === 'infrastructure'}
-        <LlmGpuPlanner {repository} {modelId} />
+        <LlmGpuProfileSummary {repository} {modelId}/>
         <LlmModelResearch {repository} {modelId} />
       {:else if selectedPanel === 'quality'}
         <h3>{t('LlmModelProfile.1099')}</h3>
@@ -125,11 +130,12 @@
         <a href={profile.officialUrl} target="_blank" rel="noopener noreferrer">{t('LlmModelProfile.1108')}</a><LlmEvidence ids={profile.evidenceIds} evidence={repository.evidence} />
       {/if}
     </div>
-    <footer><button type="button" on:click={onClose}>{t('LlmModelProfile.1109')}</button><a href={profile.officialUrl} target="_blank" rel="noopener noreferrer">{t('LlmModelProfile.1110')}</a><button type="button" on:click={() => copy(window.location.href, t('LlmModelProfile.1111'))}>{t('LlmModelProfile.1112')}</button><small role="status">{copyStatus}</small></footer>
+    <footer><button type="button" on:click={closeProfile}>{t('LlmModelProfile.1109')}</button><a href={profile.officialUrl} target="_blank" rel="noopener noreferrer">{t('LlmModelProfile.1110')}</a><button type="button" on:click={() => copy(window.location.href, t('LlmModelProfile.1111'))}>{t('LlmModelProfile.1112')}</button><small role="status">{copyStatus}</small></footer>
   {/if}
 </dialog>
 
 <style>
+
   .model-profile{width:min(1040px,calc(100vw - 32px));max-height:90dvh;max-width:none;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--paper);color:var(--ink);box-shadow:0 20px 80px #0007;overflow:auto;font:inherit}.model-profile::backdrop{background:#061317b8;backdrop-filter:blur(4px)}
   .profile-header{display:flex;align-items:center;gap:14px;padding:24px}.profile-header h2{margin:3px 0 0;font-size:24px}.profile-header small,.muted{color:var(--muted)}.profile-logo{width:48px;height:48px;object-fit:contain;padding:5px;background:white;border:1px solid #ddd;border-radius:9px;box-sizing:border-box;flex-shrink:0}.close-profile{margin-inline-start:auto;display:grid;place-items:center;flex:0 0 40px;width:40px;height:40px;padding:0;line-height:1}.close-profile svg{display:block}.profile-tabs{display:flex;flex-direction:row;align-items:stretch;justify-content:flex-start;margin:0;position:sticky;top:0;inset-inline:auto;z-index:1;background:var(--paper);border-block:1px solid var(--line);padding:0 16px;overflow:auto;gap:8px}.profile-tabs button{white-space:nowrap;border:0;border-bottom:3px solid transparent;border-radius:0;padding:14px 10px}.profile-tabs button.active{border-bottom-color:var(--teal);color:var(--link-ink);background:var(--soft)}button{cursor:pointer;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:7px 12px}button:hover{background:var(--soft)}button:focus-visible,a:focus-visible{outline:2px solid var(--teal);outline-offset:3px}a{color:var(--link-ink)}
   .profile-body{padding:24px;line-height:2;font-size:14px}.profile-body h3{font-size:20px;margin:0 0 12px}.profile-body h4{font-size:16px;margin:4px 0 10px}.introduction{font-size:16px}.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:20px 0}.specs>div{padding:12px 16px;border-bottom:1px solid var(--line)}.specs small{display:block;color:var(--muted)}.use-card,.run-card,.download-card{border:1px solid var(--line);border-radius:10px;padding:18px;margin:16px 0;background:color-mix(in srgb,var(--soft) 35%,var(--paper))}.use-card>small{color:var(--teal)}.profile-body ul{padding-inline-start:24px}.profile-body p{margin:10px 0}.start-actions,.download-actions{display:flex;gap:20px;flex-wrap:wrap}.download-card>header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.authority{font-size:11px;color:var(--link-ink);border:1px solid var(--line);border-radius:20px;padding:1px 10px}.authority.third{color:var(--muted)}.download-meta,.weight-note{font-size:12px;color:var(--muted)}.download-card details{border-top:1px solid var(--line);margin-top:14px;padding-top:10px}.download-card summary{cursor:pointer;color:var(--link-ink)}.file-list{list-style:none;padding:0!important}.file-list li{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;margin:8px 0}.file-list a{overflow-wrap:anywhere}.file-list small{color:var(--muted)}code{font-family:monospace;font-size:12px;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}.run-card .profile-logo{width:32px;height:32px}.run-card>header{display:flex;align-items:center;gap:12px}.run-card h4{margin:0}.code-block{position:relative;border:1px solid var(--line);background:#081317;color:#e5eeee;border-radius:9px;margin:18px 0;overflow:hidden}.code-block button{display:block;margin:8px 8px 0 auto;font-size:11px}.code-block pre{overflow-x:auto;padding:10px 16px 18px;line-height:1.7;margin:0;text-align:left;white-space:pre}.code-block code{font-size:13px}.source-facts>div{margin-bottom:14px}.source-facts dt{color:var(--muted)}.source-facts dd{margin:0;overflow-wrap:anywhere}footer{display:flex;align-items:center;flex-wrap:wrap;gap:20px;border-top:1px solid var(--line);padding:16px 24px;font-size:12px}footer small{color:var(--teal)}

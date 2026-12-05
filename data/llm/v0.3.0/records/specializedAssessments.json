@@ -683,5 +683,47 @@
     "evidenceIds": [
       "evidence:review1128-tencent-omnievie-4b-card"
     ]
+  },
+  {
+    "id": "specialized-assessment:tencent-yuanbao-reranker-v1-5-0-4b",
+    "modelVersionId": "model:tencent-yuanbao-reranker-v1-5-0-4b",
+    "modelRevision": "2eea5fed9e74a1a80dd58ddb675b30cf270dfadc",
+    "kind": "reranker",
+    "applicationId": "enterprise-rag",
+    "metricName": "nDCG@10 (unmeasured)",
+    "metricValue": {
+      "state": "not-measured"
+    },
+    "metricUnit": "score",
+    "workloadId": "workload:tencent-yuanbao-reranker-v1-5-0-4b-retrieval-pending",
+    "limitations": [
+      "خروجی، امتیاز ارتباط است؛ ارزیابی فارسی و حافظهٔ اجرا ثبت نشده‌اند."
+    ],
+    "evidenceIds": [
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-card",
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-inventory",
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-license"
+    ]
+  },
+  {
+    "id": "specialized-assessment:tencent-yuanbao-reranker-v1-5-2b",
+    "modelVersionId": "model:tencent-yuanbao-reranker-v1-5-2b",
+    "modelRevision": "424f968518e5e0a8db14eae0fc6f2088e65c2283",
+    "kind": "reranker",
+    "applicationId": "enterprise-rag",
+    "metricName": "nDCG@10 (unmeasured)",
+    "metricValue": {
+      "state": "not-measured"
+    },
+    "metricUnit": "score",
+    "workloadId": "workload:tencent-yuanbao-reranker-v1-5-2b-retrieval-pending",
+    "limitations": [
+      "خروجی، امتیاز ارتباط است؛ ارزیابی فارسی و حافظهٔ اجرا ثبت نشده‌اند."
+    ],
+    "evidenceIds": [
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-card",
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-inventory",
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-license"
+    ]
   }
 ]

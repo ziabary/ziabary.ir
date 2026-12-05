@@ -8559,5 +8559,37 @@
       "evidence:review1128-tencent-wepocketmodel-1-0-4b-card",
       "evidence:review1128-tencent-wepocketmodel-1-0-4b-inventory"
     ]
+  },
+  {
+    "id": "model-use:tencent-yuanbao-reranker-v1-5-0-4b:enterprise-rag",
+    "modelVersionId": "model:tencent-yuanbao-reranker-v1-5-0-4b",
+    "applicationId": "enterprise-rag",
+    "role": "reranking",
+    "summary": "بازرتبه‌بندی اسناد",
+    "description": "بازرتبه‌بند Yuanbao v1.5 با هرس ساختاری؛ خروجی امتیاز ارتباط پرسش و سند است.",
+    "distinguishingFeature": "بازرتبه‌بندی اسناد",
+    "conditions": [
+      "قالب اختصاصی با CUE و اختلاف logit yes/no؛ قالب thinking مدل چت امتیاز را تغییر می‌دهد."
+    ],
+    "basis": "editorial-analysis",
+    "evidenceIds": [
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-card"
+    ]
+  },
+  {
+    "id": "model-use:tencent-yuanbao-reranker-v1-5-2b:enterprise-rag",
+    "modelVersionId": "model:tencent-yuanbao-reranker-v1-5-2b",
+    "applicationId": "enterprise-rag",
+    "role": "reranking",
+    "summary": "بازرتبه‌بندی اسناد",
+    "description": "بازرتبه‌بند Yuanbao v1.5 با هرس ساختاری؛ خروجی امتیاز ارتباط پرسش و سند است.",
+    "distinguishingFeature": "بازرتبه‌بندی اسناد",
+    "conditions": [
+      "قالب اختصاصی با CUE و اختلاف logit yes/no؛ قالب thinking مدل چت امتیاز را تغییر می‌دهد."
+    ],
+    "basis": "editorial-analysis",
+    "evidenceIds": [
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-card"
+    ]
   }
 ]

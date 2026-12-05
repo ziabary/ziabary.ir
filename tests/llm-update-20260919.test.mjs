@@ -42,7 +42,7 @@ test('load, input and equipment change memory and test targets without users or 
 test('exact candidate links replace stale states, keep edition and draft access and filter real rows',()=>{
  const current=new URL('http://localhost/es/guides/llm/?show-drafts=true&s_model-catalog=stale&r_hardware-feasibility=stale&model=old&view=benchmarks');
  const ids=w.wizardCandidates(repo,input,'fa',memory).map(c=>c.model.id),url=new URL(w.wizardTableHref(current,ids),current);
- assert.equal(url.searchParams.get('show-drafts'),'true');assert.equal(url.pathname,current.pathname);assert.equal(url.searchParams.get('model'),null);assert.equal(url.searchParams.get('r_hardware-feasibility'),null);
+ assert.equal(url.searchParams.get('show-drafts'),'true');assert.equal(url.pathname,current.pathname+'models/');assert.equal(url.searchParams.get('model'),null);assert.equal(url.searchParams.get('r_hardware-feasibility'),null);
  const config=m['research-views'].enrichExistingConfig(m.views.llmViewConfigs.find(c=>c.id==='model-catalog')),rows=m.adapters.buildLlmViewRows(repo)['model-catalog'];
  const state=m.selection.readTableSelection(url.searchParams.get('s_model-catalog'),config,rows);assert.deepEqual(state.ids,ids);assert.equal(state.onlySelected,true);assert.equal(rows.filter(r=>state.ids.includes(r.id)).length,ids.length);assert.equal(JSON.parse(m.selection.encodeTableSelection(state)).onlySelected,true);
 });

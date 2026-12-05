@@ -1,2 +1,1 @@
-import { loadLlmEdition } from '$lib/llm/editions';
-export async function load() { return loadLlmEdition('en'); }
+export async function load() { return { locale: 'en' as const }; }

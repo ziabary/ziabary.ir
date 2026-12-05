@@ -9837,5 +9837,216 @@
         "evidence:review1128-tencent-wepocketmodel-1-0-4b-card"
       ]
     }
+  },
+  {
+    "id": "model-profile:qwen-qwen4-35b-a3b",
+    "modelVersionId": "model:qwen-qwen4-35b-a3b",
+    "introduction": "Qwen4 با توجه ترکیبی و جدول PLE؛ نام 35B شامل همهٔ وزن‌های ذخیره‌شده نیست.",
+    "roleSummary": "متن، تصویر و ویدئو؛ زمینهٔ بومی یک‌میلیونی",
+    "distinguishingFeatures": [],
+    "languageSummary": "ارزیابی فارسی هم‌سنخ ثبت نشده است.",
+    "officialUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B/blob/849378c8db0d4537b7c6731738147378729d8920/README.md",
+    "runGuides": [
+      {
+        "label": "SGLang",
+        "engine": "SGLang",
+        "href": "https://docs.sglang.io/cookbook/autoregressive/Qwen/Qwen4-35B-A3B",
+        "conditions": [
+          "نسخهٔ سازگار Qwen4 و tokenizer مرجع لازم است؛ هندسهٔ PLE و کش از Qwen3.5 کپی نمی‌شود."
+        ],
+        "evidenceIds": [
+          "evidence:review1205-qwen-qwen4-35b-a3b-card"
+        ]
+      },
+      {
+        "label": "vLLM",
+        "engine": "vLLM",
+        "href": "https://recipes.vllm.ai/Qwen/Qwen4-35B-A3B",
+        "conditions": [
+          "نسخهٔ سازگار Qwen4 و tokenizer مرجع لازم است؛ هندسهٔ PLE و کش از Qwen3.5 کپی نمی‌شود."
+        ],
+        "evidenceIds": [
+          "evidence:review1205-qwen-qwen4-35b-a3b-card"
+        ]
+      }
+    ],
+    "evidenceIds": [
+      "evidence:review1205-qwen-qwen4-35b-a3b-card",
+      "evidence:review1205-qwen-qwen4-35b-a3b-inventory",
+      "evidence:review1205-qwen-qwen4-35b-a3b-license"
+    ]
+  },
+  {
+    "id": "model-profile:amazon-ergo",
+    "modelVersionId": "model:amazon-ergo",
+    "introduction": "Ergo برای برنامه‌نویسی و عامل‌ها؛ وزن MXFP4 در کنار BF16 و MXFP8 ناشر ارائه شده است.",
+    "roleSummary": "مدل MoE با ۱٫۱ تریلیون پارامتر",
+    "distinguishingFeatures": [],
+    "languageSummary": "ارزیابی فارسی هم‌سنخ ثبت نشده است.",
+    "officialUrl": "https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md",
+    "runGuides": [
+      {
+        "label": "SGLang",
+        "engine": "SGLang",
+        "href": "https://docs.sglang.io/cookbook/autoregressive/Amazon/Ergo",
+        "conditions": [
+          "مجوز اختصاصی و AUP؛ ارائهٔ MaaS با درآمد تجمیعی بیش از ۲۰ میلیون دلار به توافق جداگانه نیاز دارد."
+        ],
+        "evidenceIds": [
+          "evidence:review1205-amazon-ergo-card"
+        ]
+      },
+      {
+        "label": "vLLM",
+        "engine": "vLLM",
+        "href": "https://recipes.vllm.ai/Amazon-FMR/Ergo",
+        "conditions": [
+          "مجوز اختصاصی و AUP؛ ارائهٔ MaaS با درآمد تجمیعی بیش از ۲۰ میلیون دلار به توافق جداگانه نیاز دارد."
+        ],
+        "evidenceIds": [
+          "evidence:review1205-amazon-ergo-card"
+        ]
+      }
+    ],
+    "evidenceIds": [
+      "evidence:review1205-amazon-ergo-card",
+      "evidence:review1205-amazon-ergo-inventory",
+      "evidence:review1205-amazon-ergo-license"
+    ]
+  },
+  {
+    "id": "model-profile:allenai-molmo3-4b",
+    "modelVersionId": "model:allenai-molmo3-4b",
+    "introduction": "Molmo3 برای درک هندسه، مکان‌یابی و تصویر و ویدئو؛ فایل‌های رسمی FP32 هستند.",
+    "roleSummary": "درک فضایی و مکان‌یابی دیداری",
+    "distinguishingFeatures": [],
+    "languageSummary": "ارزیابی فارسی هم‌سنخ ثبت نشده است.",
+    "officialUrl": "https://huggingface.co/allenai/Molmo3-4B/blob/59552be9728184f8ed4a852100119619032ee864/README.md",
+    "runGuides": [
+      {
+        "label": "Transformers",
+        "engine": "Transformers",
+        "href": "https://huggingface.co/allenai/Molmo3-4B/blob/59552be9728184f8ed4a852100119619032ee864/README.md",
+        "conditions": [
+          "کارت پین‌شده از trust_remote_code و بارگذاری BF16 استفاده می‌کند؛ FP32 دانلود با حافظهٔ اجرای BF16 یکسان نیست."
+        ],
+        "evidenceIds": [
+          "evidence:review1205-allenai-molmo3-4b-card"
+        ]
+      }
+    ],
+    "evidenceIds": [
+      "evidence:review1205-allenai-molmo3-4b-card",
+      "evidence:review1205-allenai-molmo3-4b-inventory",
+      "evidence:review1205-allenai-molmo3-4b-license"
+    ]
+  },
+  {
+    "id": "model-profile:allenai-molmo3-8b",
+    "modelVersionId": "model:allenai-molmo3-8b",
+    "introduction": "Molmo3 برای درک هندسه، مکان‌یابی و تصویر و ویدئو؛ فایل‌های رسمی FP32 هستند.",
+    "roleSummary": "درک فضایی و مکان‌یابی دیداری",
+    "distinguishingFeatures": [],
+    "languageSummary": "ارزیابی فارسی هم‌سنخ ثبت نشده است.",
+    "officialUrl": "https://huggingface.co/allenai/Molmo3-8B/blob/c142d44cd6a01715a847701b4e6c6c40a5476590/README.md",
+    "runGuides": [
+      {
+        "label": "Transformers",
+        "engine": "Transformers",
+        "href": "https://huggingface.co/allenai/Molmo3-8B/blob/c142d44cd6a01715a847701b4e6c6c40a5476590/README.md",
+        "conditions": [
+          "کارت پین‌شده از trust_remote_code و بارگذاری BF16 استفاده می‌کند؛ FP32 دانلود با حافظهٔ اجرای BF16 یکسان نیست."
+        ],
+        "evidenceIds": [
+          "evidence:review1205-allenai-molmo3-8b-card"
+        ]
+      }
+    ],
+    "evidenceIds": [
+      "evidence:review1205-allenai-molmo3-8b-card",
+      "evidence:review1205-allenai-molmo3-8b-inventory",
+      "evidence:review1205-allenai-molmo3-8b-license"
+    ]
+  },
+  {
+    "id": "model-profile:tencent-yuanbao-reranker-v1-5-0-4b",
+    "modelVersionId": "model:tencent-yuanbao-reranker-v1-5-0-4b",
+    "introduction": "بازرتبه‌بند Yuanbao v1.5 با هرس ساختاری؛ خروجی امتیاز ارتباط پرسش و سند است.",
+    "roleSummary": "بازرتبه‌بندی اسناد",
+    "distinguishingFeatures": [],
+    "languageSummary": "ارزیابی فارسی هم‌سنخ ثبت نشده است.",
+    "officialUrl": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B/blob/2eea5fed9e74a1a80dd58ddb675b30cf270dfadc/README.md",
+    "runGuides": [
+      {
+        "label": "Transformers · scoring",
+        "engine": "Transformers · scoring",
+        "href": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B/blob/2eea5fed9e74a1a80dd58ddb675b30cf270dfadc/README.md",
+        "conditions": [
+          "قالب اختصاصی با CUE و اختلاف logit yes/no؛ قالب thinking مدل چت امتیاز را تغییر می‌دهد."
+        ],
+        "evidenceIds": [
+          "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-card"
+        ]
+      }
+    ],
+    "evidenceIds": [
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-card",
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-inventory",
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-license"
+    ]
+  },
+  {
+    "id": "model-profile:tencent-yuanbao-reranker-v1-5-2b",
+    "modelVersionId": "model:tencent-yuanbao-reranker-v1-5-2b",
+    "introduction": "بازرتبه‌بند Yuanbao v1.5 با هرس ساختاری؛ خروجی امتیاز ارتباط پرسش و سند است.",
+    "roleSummary": "بازرتبه‌بندی اسناد",
+    "distinguishingFeatures": [],
+    "languageSummary": "ارزیابی فارسی هم‌سنخ ثبت نشده است.",
+    "officialUrl": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B/blob/424f968518e5e0a8db14eae0fc6f2088e65c2283/README.md",
+    "runGuides": [
+      {
+        "label": "Transformers · scoring",
+        "engine": "Transformers · scoring",
+        "href": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B/blob/424f968518e5e0a8db14eae0fc6f2088e65c2283/README.md",
+        "conditions": [
+          "قالب اختصاصی با CUE و اختلاف logit yes/no؛ قالب thinking مدل چت امتیاز را تغییر می‌دهد."
+        ],
+        "evidenceIds": [
+          "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-card"
+        ]
+      }
+    ],
+    "evidenceIds": [
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-card",
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-inventory",
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-license"
+    ]
+  },
+  {
+    "id": "model-profile:allenai-dr-tulu2-4b",
+    "modelVersionId": "model:allenai-dr-tulu2-4b",
+    "introduction": "عامل پژوهش DR-Tulu2؛ پس‌آموزش RL روی Qwen3.5-4B برای کار با جست‌وجو و ابزار وب.",
+    "roleSummary": "عامل پژوهش عمیق با ابزار",
+    "distinguishingFeatures": [],
+    "languageSummary": "ارزیابی فارسی هم‌سنخ ثبت نشده است.",
+    "officialUrl": "https://huggingface.co/allenai/DR-Tulu2-4B/blob/bde87918a2252548660c1ed7cdb46bc87fc341d9/README.md",
+    "runGuides": [
+      {
+        "label": "DR-Anything",
+        "engine": "DR-Anything",
+        "href": "https://github.com/allenai/dr-tulu2",
+        "conditions": [
+          "محیط DR-Anything و ابزارهای جست‌وجو لازم‌اند؛ برای برنامه‌نویسی عمومی تنظیم نشده است."
+        ],
+        "evidenceIds": [
+          "evidence:review1205-allenai-dr-tulu2-4b-card"
+        ]
+      }
+    ],
+    "evidenceIds": [
+      "evidence:review1205-allenai-dr-tulu2-4b-card",
+      "evidence:review1205-allenai-dr-tulu2-4b-inventory",
+      "evidence:review1205-allenai-dr-tulu2-4b-license"
+    ]
   }
 ]

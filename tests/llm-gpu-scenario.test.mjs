@@ -8,7 +8,7 @@ await test('GPU workload, reverse matching, URL state and evidence boundaries', 
   const server = await createServer({server:{middlewareMode:true,hmr:false},appType:'custom',logLevel:'error'});
   try {
     const { createCatalogGpuRecommendations, catalogGpus } = await server.ssrLoadModule('/src/lib/llm/gpu-recommendations.ts');
-    const { readGpuScenario, gpuScenarioUrl, serverProfileForGpu, parseScenarioInteger } = await server.ssrLoadModule('/src/lib/llm/gpu-scenario.ts');
+    const { readGpuScenario, gpuScenarioUrl, serverProfileForGpu, parseScenarioInteger, findNamedGpu } = await server.ssrLoadModule('/src/lib/llm/gpu-scenario.ts');
     const { createLlmI18n } = await server.ssrLoadModule('/src/lib/llm/i18n/runtime.ts');
     const repository = JSON.parse(readFileSync('data/llm/v0.3.0/repository.json','utf8'));
     const i18n = createLlmI18n('fa',JSON.parse(readFileSync('data/llm/locales/messages.fa.json','utf8')));
@@ -69,8 +69,14 @@ await test('GPU workload, reverse matching, URL state and evidence boundaries', 
       const start=new URL('https://example.test/guides/llm/?model='+qwen.id+'&panel=infrastructure&s_model-catalog=%7B%22q%22%3A%22Qwen%22%7D');
       assert.equal(parseScenarioInteger('۳۲٬۷۶۸',2097152),32768);
       assert.equal(parseScenarioInteger('٤',128),4);
+      assert.equal(parseScenarioInteger('32.768',2097152),32768);
+      assert.equal(parseScenarioInteger('3.5',128),undefined);
       assert.equal(parseScenarioInteger('-1',128),undefined);
       assert.equal(parseScenarioInteger('129',128),undefined);
+      assert.equal(findNamedGpu('RTX3060',catalogGpus)?.id,'nvidia-rtx3060');
+      assert.equal(findNamedGpu('NVIDIA GeForce RTX 4090',catalogGpus)?.id,'nvidia-rtx4090');
+      assert.equal(findNamedGpu('H100',catalogGpus),undefined);
+      assert.equal(findNamedGpu('A100 PCIe',catalogGpus),undefined);
       assert.equal(serverProfileForGpu('nvidia-rtx3060'),undefined);
       assert.equal(serverProfileForGpu('nvidia-h200-sxm'),undefined);
       assert.equal(serverProfileForGpu('nvidia-rtx4090'),'rtx-4090');

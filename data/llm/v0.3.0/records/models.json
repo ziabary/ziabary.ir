@@ -57692,5 +57692,648 @@
       "evidence:review1128-tencent-wepocketmodel-1-0-4b-inventory",
       "evidence:review1128-tencent-wepocketmodel-1-0-4b-license"
     ]
+  },
+  {
+    "id": "model:qwen-qwen4-35b-a3b",
+    "familyId": "family:qwen",
+    "exactName": "Qwen4-35B-A3B",
+    "publisher": "Qwen / Alibaba Cloud",
+    "version": "849378c8db0d4537b7c6731738147378729d8920",
+    "aliases": [
+      "Qwen/Qwen4-35B-A3B"
+    ],
+    "stage": "instruct",
+    "architecture": "moe",
+    "attentionArchitecture": "hybrid",
+    "totalParametersB": {
+      "state": "known",
+      "value": 56.823261808,
+      "evidenceIds": [
+        "evidence:review1205-qwen-qwen4-35b-a3b-inventory"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "known",
+      "value": 3,
+      "evidenceIds": [
+        "evidence:review1205-qwen-qwen4-35b-a3b-card"
+      ],
+      "unit": "billion-parameters"
+    },
+    "kind": "vision-language",
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "applications": [
+      "document-vision"
+    ],
+    "languages": [],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "known",
+      "value": 1048576,
+      "evidenceIds": [
+        "evidence:review1205-qwen-qwen4-35b-a3b-card"
+      ],
+      "unit": "token"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-12-05",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1205-qwen-qwen4-35b-a3b-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://www.apache.org/licenses/LICENSE-2.0",
+        "evidenceIds": [
+          "evidence:review1205-qwen-qwen4-35b-a3b-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-qwen-qwen4-35b-a3b-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1205-qwen-qwen4-35b-a3b-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:review1205-qwen-qwen4-35b-a3b-card",
+      "evidence:review1205-qwen-qwen4-35b-a3b-inventory",
+      "evidence:review1205-qwen-qwen4-35b-a3b-license"
+    ],
+    "thinkingMode": "switchable",
+    "releasedOn": "2026-12-04",
+    "parameterCounts": [
+      {
+        "scope": "language-component",
+        "label": "بدنهٔ زبانی؛ بدون جدول PLE و MTP",
+        "value": {
+          "state": "known",
+          "value": 35,
+          "evidenceIds": [
+            "evidence:review1205-qwen-qwen4-35b-a3b-card"
+          ],
+          "unit": "billion-parameters"
+        },
+        "approximate": true
+      },
+      {
+        "scope": "stored",
+        "label": "پارامترهای ذخیره‌شده؛ بدون بافرهای I64",
+        "value": {
+          "state": "known",
+          "value": 56.823261808,
+          "evidenceIds": [
+            "evidence:review1205-qwen-qwen4-35b-a3b-inventory"
+          ],
+          "unit": "billion-parameters"
+        },
+        "approximate": false
+      }
+    ]
+  },
+  {
+    "id": "model:amazon-ergo",
+    "familyId": "family:amazon-ergo",
+    "exactName": "Ergo",
+    "publisher": "Amazon FMR",
+    "version": "6c3135eb42c8ef2ae46eb693e1a503f57432ff26",
+    "aliases": [
+      "Amazon-FMR/Ergo"
+    ],
+    "stage": "instruct",
+    "architecture": "moe",
+    "attentionArchitecture": "full-attention",
+    "totalParametersB": {
+      "state": "known",
+      "value": 1100,
+      "evidenceIds": [
+        "evidence:review1205-amazon-ergo-card"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "known",
+      "value": 55,
+      "evidenceIds": [
+        "evidence:review1205-amazon-ergo-card"
+      ],
+      "unit": "billion-parameters"
+    },
+    "kind": "generative",
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "applications": [
+      "agents-tools"
+    ],
+    "languages": [],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "known",
+      "value": 1048576,
+      "evidenceIds": [
+        "evidence:review1205-amazon-ergo-card"
+      ],
+      "unit": "token"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-12-05",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Amazon Ergo Open-Weights License",
+        "evidenceIds": [
+          "evidence:review1205-amazon-ergo-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/LICENSE.md",
+        "evidenceIds": [
+          "evidence:review1205-amazon-ergo-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "restricted",
+        "evidenceIds": [
+          "evidence:review1205-amazon-ergo-license"
+        ]
+      },
+      "restrictions": [
+        "مجوز اختصاصی و AUP؛ ارائهٔ MaaS با درآمد تجمیعی بیش از ۲۰ میلیون دلار به توافق جداگانه نیاز دارد."
+      ],
+      "evidenceIds": [
+        "evidence:review1205-amazon-ergo-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:review1205-amazon-ergo-card",
+      "evidence:review1205-amazon-ergo-inventory",
+      "evidence:review1205-amazon-ergo-license"
+    ],
+    "releasedOn": "2026-12-01"
+  },
+  {
+    "id": "model:allenai-molmo3-4b",
+    "familyId": "family:molmo",
+    "exactName": "Molmo3-4B",
+    "publisher": "Ai2",
+    "version": "59552be9728184f8ed4a852100119619032ee864",
+    "aliases": [
+      "allenai/Molmo3-4B"
+    ],
+    "stage": "instruct",
+    "architecture": "dense",
+    "attentionArchitecture": "full-attention",
+    "totalParametersB": {
+      "state": "known",
+      "value": 4.876182016,
+      "evidenceIds": [
+        "evidence:review1205-allenai-molmo3-4b-inventory"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "not-applicable"
+    },
+    "kind": "vision-language",
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "applications": [
+      "document-vision"
+    ],
+    "languages": [],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "unknown"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-12-05",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1205-allenai-molmo3-4b-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://www.apache.org/licenses/LICENSE-2.0",
+        "evidenceIds": [
+          "evidence:review1205-allenai-molmo3-4b-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-allenai-molmo3-4b-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1205-allenai-molmo3-4b-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:review1205-allenai-molmo3-4b-card",
+      "evidence:review1205-allenai-molmo3-4b-inventory",
+      "evidence:review1205-allenai-molmo3-4b-license"
+    ],
+    "configurationContext": {
+      "state": "known",
+      "value": 16384,
+      "evidenceIds": [
+        "evidence:review1205-allenai-molmo3-4b-config"
+      ],
+      "unit": "token"
+    }
+  },
+  {
+    "id": "model:allenai-molmo3-8b",
+    "familyId": "family:molmo",
+    "exactName": "Molmo3-8B",
+    "publisher": "Ai2",
+    "version": "c142d44cd6a01715a847701b4e6c6c40a5476590",
+    "aliases": [
+      "allenai/Molmo3-8B"
+    ],
+    "stage": "instruct",
+    "architecture": "dense",
+    "attentionArchitecture": "full-attention",
+    "totalParametersB": {
+      "state": "known",
+      "value": 8.69517824,
+      "evidenceIds": [
+        "evidence:review1205-allenai-molmo3-8b-inventory"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "not-applicable"
+    },
+    "kind": "vision-language",
+    "inputModalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "applications": [
+      "document-vision"
+    ],
+    "languages": [],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "unknown"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-12-05",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1205-allenai-molmo3-8b-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://www.apache.org/licenses/LICENSE-2.0",
+        "evidenceIds": [
+          "evidence:review1205-allenai-molmo3-8b-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-allenai-molmo3-8b-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1205-allenai-molmo3-8b-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:review1205-allenai-molmo3-8b-card",
+      "evidence:review1205-allenai-molmo3-8b-inventory",
+      "evidence:review1205-allenai-molmo3-8b-license"
+    ],
+    "configurationContext": {
+      "state": "known",
+      "value": 16384,
+      "evidenceIds": [
+        "evidence:review1205-allenai-molmo3-8b-config"
+      ],
+      "unit": "token"
+    }
+  },
+  {
+    "id": "model:tencent-yuanbao-reranker-v1-5-0-4b",
+    "familyId": "family:tencent-yuanbao",
+    "exactName": "Tencent-Yuanbao-Reranker-v1.5-0.4B",
+    "publisher": "Tencent",
+    "version": "2eea5fed9e74a1a80dd58ddb675b30cf270dfadc",
+    "aliases": [
+      "tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B"
+    ],
+    "stage": "other",
+    "architecture": "dense",
+    "attentionArchitecture": "full-attention",
+    "totalParametersB": {
+      "state": "known",
+      "value": 0.41015552,
+      "evidenceIds": [
+        "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-inventory"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "not-applicable"
+    },
+    "kind": "reranker",
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "structured-data"
+    ],
+    "applications": [
+      "enterprise-rag"
+    ],
+    "languages": [],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "unknown"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-12-05",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Tencent Yuanbao-Reranker / Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B/blob/2eea5fed9e74a1a80dd58ddb675b30cf270dfadc/LICENSE",
+        "evidenceIds": [
+          "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-card",
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-inventory",
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-license"
+    ],
+    "configurationContext": {
+      "state": "known",
+      "value": 40960,
+      "evidenceIds": [
+        "evidence:review1205-tencent-yuanbao-reranker-v1-5-0-4b-config"
+      ],
+      "unit": "token"
+    }
+  },
+  {
+    "id": "model:tencent-yuanbao-reranker-v1-5-2b",
+    "familyId": "family:tencent-yuanbao",
+    "exactName": "Tencent-Yuanbao-Reranker-v1.5-2B",
+    "publisher": "Tencent",
+    "version": "424f968518e5e0a8db14eae0fc6f2088e65c2283",
+    "aliases": [
+      "tencent/Tencent-Yuanbao-Reranker-v1.5-2B"
+    ],
+    "stage": "other",
+    "architecture": "dense",
+    "attentionArchitecture": "full-attention",
+    "totalParametersB": {
+      "state": "known",
+      "value": 2.370212864,
+      "evidenceIds": [
+        "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-inventory"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "not-applicable"
+    },
+    "kind": "reranker",
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "structured-data"
+    ],
+    "applications": [
+      "enterprise-rag"
+    ],
+    "languages": [],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "unknown"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-12-05",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Tencent Yuanbao-Reranker / Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B/blob/424f968518e5e0a8db14eae0fc6f2088e65c2283/LICENSE",
+        "evidenceIds": [
+          "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-card",
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-inventory",
+      "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-license"
+    ],
+    "configurationContext": {
+      "state": "known",
+      "value": 40960,
+      "evidenceIds": [
+        "evidence:review1205-tencent-yuanbao-reranker-v1-5-2b-config"
+      ],
+      "unit": "token"
+    }
+  },
+  {
+    "id": "model:allenai-dr-tulu2-4b",
+    "familyId": "family:tulu",
+    "exactName": "DR-Tulu2-4B",
+    "publisher": "Ai2",
+    "version": "bde87918a2252548660c1ed7cdb46bc87fc341d9",
+    "aliases": [
+      "allenai/DR-Tulu2-4B"
+    ],
+    "stage": "instruct",
+    "architecture": "dense",
+    "attentionArchitecture": "hybrid",
+    "totalParametersB": {
+      "state": "known",
+      "value": 4.539265536,
+      "evidenceIds": [
+        "evidence:review1205-allenai-dr-tulu2-4b-inventory"
+      ],
+      "unit": "billion-parameters"
+    },
+    "activeParametersB": {
+      "state": "not-applicable"
+    },
+    "kind": "generative",
+    "inputModalities": [
+      "text"
+    ],
+    "outputModalities": [
+      "text"
+    ],
+    "applications": [
+      "agents-tools"
+    ],
+    "languages": [],
+    "persianEvidenceStatus": "not-evaluated",
+    "declaredContext": {
+      "state": "known",
+      "value": 131072,
+      "evidenceIds": [
+        "evidence:review1205-allenai-dr-tulu2-4b-card"
+      ],
+      "unit": "token"
+    },
+    "evaluatedContext": {
+      "state": "not-measured"
+    },
+    "releaseStatus": "available",
+    "lastReviewedOn": "2026-12-05",
+    "accessMode": "public-weights",
+    "weightAccess": "public",
+    "license": {
+      "name": {
+        "state": "known",
+        "value": "Apache-2.0",
+        "evidenceIds": [
+          "evidence:review1205-allenai-dr-tulu2-4b-license"
+        ]
+      },
+      "url": {
+        "state": "known",
+        "value": "https://www.apache.org/licenses/LICENSE-2.0",
+        "evidenceIds": [
+          "evidence:review1205-allenai-dr-tulu2-4b-license"
+        ]
+      },
+      "commercialUse": {
+        "state": "known",
+        "value": "allowed",
+        "evidenceIds": [
+          "evidence:review1205-allenai-dr-tulu2-4b-license"
+        ]
+      },
+      "restrictions": [],
+      "evidenceIds": [
+        "evidence:review1205-allenai-dr-tulu2-4b-license"
+      ]
+    },
+    "evidenceIds": [
+      "evidence:review1205-allenai-dr-tulu2-4b-card",
+      "evidence:review1205-allenai-dr-tulu2-4b-inventory",
+      "evidence:review1205-allenai-dr-tulu2-4b-license"
+    ],
+    "releasedOn": "2026-12"
   }
 ]

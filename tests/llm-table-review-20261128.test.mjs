@@ -10,9 +10,11 @@ const modules = await loadLlmModules();
 
 test('November 28 runtime changes keep stable defaults separate from development fixes', () => {
   for (const [product, version] of [['ollama', 'v0.40.19'], ['llama-cpp', 'v1.0.0'], ['vllm', 'v0.34.0'], ['sglang', 'v0.5.23']]) {
+    const snapshot = repository.softwareReleases.find(r => r.productId === 'software-product:' + product && r.version === version);
+    assert.ok(snapshot, 'Preserve the reviewed historical release');
     const latest = repository.softwareReleases.filter(r => r.productId === 'software-product:' + product && r.isLatest);
     assert.equal(latest.length, 1, product);
-    assert.equal(latest[0].version, version);
+    assert.ok(latest[0].releasedOn >= snapshot.releasedOn, product);
     assert.equal(latest[0].releaseChannel, 'stable');
   }
   for (const version of ['b12823', 'b12819', 'b12818', 'b12815', 'b12812']) {
